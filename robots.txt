@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sprigann1.github.io/bowoon-homepage/sitemap.xml
+Sitemap: https://bounwin.co.kr/sitemap.xml
