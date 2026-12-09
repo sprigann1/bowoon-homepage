@@ -594,7 +594,7 @@
   .why-stat.dark strong { display: inline-block; padding-bottom: 12px; }
   .why-stat.dark .count { position: relative; display: inline-block; }
   .why-stat.dark .count::after { content: ""; position: absolute; left: 0; right: 0; bottom: -12px; height: 4px; border-radius: 2px; background: #e3b866; transform-origin: left; }
-  .why-stat.dark > span { font-size: 25px; line-height: 1.2; color: #e3b866; }
+  .why-stat.dark .ds-in > span { font-size: 25px; line-height: 1.2; color: #e3b866; }
   .why-stat.warranty .w-txt span { font-size: 27px; line-height: 1.2; }
   .why-stat.dark { justify-content: center; gap: 20px; }
   .why-list li { flex-direction: row; justify-content: flex-start; gap: 20px; padding: 24px 28px; text-align: left; }
@@ -621,7 +621,7 @@
     .why-stat.dark span { align-self: flex-start; }
     .why-stat.dark strong { padding-bottom: 10px; }
     .why-stat.dark .count::after { bottom: -10px; }
-    .why-stat.dark > span { font-size: 18px; }
+    .why-stat.dark .ds-in > span { font-size: 18px; }
     .why-stat.warranty strong { font-size: 64px; }
     .why-stat.dark { justify-content: center; align-items: center; gap: 24px; }
     .why-stat.dark span { align-self: center; }
@@ -667,6 +667,50 @@
     .js .xmark path + path { transition-delay: 750ms; }
     .js .on .xmark path { stroke-dashoffset: 0; }
     .js .why-stat.dark.on strong small { animation: rise 500ms var(--ease) 900ms both; }
+  }
+  /* 2026-12-09 수정 요청 반영 */
+  .nav a { font-size: 17px; color: var(--text-2); box-shadow: inset 0 -2px 0 transparent; transition: color 150ms var(--ease), box-shadow 150ms var(--ease); }
+  .nav a:hover { color: var(--text); box-shadow: inset 0 -2px 0 var(--text); }
+  .why-stat.dark { align-items: center; }
+  .ds-in { display: flex; flex-direction: column; gap: 20px; }
+  .why-stat.dark strong { font-size: 58px; }
+  .why-stat.dark strong small { font-size: 17.5px; }
+  .why-stat.warranty .w-txt span { font-size: 22px; }
+  .why-stat.warranty strong { font-size: 84px; }
+  .why-stat.warranty strong small { font-size: 24px; }
+  .w-more { align-self: flex-start; gap: 6px; height: 36px; margin-top: 12px; padding: 0 12px 0 14px; border-radius: 999px; background: #fff; color: var(--text); font-size: 14px; font-weight: 700; white-space: nowrap; box-shadow: inset 0 0 0 1px rgba(28, 25, 23, 0.16), 0 1px 2px rgba(28, 25, 23, 0.06); transition-property: background-color, color, box-shadow, transform; transition-duration: 150ms; transition-timing-function: ease-out; }
+  .w-more:hover { background: var(--accent); color: #fff; box-shadow: none; }
+  .w-more:active { transform: scale(0.97); }
+  .w-more .ico { width: 15px; height: 15px; transition: transform 150ms var(--ease); }
+  .w-more:hover .ico { transform: translateX(2px); }
+  .why-list p { font-size: 17px; }
+  .why-card { gap: 15px; }
+  .why-card .why-logo img { height: 44px; }
+  .why-card p { font-size: 16.5px; }
+  .pspec h5 { font-size: 18px; }
+  .pspec li { font-size: 17px; }
+  @media (max-width: 640px) {
+    /* 모바일 이동 탭 */
+    .top .wrap { height: auto; flex-wrap: wrap; row-gap: 0; }
+    .logo { height: 60px; }
+    .nav { position: relative; display: flex; width: calc(100% + 2 * var(--pad)); margin: 0 calc(-1 * var(--pad)); padding: 0 var(--pad); gap: 22px; overflow-x: auto; scrollbar-width: none; border-top: 1px solid var(--line); }
+    .nav::-webkit-scrollbar { display: none; }
+    .nav a, .nav a:nth-child(3) { display: block; flex: none; padding: 11px 0 10px; font-size: 15px; color: var(--text-3); }
+    .nav a.on { color: var(--text); box-shadow: inset 0 -2px 0 var(--text); }
+    section { scroll-margin-top: 108px; }
+    .ds-in { display: contents; }
+    .why-stat.dark .ds-in > span { font-size: 23px; }
+    .why-stat.dark strong { font-size: 44px; }
+    .why-stat.dark strong small { font-size: 14.5px; }
+    .why-stat.warranty .w-txt span { font-size: 20px; }
+    .why-stat.warranty strong { font-size: 72px; }
+    .why-stat.warranty strong small { font-size: 19px; }
+    .why-list p { font-size: 16px; }
+    .why-card { gap: 12px; }
+    .why-card .why-logo img { height: 37px; }
+    .why-card p { font-size: 15.5px; }
+    .pspec h5 { font-size: 17px; }
+    .pspec li { font-size: 16px; }
   }
 </style>
 </head>
@@ -731,19 +775,19 @@
       <div class="why-top">
         <div>
           <p class="eyebrow">회사소개</p>
-          <h2 id="about-title">많이 해 봤고,<br>끝까지 책임집니다</h2>
+          <h2 id="about-title">완벽하게 시공하고,<br>끝까지 책임집니다</h2>
         </div>
         <p class="why-lead">제작부터 실측, 시공, AS까지<br>보운창호가 직접 합니다.</p>
       </div>
       <div class="why-grid">
         <figure class="why-photo"><picture><source type="image/webp" srcset="img/company-sm.webp 720w, img/company.webp 1240w" sizes="(max-width: 1200px) 100vw, 1120px"><img src="img/company.jpg" width="1240" height="930" loading="lazy" alt="KCC 창호 간판이 걸린 보운창호 사업장과 창호 자재"></picture></figure>
-        <div class="why-stat dark"><span>누적 <br class="m-br">시공</span><strong class="tnum"><b class="count" data-to="2000">2,000</b><small>세대 이상</small></strong></div>
+        <div class="why-stat dark"><div class="ds-in"><span>누적 <br class="m-br">시공</span><strong class="tnum"><b class="count" data-to="3000">3,000</b><small>세대 이상</small></strong></div></div>
         <div class="why-card"><span class="why-logo"><img src="img/ohouse-logo-lg.png" srcset="img/ohouse-logo-lg@2x.png 2x" width="198" height="56" alt="오늘의집"></span><div><p>보운창호는 <mark class="oh-mark">오늘의집 등록업체</mark>로서 <br class="keep">오늘의집 공사도 시공 가능합니다.</p></div></div>
         <div class="why-stat warranty"><div class="w-txt"><div><span>무상보증기간</span><a class="w-more" href="warranty.html" target="_blank" rel="noopener">보증 기준 자세히 보기 <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></div><strong class="tnum">10<small>년</small></strong></div><picture><source type="image/webp" srcset="img/warranty-sticker.webp"><img src="img/warranty-sticker.png" width="314" height="393" loading="lazy" alt="창호몸체 10년 무상보증 스티커"></picture></div>
       </div>
       <ul class="why-list">
-        <li><span class="why-ico"><svg class="ico"><use href="#i-users"/></svg></span><div><h3>제작 · 시공 · 실측 · AS팀</h3><p>공정에 맞게 전문 인력을 배치해 실측과 시공 일정을 유연하게 잡을 수 있으며 <br class="d-br">AS 대응이 빠르고 정확합니다.</p></div></li>
-        <li><span class="why-ico"><svg class="ico"><use href="#i-clock"/></svg></span><div><h3>살면서도 원데이 시공</h3><p>거주 세대인 경우라도 하루 만에 철거부터 <br class="m-br">시공 및 마감까지 <br class="pc-br">빠르고 완벽하게 시공합니다.</p></div></li>
+        <li><span class="why-ico"><svg class="ico"><use href="#i-users"/></svg></span><div><h3>제작 · 시공 · 실측 · AS팀</h3><p>공정에 맞게 전문 인력을 배치해 실측과 시공 일정을 <br class="pc-br">유연하게 잡을 수 있으며 AS 대응이 빠르고 정확합니다.</p></div></li>
+        <li><span class="why-ico"><svg class="ico"><use href="#i-clock"/></svg></span><div><h3>살면서도 원데이 시공</h3><p>거주 세대인 경우라도 하루 만에 철거부터 <br class="pc-br">시공 및 마감까지 빠르고 완벽하게 시공합니다.</p></div></li>
       </ul>
     </div>
   </section>
@@ -771,9 +815,9 @@
             <path d="M82 372h196M82 362v20M278 362v20" stroke="#e8e3df" stroke-width="1.5"/>
             <path d="M82 372l7-4v8zM278 372l-7-4v8z" fill="#e8e3df"/>
             <text x="180" y="396" text-anchor="middle" fill="#f3efec" font-size="16" font-weight="700">복층유리 28mm</text>
-            <text x="102" y="22" text-anchor="middle" fill="#a49d97" font-size="11">유리</text>
-            <text x="180" y="22" text-anchor="middle" fill="#a49d97" font-size="11">공기층</text>
-            <text x="258" y="22" text-anchor="middle" fill="#a49d97" font-size="11">유리</text>
+            <text x="102" y="22" text-anchor="middle" fill="#a49d97" font-size="13">유리</text>
+            <text x="180" y="22" text-anchor="middle" fill="#a49d97" font-size="13">공기층</text>
+            <text x="258" y="22" text-anchor="middle" fill="#a49d97" font-size="13">유리</text>
             <text x="180" y="196" text-anchor="middle" fill="#cfe2ec" font-size="15" font-weight="700">Ar</text>
             <text x="180" y="216" text-anchor="middle" fill="#9fc3d6" font-size="12">80% 이상</text>
             <path d="M124 270H64" stroke="#e3b24f" stroke-width="1.2"/>
@@ -785,8 +829,6 @@
               <marker id="ah-sun" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f29b4b"/></marker>
               <marker id="ah-warm" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ef7f6a"/></marker>
             </defs>
-            <text x="6" y="22" fill="#a49d97" font-size="11">실외</text>
-            <text x="354" y="22" text-anchor="end" fill="#a49d97" font-size="11">실내</text>
             <g class="ray sun">
               <circle cx="22" cy="74" r="7" fill="none" stroke="#f29b4b" stroke-width="2"/>
               <path d="M22 61v-4M22 91v-4M9 74h-4M39 74h-4M13 65l-3-3M31 83l3 3M31 65l3-3M13 83l-3 3" stroke="#f29b4b" stroke-width="1.6" stroke-linecap="round"/>
@@ -821,7 +863,7 @@
       <div class="sites">
         <article class="site">
           <div class="site-head">
-            <div><p class="site-loc">고양 일산</p><h3>햇빛마을 24단지 동신아파트</h3></div>
+            <div><p class="site-loc">고양 행신</p><h3>햇빛마을 24단지 동신아파트</h3></div>
           </div>
           <div class="site-bar">
             <div class="places" role="tablist" aria-label="햇빛마을 24단지 동신아파트 시공 위치" data-tabs><button type="button" role="tab" data-t="cs-haetbit-1" aria-selected="false">거실 발코니</button><button type="button" role="tab" data-t="cs-haetbit-2" aria-selected="false">거실 분합</button><button type="button" role="tab" data-t="cs-haetbit-3" aria-selected="false">안방 발코니</button><button type="button" role="tab" data-t="cs-haetbit-4" aria-selected="false">입구 방 확장</button></div>
@@ -1444,10 +1486,10 @@
         <p>시공사례를 먼저 확인하시고,<br>궁금한 점은 전화나 카카오톡으로 편하게 물어보세요.</p>
       </div>
       <ol class="flow">
-        <li><span class="flow-ico"><svg class="ico"><use href="#i-camera"/></svg><span class="flow-n tnum">1</span></span><h3>시공 사례 보기</h3><p><span class="nw"><a href="https://blog.naver.com/bounwin" target="_blank" rel="noopener">블로그</a>에서 비슷한 평형의</span> <br class="keep">현장을 찾아봅니다.</p></li>
+        <li><span class="flow-ico"><svg class="ico"><use href="#i-camera"/></svg><span class="flow-n tnum">1</span></span><h3>시공 사례 보기</h3><p><span class="nw"><a href="https://blog.naver.com/bounwin" target="_blank" rel="noopener">블로그</a>에서 비슷한 평형의</span> <br class="keep">현장을 확인합니다.</p></li>
         <li><span class="flow-ico"><svg class="ico"><use href="#i-chat"/></svg><span class="flow-n tnum">2</span></span><h3>전화 · 카카오톡 문의</h3><p>전화나 카카오톡으로 <br>원하시는 내용을 알려주세요.</p></li>
         <li><span class="flow-ico"><svg class="ico"><use href="#i-ruler"/></svg><span class="flow-n tnum">3</span></span><h3>실측과 견적</h3><p>시공을 원하시면 현장 실측하고 <br class="mb">제품별 견적을 안내합니다.</p></li>
-        <li><span class="flow-ico"><svg class="ico"><use href="#i-tool"/></svg><span class="flow-n tnum">4</span></span><h3>시공</h3><p>시공 날짜를 선택해서 <br class="d-only">기존창을 <br class="m-br">철거하고 <br class="d-only">창호를 시공합니다.</p></li>
+        <li><span class="flow-ico"><svg class="ico"><use href="#i-tool"/></svg><span class="flow-n tnum">4</span></span><h3>시공</h3><p>시공일을 선택하고 <br>창호를 시공합니다.</p></li>
       </ol>
 
       <div class="contact">
@@ -1535,6 +1577,22 @@ document.documentElement.classList.add('js');
     [].slice.call(document.querySelectorAll('.hi-group')).forEach(function (g) { hio.observe(g); });
   } else {
     [].slice.call(document.querySelectorAll('.hi-group')).forEach(function (g) { g.classList.add('on'); });
+  }
+  var nav = document.querySelector('.nav'), navLinks = [].slice.call(document.querySelectorAll('.nav a[href^="#"]')), cur;
+  if (nav && 'IntersectionObserver' in window) {
+    var setOn = function (id) {
+      if (id === cur) return;
+      cur = id;
+      navLinks.forEach(function (a) {
+        var on = a.getAttribute('href') === '#' + id;
+        a.classList.toggle('on', on);
+        if (on && nav.scrollWidth > nav.clientWidth) nav.scrollTo({ left: a.offsetLeft - 20, behavior: 'smooth' });
+      });
+    };
+    var nio = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) setOn(e.target.id); });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    navLinks.forEach(function (a) { var t = document.querySelector(a.getAttribute('href')); if (t) nio.observe(t); });
   }
   var fb = [].slice.call(document.querySelectorAll('.feat-icons button'));
   fb.forEach(function (b) {
