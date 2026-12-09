@@ -670,7 +670,6 @@
   }
   /* 2026-12-09 수정 요청 반영 */
   .nav a { font-size: 17px; color: var(--text-2); box-shadow: inset 0 -2px 0 transparent; transition: color 150ms var(--ease), box-shadow 150ms var(--ease); }
-  .nav a:hover { color: var(--kcc); }
   .why-stat.dark { align-items: center; }
   .ds-in { display: flex; flex-direction: column; gap: 20px; }
   .why-stat.dark strong { font-size: 58px; }
@@ -713,6 +712,13 @@
     .pspec li { font-size: 16px; }
   }
   /* 2026-12-10 수정 요청 반영 */
+  @media (min-width: 641px) {
+    .nav { gap: 6px; }
+    .nav a { padding: 8px 14px; border-radius: 10px; transition: background-color 150ms var(--ease), color 150ms var(--ease); }
+    .nav a:hover { background: var(--accent-soft); color: var(--text); }
+  }
+  .w-more, .w-more:hover { height: auto; margin-top: 8px; padding: 0; border-radius: 0; background: none; box-shadow: none; color: var(--text-3); font-size: 14px; font-weight: 600; text-decoration: underline; text-decoration-color: rgba(28, 25, 23, 0.25); text-underline-offset: 4px; }
+  .w-more:hover { color: var(--text); text-decoration-color: currentColor; }
   .pspec-grid { grid-template-columns: minmax(0, 1fr) max-content; column-gap: 28px; max-width: none; }
   .pspec h5 { font-size: 16.2px; }
   .pspec li { font-size: 15.3px; }
@@ -1218,7 +1224,7 @@
               <h4>고단열 터닝도어 140</h4>
               <div class="pspec pspec-feat"><h5>특징</h5><ul><li>다섯 군데를 잠그는 5-Point 잠금으로 틈바람 차단</li><li>코너드라이브를 더하면 문이 더 꼭 닫힘</li><li>3중 유리까지 넣을 수 있고 70mm 시스템창과 부품 공용</li><li>시스템 힌지로 문짝이 처지는 것을 줄임</li></ul></div>
               <div class="pspec-grid">
-                <div class="pspec"><h5>제품 용도</h5><ul><li>아파트·단독주택·고급빌라 주방 출입문, 확장형 중문, 실외기실 입구</li></ul></div>
+                <div class="pspec"><h5>제품 용도</h5><ul><li>아파트·단독주택·고급빌라 주방 출입문, <br class="d-br">확장형 중문, 실외기실 입구</li></ul></div>
                 <div class="pspec"><h5>색상</h5><ul><li>외부: White, ASA</li><li>내부: White, 인테리어필름</li></ul></div>
                 <div class="pspec"><h5>유리 두께</h5><ul><li class="tnum">22~42mm <span class="nw">(단열·차음 판넬 가능)</span></li></ul></div>
                 <div class="pspec"><h5>창틀 폭</h5><ul><li class="tnum">140mm</li></ul></div>
@@ -1240,7 +1246,7 @@
               <h4>60mm 프로젝트창</h4>
               <div class="pspec pspec-feat"><h5>특징</h5><ul><li>여러 두께의 유리를 쓸 수 있음</li><li>밖으로 밀어 열기, 아래로 당겨 열기, 옆으로 열기 중 선택</li><li>이중 실링과 넓힌 창짝 겹침으로 밀폐가 좋음</li></ul></div>
               <div class="pspec-grid">
-                <div class="pspec"><h5>제품 용도</h5><ul><li>단독주택·고급빌라 계단창, 주방, 욕실 <span class="nw">/ 숙박시설, 병원, 상가</span></li></ul></div>
+                <div class="pspec"><h5>제품 용도</h5><ul><li>단독주택·고급빌라 계단창, 주방, 욕실, <span class="nw">숙박시설, 병원, 상가</span></li></ul></div>
                 <div class="pspec"><h5>색상</h5><ul><li>외부: White, ASA</li><li>내부: White, 인테리어필름</li></ul></div>
                 <div class="pspec"><h5>유리 두께</h5><ul><li class="tnum">16~26mm</li></ul></div>
                 <div class="pspec"><h5>창틀 폭</h5><ul><li class="tnum">60mm</li></ul></div>
@@ -1446,7 +1452,7 @@
         </div>
       </div>
       <div class="pline tabpanel" id="lx-bal">
-        <p class="pline-lead">LX Z:IN 뷰프레임 발코니창은 슬림한 프레임으로 바깥 풍경을 넓게 보여 주는 발코니용 창호입니다.</p>
+        <p class="pline-lead">LX Z:IN 뷰프레임 발코니창은 슬림한 프레임으로 바깥 <br class="m-br">풍경을 넓게 보여 주는 발코니용 창호입니다.</p>
         <div class="pcat" role="tablist" aria-label="창호 종류" data-tabs><button type="button" role="tab" data-t="lb-1" aria-selected="false">단창</button><button type="button" role="tab" data-t="lb-2" aria-selected="false">이중창</button></div>
         <div class="pgroup tabpanel" id="lb-1">
           <div class="pgroup-head"><p>창틀 하나에 창이 한 겹. 발코니 깊이가 얕거나 공간을 <br class="m-br">넓게 쓰고 싶을 때 고릅니다.</p></div>
