@@ -137,6 +137,12 @@
     .nav a { position: relative; }
     .nav a + a::before { content: ""; position: absolute; left: -16px; top: 50%; width: 1px; height: 14px; margin-top: -7px; background: #d6d0cb; }
   }
+  /* PC 메뉴: 오른쪽 3선 버튼에 마우스를 올리면 왼쪽으로 가로 펼침 */
+  @media (min-width: 641px) {
+    .menu-btn { display: flex; order: 2; margin: 0 -10px 0 0; }
+    .nav { order: 1; margin-right: -40px; padding-right: 50px; opacity: 0; visibility: hidden; transform: translateX(12px); transition: opacity 180ms var(--ease), transform 220ms var(--ease), visibility 0s linear 220ms; }
+    .menu-btn:hover ~ .nav, .menu-btn:focus-visible ~ .nav, .nav:hover, .nav:focus-within, .top.open .nav { opacity: 1; visibility: visible; transform: none; transition: opacity 180ms var(--ease), transform 220ms var(--ease), visibility 0s; }
+  }
 
   /* Hero banner */
   .hero { position: relative; min-height: 520px; display: flex; align-items: center; color: #fff; overflow: hidden; background: #221e1c; }
