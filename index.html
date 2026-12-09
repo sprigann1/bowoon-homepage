@@ -668,6 +668,40 @@
     .js .on .xmark path { stroke-dashoffset: 0; }
     .js .why-stat.dark.on strong small { animation: rise 500ms var(--ease) 900ms both; }
   }
+
+  /* 글자 크기·줄바꿈 정리 */
+  li { text-wrap: pretty; }
+  .nw { white-space: nowrap; }
+  .why-list h3 { font-size: 20px; }
+  .why-list p { margin-top: 6px; font-size: 17px; line-height: 1.65; text-wrap: balance; }
+  .why-card p { font-size: 18px; }
+  .feat-in p { text-wrap: balance; }
+  .feat-in p br { display: none; }
+  .flow p { font-size: 16px; text-wrap: balance; }
+  .li-sub { display: block; font-size: 13px; line-height: 1.6; color: var(--text-3); }
+  /* 보증 기준 링크: 눌러서 이동하는 버튼으로 보이게 */
+  .w-more { align-self: flex-start; gap: 6px; height: 36px; margin-top: 12px; padding: 0 12px 0 14px; border-radius: 999px; background: #fff; color: var(--text); font-size: 14px; font-weight: 700; white-space: nowrap; box-shadow: inset 0 0 0 1px rgba(28, 25, 23, 0.16), 0 1px 2px rgba(28, 25, 23, 0.06); transition-property: background-color, color, box-shadow, transform; transition-duration: 150ms; transition-timing-function: ease-out; }
+  .w-more:hover { background: var(--accent); color: #fff; box-shadow: none; }
+  .w-more:active { transform: scale(0.97); }
+  .w-more .ico { width: 15px; height: 15px; transition: transform 150ms var(--ease); }
+  .w-more:hover .ico { transform: translateX(2px); }
+  @media (max-width: 640px) {
+    /* 모바일 이동 탭 */
+    .top .wrap { height: auto; flex-wrap: wrap; row-gap: 0; }
+    .logo { height: 60px; }
+    .nav { position: relative; display: flex; width: calc(100% + 2 * var(--pad)); margin: 0 calc(-1 * var(--pad)); padding: 0 var(--pad); gap: 22px; overflow-x: auto; scrollbar-width: none; border-top: 1px solid var(--line); }
+    .nav::-webkit-scrollbar { display: none; }
+    .nav a, .nav a:nth-child(3) { display: block; flex: none; padding: 11px 0 10px; font-size: 15px; color: var(--text-3); box-shadow: inset 0 -2px 0 transparent; transition: color 150ms ease-out, box-shadow 150ms ease-out; }
+    .nav a.on { color: var(--text); box-shadow: inset 0 -2px 0 var(--text); }
+    section { scroll-margin-top: 108px; }
+    .why-stat.dark > span { font-size: 23px; }
+    .why-list h3 { font-size: 18px; }
+    .why-list p { font-size: 16px; }
+    .why-card p { font-size: 17px; }
+    .flow p { font-size: 15px; }
+    .pspec li { font-size: 15px; }
+    .opt-head p br, .opt-list p br { display: none; }
+  }
 </style>
 </head>
 <body>
@@ -717,7 +751,7 @@
     </picture>
     <div class="wrap">
       <p class="hero-sub"><span class="hero-logos"><img src="img/kcc-logo-hero.png" srcset="img/kcc-logo-hero@2x.png 2x" width="145" height="80" alt="KCC"><img class="lx" src="img/lx-zin-logo-white.png" srcset="img/lx-zin-logo-white@2x.png 2x" width="114" height="23" alt="LX Z:IN"><b>공장직영</b></span><span class="hero-one">실측부터 제작, 시공까지 원스탑</span></p>
-      <h1>고민되는 샤시교체, 시공한<br>현장을 먼저 보고 결정하세요</h1>
+      <h1>고민되는 샤시교체,<br>시공한 현장을 먼저 보고 <span class="nw">결정하세요</span></h1>
       <p class="lead">직접 시공한 현장 사진과 과정을<br class="m-br"> 네이버 블로그에서 확인하세요.</p>
       <div class="actions">
         <a class="btn btn-naver" href="https://blog.naver.com/bounwin" target="_blank" rel="noopener"><span class="nmark" aria-hidden="true"><svg><use href="#i-nblog"/></svg></span> 블로그에서 시공 사례 보기</a>
@@ -731,19 +765,19 @@
       <div class="why-top">
         <div>
           <p class="eyebrow">회사소개</p>
-          <h2 id="about-title">많이 해 봤고,<br>끝까지 책임집니다</h2>
+          <h2 id="about-title">꼼꼼하게 시공하고,<br>끝까지 책임집니다</h2>
         </div>
         <p class="why-lead">제작부터 실측, 시공, AS까지<br>보운창호가 직접 합니다.</p>
       </div>
       <div class="why-grid">
         <figure class="why-photo"><picture><source type="image/webp" srcset="img/company-sm.webp 720w, img/company.webp 1240w" sizes="(max-width: 1200px) 100vw, 1120px"><img src="img/company.jpg" width="1240" height="930" loading="lazy" alt="KCC 창호 간판이 걸린 보운창호 사업장과 창호 자재"></picture></figure>
-        <div class="why-stat dark"><span>누적 <br class="m-br">시공</span><strong class="tnum"><b class="count" data-to="2000">2,000</b><small>세대 이상</small></strong></div>
+        <div class="why-stat dark"><span>누적 <br class="m-br">시공</span><strong class="tnum"><b class="count" data-to="3000">3,000</b><small>세대 이상</small></strong></div>
         <div class="why-card"><span class="why-logo"><img src="img/ohouse-logo-lg.png" srcset="img/ohouse-logo-lg@2x.png 2x" width="198" height="56" alt="오늘의집"></span><div><p>보운창호는 <mark class="oh-mark">오늘의집 등록업체</mark>로서 <br class="keep">오늘의집 공사도 시공 가능합니다.</p></div></div>
         <div class="why-stat warranty"><div class="w-txt"><div><span>무상보증기간</span><a class="w-more" href="warranty.html" target="_blank" rel="noopener">보증 기준 자세히 보기 <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></div><strong class="tnum">10<small>년</small></strong></div><picture><source type="image/webp" srcset="img/warranty-sticker.webp"><img src="img/warranty-sticker.png" width="314" height="393" loading="lazy" alt="창호몸체 10년 무상보증 스티커"></picture></div>
       </div>
       <ul class="why-list">
-        <li><span class="why-ico"><svg class="ico"><use href="#i-users"/></svg></span><div><h3>제작 · 시공 · 실측 · AS팀</h3><p>공정에 맞게 전문 인력을 배치해 실측과 시공 일정을 유연하게 잡을 수 있으며 <br class="d-br">AS 대응이 빠르고 정확합니다.</p></div></li>
-        <li><span class="why-ico"><svg class="ico"><use href="#i-clock"/></svg></span><div><h3>살면서도 원데이 시공</h3><p>거주 세대인 경우라도 하루 만에 철거부터 <br class="m-br">시공 및 마감까지 <br class="pc-br">빠르고 완벽하게 시공합니다.</p></div></li>
+        <li><span class="why-ico"><svg class="ico"><use href="#i-users"/></svg></span><div><h3>제작 · 시공 · 실측 · AS팀</h3><p>공정에 맞게 전문 인력을 배치해 실측과 시공 일정을 유연하게 잡을 수 있으며 <span class="nw">AS 대응이</span> 빠르고 정확합니다.</p></div></li>
+        <li><span class="why-ico"><svg class="ico"><use href="#i-clock"/></svg></span><div><h3>살면서도 원데이 시공</h3><p>거주 세대인 경우라도 하루 만에 철거부터 <span class="nw">시공 및 마감까지</span> 빠르고 완벽하게 시공합니다.</p></div></li>
       </ul>
     </div>
   </section>
@@ -1078,7 +1112,7 @@
       <div class="feat">
         <div class="feat-head"><h3>특징 및 장점</h3><span>아이콘을 누르면 설명이 열립니다</span></div>
         <div class="feat-icons"><button type="button" aria-expanded="false" aria-controls="ft-1"><span class="fi"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M17 38V14a5 5 0 0 1 10 0v24"/><circle cx="22" cy="45" r="8"/><path class="acc" d="M22 22v19"/><circle class="accf" cx="22" cy="45" r="3.6"/><path d="M40 8v48M48 8v48M56 8v48"/><path class="acc" d="M42 16h4M42 26h4M42 36h4M42 46h4"/></svg></span><b>단열성</b></button><button type="button" aria-expanded="false" aria-controls="ft-2"><span class="fi"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M6 10l8 8 8-8 8 8"/><path class="acc" d="M28 22l10-10 6 6 12-12"/><path d="M48 6h8v8"/><path d="M6 36h52"/><path class="acc" d="M6 43h52"/><path d="M6 50h52"/><path d="M12 57h0M22 57h0M32 57h0M42 57h0M52 57h0"/></svg></span><b>기밀성</b></button><button type="button" aria-expanded="false" aria-controls="ft-3"><span class="fi"><svg viewBox="0 0 64 64" aria-hidden="true"><g transform="rotate(38 32 34)"><rect x="28" y="40" width="8" height="19" rx="4"/><path d="M21 40h22"/><path d="M23 40V22c0-7 18-7 18 0v18"/><path class="acc" d="M23 30h18"/></g><path class="acc" d="M50 46c0 2.6-1.6 4-3.4 4s-3.4-1.4-3.4-4 3.4-6.5 3.4-6.5 3.4 3.9 3.4 6.5z"/><path d="M12 7v8M8 11h8M54 12v6M51 15h6"/></svg></span><b>심미성</b></button><button type="button" aria-expanded="false" aria-controls="ft-4"><span class="fi"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 5l15 6v11c0 9-6.5 15-15 19-8.5-4-15-10-15-19V11z"/><path class="acc" d="M25 22l5 5 9-10"/><path d="M13 42l-5 2.5 24 10 24-10-5-2.5"/><path d="M8 51l24 10 24-10"/></svg></span><b>내구성</b></button><button type="button" aria-expanded="false" aria-controls="ft-5"><span class="fi"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 6v52M18 6v52"/><rect x="14" y="24" width="8" height="14" rx="2"/><path class="acc" d="M20 30l22 7" stroke-width="5"/><path d="M38 12a21 21 0 0 1-2 41"/><path d="M41 56l-5-3 3-5"/></svg></span><b>사용성</b></button></div>
-        <div class="feat-panels"><div class="feat-body" id="ft-1" role="region" aria-label="단열성"><div><div class="feat-in"><b>단열성</b><p>재질(U-PVC)의 매우 낮은 열전도율과 우수한 기밀재의 사용, <br>다격실 구조의 설계로 창을 통한 에너지 손실을 막아주기 때문에 <br>냉난방 에너지 절감에 효과적입니다.</p></div></div></div><div class="feat-body" id="ft-2" role="region" aria-label="기밀성"><div><div class="feat-in"><b>기밀성</b><p>용접식으로 제작되는 창호는 우수한 기밀재의 사용으로 <br>통기량을 극소화하여 밀폐성이 우수합니다. <br>다양한 두께의 유리를 적용할 수 있어 <br>외부의 소음을 효과적으로 차단할 수 있습니다.</p></div></div></div><div class="feat-body" id="ft-3" role="region" aria-label="심미성"><div><div class="feat-in"><b>심미성</b><p>창틀이 창짝을 감싸는 구조로 안정감을 주며 <br>내충격·내후성이 보강된 칼라의 목무늬 필름을 적용하여 <br>고급스러운 실내분위기를 연출할 수 있습니다.</p></div></div></div><div class="feat-body" id="ft-4" role="region" aria-label="내구성"><div><div class="feat-in"><b>내구성</b><p>용접식 제작과 내부 물막이턱 높이 증대, <br>창짝과 창틀 레일의 오버랩 구조의 설계로 빗물이 스며들 우려가 적습니다. <br>시공 시의 경사 변화에 의한 이탈을 방지하기 위해 <br>걸림치수의 증대 및 적정한 스틸 보강심을 사용하여 내풍압 강도를 향상 시켰습니다. <br>염분, 산, 알칼리, 유해가스 등에도 강하므로 <br>어느 지역, 어떤 조건에서도 부식의 우려가 적습니다.</p></div></div></div><div class="feat-body" id="ft-5" role="region" aria-label="사용성"><div><div class="feat-in"><b>사용성</b><p>홈 바퀴 형태의 전용호차 사용과 요홈 형태의 레일을 적용하여 <br>고하중의 복층유리도 유연하게 열리고 닫힙니다. <br>대형 창짝에는 높낮이 조절용 호차를 적용하여 <br>창짝의 수직과 수평을 손쉽게 조절할 수 있습니다.</p></div></div></div></div>
+        <div class="feat-panels"><div class="feat-body" id="ft-1" role="region" aria-label="단열성"><div><div class="feat-in"><b>단열성</b><p>재질(U-PVC)의 매우 낮은 열전도율과 우수한 기밀재의 사용, 다격실 구조의 설계로 창을 통한 에너지 손실을 막아주기 때문에 냉난방 에너지 절감에 효과적입니다.</p></div></div></div><div class="feat-body" id="ft-2" role="region" aria-label="기밀성"><div><div class="feat-in"><b>기밀성</b><p>용접식으로 제작되는 창호는 우수한 기밀재의 사용으로 통기량을 극소화하여 밀폐성이 우수합니다. <br>다양한 두께의 유리를 적용할 수 있어 외부의 소음을 효과적으로 차단할 수 있습니다.</p></div></div></div><div class="feat-body" id="ft-3" role="region" aria-label="심미성"><div><div class="feat-in"><b>심미성</b><p>창틀이 창짝을 감싸는 구조로 안정감을 주며 <span class="nw">내충격·내후성</span>이 보강된 칼라의 목무늬 필름을 적용하여 고급스러운 실내분위기를 연출할 수 있습니다.</p></div></div></div><div class="feat-body" id="ft-4" role="region" aria-label="내구성"><div><div class="feat-in"><b>내구성</b><p>용접식 제작과 내부 물막이턱 높이 증대, 창짝과 창틀 레일의 오버랩 구조의 설계로 빗물이 스며들 우려가 적습니다. <br>시공 시의 경사 변화에 의한 이탈을 방지하기 위해 걸림치수의 증대 및 적정한 스틸 보강심을 사용하여 내풍압 강도를 향상 시켰습니다. <br>염분, 산, 알칼리, 유해가스 등에도 강하므로 어느 지역, 어떤 조건에서도 부식의 우려가 적습니다.</p></div></div></div><div class="feat-body" id="ft-5" role="region" aria-label="사용성"><div><div class="feat-in"><b>사용성</b><p>홈 바퀴 형태의 전용호차 사용과 요홈 형태의 레일을 적용하여 고하중의 복층유리도 유연하게 열리고 닫힙니다. <br>대형 창짝에는 높낮이 조절용 호차를 적용하여 창짝의 수직과 수평을 손쉽게 조절할 수 있습니다.</p></div></div></div></div>
       </div>
       <div class="pbrands" role="tablist" aria-label="브랜드" data-tabs>
         <button type="button" role="tab" data-t="b-kcc" aria-selected="false"><img src="img/kcc-logo.png" srcset="img/kcc-logo@2x.png 2x" width="72" height="40" alt=""><span>KCC 창호</span></button>
@@ -1098,7 +1132,7 @@
               <h4>와이드빌 단창 118</h4>
               <div class="pspec pspec-feat"><h5>특징</h5><ul><li>핸들을 달 수 있어 여닫기 편하고 외관이 단정함</li><li>레일 높이를 25mm로 올려 빗물을 더 잘 막음</li><li>안쪽 물막이턱을 10mm로 넓혀 묵직한 인상</li><li>바깥 면에 날씨에 강한 ASA 색상 적용 가능</li></ul></div>
               <div class="pspec-grid">
-                <div class="pspec"><h5>제품 용도</h5><ul><li>아파트·주택·빌라 거실 분합창 (발코니 바깥쪽에 쓸 때는 5층 이하)</li></ul></div>
+                <div class="pspec"><h5>제품 용도</h5><ul><li>아파트·주택·빌라 거실 분합창<span class="li-sub">발코니 바깥쪽에 <span class="nw">쓸 때는</span> 5층 이하</span></li></ul></div>
                 <div class="pspec"><h5>색상</h5><ul><li>외부: White, ASA</li><li>내부: White, 인테리어필름</li></ul></div>
                 <div class="pspec"><h5>유리 두께</h5><ul><li class="tnum">16~22mm</li></ul></div>
                 <div class="pspec"><h5>창틀 폭</h5><ul><li class="tnum">118mm</li></ul></div>
@@ -1136,7 +1170,7 @@
               <h4>와이드빌 이중창 230</h4>
               <div class="pspec pspec-feat"><h5>특징</h5><ul><li>핸들을 달 수 있어 여닫기 편하고 외관이 단정함</li><li>레일 높이를 25mm로 올려 빗물을 더 잘 막음</li><li>안쪽 물막이턱을 10mm로 넓혀 묵직한 인상</li><li>바깥 면에 날씨에 강한 ASA 색상 적용 가능</li></ul></div>
               <div class="pspec-grid">
-                <div class="pspec"><h5>제품 용도</h5><ul><li>아파트·주택·빌라 거실 분합창 (발코니 바깥쪽에 쓸 때는 5층 이하)</li></ul></div>
+                <div class="pspec"><h5>제품 용도</h5><ul><li>아파트·주택·빌라 거실 분합창<span class="li-sub">발코니 바깥쪽에 <span class="nw">쓸 때는</span> 5층 이하</span></li></ul></div>
                 <div class="pspec"><h5>색상</h5><ul><li>외부: White, ASA</li><li>내부: White, 인테리어필름</li></ul></div>
                 <div class="pspec"><h5>유리 두께</h5><ul><li class="tnum">16~22mm</li></ul></div>
                 <div class="pspec"><h5>창틀 폭</h5><ul><li class="tnum">228mm</li></ul></div>
@@ -1535,6 +1569,22 @@ document.documentElement.classList.add('js');
     [].slice.call(document.querySelectorAll('.hi-group')).forEach(function (g) { hio.observe(g); });
   } else {
     [].slice.call(document.querySelectorAll('.hi-group')).forEach(function (g) { g.classList.add('on'); });
+  }
+  var nav = document.querySelector('.nav'), navLinks = [].slice.call(document.querySelectorAll('.nav a[href^="#"]')), cur;
+  if (nav && 'IntersectionObserver' in window) {
+    var setOn = function (id) {
+      if (id === cur) return;
+      cur = id;
+      navLinks.forEach(function (a) {
+        var on = a.getAttribute('href') === '#' + id;
+        a.classList.toggle('on', on);
+        if (on && nav.scrollWidth > nav.clientWidth) nav.scrollTo({ left: a.offsetLeft - 20, behavior: 'smooth' });
+      });
+    };
+    var nio = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) setOn(e.target.id); });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    navLinks.forEach(function (a) { var s = document.querySelector(a.getAttribute('href')); if (s) nio.observe(s); });
   }
   var fb = [].slice.call(document.querySelectorAll('.feat-icons button'));
   fb.forEach(function (b) {

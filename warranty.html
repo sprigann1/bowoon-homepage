@@ -165,6 +165,22 @@
     .period.main .yr { color: var(--gold-ink); }
     .period, .notes, .excl li { break-inside: avoid; }
   }
+  /* 글자 크기·줄바꿈 정리 */
+  li { text-wrap: pretty; }
+  .nw { white-space: nowrap; }
+  .intro .lead, .sec-head p, .ask p, .period li, .excl li { text-wrap: balance; }
+  .btn { white-space: nowrap; }
+  footer li { white-space: nowrap; }
+  .period h3 { font-size: 22px; }
+  @media (max-width: 640px) {
+    .summary li { align-items: center; gap: 2px; padding: 16px 8px; text-align: center; }
+    .summary span { font-size: 15px; white-space: nowrap; }
+    .summary b { font-size: 34px; }
+    .summary b small { font-size: 16px; }
+    .period h3 { font-size: 21px; }
+    .period li { font-size: 15.5px; }
+    .ask .btn { padding: 0 14px; }
+  }
 </style>
 </head>
 <body>
@@ -193,7 +209,7 @@
       <div>
         <p class="eyebrow">품질보증 안내</p>
         <h1 id="w-title">보운창호 무상보증 안내</h1>
-        <p class="lead">보운창호가 시공한 창호의 부위별 무상보증 기간과<br> 무상 보증이 되지 않는 경우를 안내합니다.</p>
+        <p class="lead">보운창호가 시공한 창호의 부위별 무상보증 기간과 <br class="d-br">무상 보증이 되지 않는 경우를 안내합니다.</p>
         <ul class="summary" aria-label="보증기간 요약">
           <li><span>주요 몸체</span><b class="tnum">10<small>년</small></b></li>
           <li><span>하드웨어 등</span><b class="tnum">2<small>년</small></b></li>
@@ -222,10 +238,9 @@
           <div class="period-top"><h3>하드웨어 등</h3><p class="yr tnum">2<small>년</small></p></div>
           <ul>
             <li>하드웨어 파손에 의한 심한 누기 및 개폐 불량</li>
-            <li>잠금장치(핸들, 크리센트 등)의 파손, 변형에 의한 잠금 불량</li>
+            <li>잠금장치(핸들, <span class="nw">크리센트 등)의</span> 파손, 변형에 의한 잠금 불량</li>
             <li>롤러 파손 또는 변형에 의한 개폐 불량</li>
-            <li>벽체와 창틀 사이의 실리콘, <br class="d-br">유리와 창짝 <br class="m-br">사이의 실리콘 틈 발생으로 인한 누수<em>건물 벽체 균열(크랙), 도장 박리에 의한 누수는 제외합니다.</em></li>
-            <li>복층 유리 결로 현상 발생</li>
+            <li>벽체와 창틀 사이의 실리콘, <br class="d-br">유리와 창짝 <br class="m-br">사이의 실리콘 틈 발생으로 인한 누수<em>건물 벽체 균열(크랙), <span class="nw">도장 박리에</span> 의한 누수는 제외합니다.</em></li>
           </ul>
         </article>
         <article class="period">
@@ -255,12 +270,12 @@
       <ol class="excl">
         <li>건축물의 훼손 및 변형 등으로 인한 창호 품질의 문제 <br class="d-br">(창문의 변형 및 뒤틀림, 파손 등)</li>
         <li>공사 범위 외에서 누수가 유입되어 발생한 하자 <br class="d-br">(건물 골조, 크랙 등)</li>
-        <li>생활 환경 조건에 의한 자연적인 결로 현상과 <br class="d-br">이로 인한 2차 피해 <br class="d-br">(창틀 결로수 고임, 곰팡이 발생 등)</li>
+        <li>생활 환경 조건에 의한 자연적인 결로 현상과 <br class="d-br"><span class="nw">이로 인한</span> 2차 피해 <br class="d-br">(창틀 결로수 고임, 곰팡이 발생 등)</li>
         <li>시간 경과에 따른 제품 표면 변색 및 <br class="d-br">유리, 한지, 실란트의 오염 등</li>
         <li>고객 요청에 따른 임의 변경, 타 용도 사용, <br class="d-br">오사용, 조작 미숙 등 사용설명서 미숙지로 인한 하자</li>
         <li>설계 품질을 초과하는 천재지변, 자연재해, <br class="d-br">불가항력적인 인적·물적 피해 등</li>
         <li>유리 표면 또는 내부에 소비자가 임의로 부착한 <br class="d-br">필름 또는 스티커 등으로 인하여 발생한 하자</li>
-        <li>외벽 도장 박리에 의한 <br class="d-br">실리콘 들뜸 시 발생한 누수</li>
+        <li>외벽 도장 박리에 의한 실리콘 들뜸 시 발생한 누수</li>
       </ol>
     </div>
   </section>
