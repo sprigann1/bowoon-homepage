@@ -670,7 +670,7 @@
   }
   /* 2026-12-09 수정 요청 반영 */
   .nav a { font-size: 17px; color: var(--text-2); box-shadow: inset 0 -2px 0 transparent; transition: color 150ms var(--ease), box-shadow 150ms var(--ease); }
-  .nav a:hover { color: var(--text); box-shadow: inset 0 -2px 0 var(--text); }
+  .nav a:hover { color: var(--kcc); }
   .why-stat.dark { align-items: center; }
   .ds-in { display: flex; flex-direction: column; gap: 20px; }
   .why-stat.dark strong { font-size: 58px; }
@@ -711,6 +711,23 @@
     .why-card p { font-size: 15.5px; }
     .pspec h5 { font-size: 17px; }
     .pspec li { font-size: 16px; }
+  }
+  /* 2026-12-10 수정 요청 반영 */
+  .pspec-grid { grid-template-columns: minmax(0, 1fr) max-content; column-gap: 28px; max-width: none; }
+  .pspec h5 { font-size: 16.2px; }
+  .pspec li { font-size: 15.3px; }
+  @media (max-width: 640px) {
+    .hero-logos b { line-height: 14px; }
+    .nav { gap: 0; justify-content: space-between; padding: 0 16px; }
+    .site { position: relative; }
+    .site-bar .blogo { position: absolute; top: 18px; right: 16px; margin-top: 0; }
+    .site-bar .blogo.lx { top: 22px; }
+    .places { flex-wrap: nowrap; gap: 4px; }
+    .places button { height: 30px; padding: 0 7px; font-size: 12px; }
+    .pspec-grid { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); }
+    .pspec-grid > .pspec:nth-child(-n+2) { grid-column: 1 / -1; }
+    .pspec h5 { font-size: 15.3px; }
+    .pspec li { font-size: 14.4px; }
   }
 </style>
 </head>
@@ -783,7 +800,7 @@
         <figure class="why-photo"><picture><source type="image/webp" srcset="img/company-sm.webp 720w, img/company.webp 1240w" sizes="(max-width: 1200px) 100vw, 1120px"><img src="img/company.jpg" width="1240" height="930" loading="lazy" alt="KCC 창호 간판이 걸린 보운창호 사업장과 창호 자재"></picture></figure>
         <div class="why-stat dark"><div class="ds-in"><span>누적 <br class="m-br">시공</span><strong class="tnum"><b class="count" data-to="3000">3,000</b><small>세대 이상</small></strong></div></div>
         <div class="why-card"><span class="why-logo"><img src="img/ohouse-logo-lg.png" srcset="img/ohouse-logo-lg@2x.png 2x" width="198" height="56" alt="오늘의집"></span><div><p>보운창호는 <mark class="oh-mark">오늘의집 등록업체</mark>로서 <br class="keep">오늘의집 공사도 시공 가능합니다.</p></div></div>
-        <div class="why-stat warranty"><div class="w-txt"><div><span>무상보증기간</span><a class="w-more" href="warranty.html" target="_blank" rel="noopener">보증 기준 자세히 보기 <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></div><strong class="tnum">10<small>년</small></strong></div><picture><source type="image/webp" srcset="img/warranty-sticker.webp"><img src="img/warranty-sticker.png" width="314" height="393" loading="lazy" alt="창호몸체 10년 무상보증 스티커"></picture></div>
+        <div class="why-stat warranty"><div class="w-txt"><div><span>무상보증기간</span><a class="w-more" href="warranty.html" target="_blank" rel="noopener">보증기준 상세보기</a></div><strong class="tnum">10<small>년</small></strong></div><picture><source type="image/webp" srcset="img/warranty-sticker.webp"><img src="img/warranty-sticker.png" width="314" height="393" loading="lazy" alt="창호몸체 10년 무상보증 스티커"></picture></div>
       </div>
       <ul class="why-list">
         <li><span class="why-ico"><svg class="ico"><use href="#i-users"/></svg></span><div><h3>제작 · 시공 · 실측 · AS팀</h3><p>공정에 맞게 전문 인력을 배치해 실측과 시공 일정을 <br class="pc-br">유연하게 잡을 수 있으며 AS 대응이 빠르고 정확합니다.</p></div></li>
@@ -845,7 +862,7 @@
         </figure>
         <ol class="opt-list">
           <li><span class="opt-k">복층유리 두께</span><strong class="tnum">28<small>mm</small></strong><p>대다수 업체에서 사용하는 26mm보다 넓은<br>28mm 복층유리를 적용하여 제작합니다.<br>유리 사이 공기층이 넓어져 단열과 방음에 유리합니다.</p></li>
-          <li><span class="opt-k">유리사양</span><strong>더블로이</strong><p>열을 반사하는 은(Ag) 코팅층을 두 겹으로 입힌<br><span class="nw">로이(Low-E)</span> 유리를 적용 단열성능이 30% 올라갑니다.<br>여름 햇볕의 열은 막고 겨울 실내 온기는 지켜 <br class="d-br">냉난방비와 결로를 줄여 줍니다.</p></li>
+          <li><span class="opt-k">유리사양</span><strong>더블로이</strong><p>열을 반사하는 은(Ag) 코팅층을 두 겹으로 입힌<br><span class="nw">로이(Low-E)</span> 유리를 적용 단열성능이 30% 올라갑니다.<br>여름 햇볕의 열은 막고 겨울 실내 온기는 지켜 <br class="d-br">냉난방비와 <br class="m-br">결로를 줄여 줍니다.</p></li>
           <li><span class="opt-k">아르곤 가스</span><strong class="tnum">80<small>% 이상</small></strong><p>유리 사이에 정품 아르곤 가스를 80% 이상 채웁니다.<br>공기보다 열을 덜 전해 창가 냉기를 줄여 줍니다.</p></li>
           <li><span class="opt-k">단열 간봉</span><strong>복합단열소재</strong><p class="hi-group">복층유리 두 장 사이를 띄워 주는 간봉을 열이 잘 새어나가는 <br class="d-br"><span class="xmark">알루미늄<svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M6 6L94 34"/><path pathLength="1" d="M94 6L6 34"/></svg></span>이 아닌 열이 잘 안 통하는 단열 소재로 적용합니다.<br>유리 가장자리로 새는 열을 줄여 결로를 줄여 줍니다.</p></li>
           <li><span class="opt-k">핸들</span><strong>자동핸들</strong><p>창을 닫으면 별도로 잠그지 않아도 자동으로 잠깁니다.<br>창 잠그는 것을 깜빡해도 걱정이 없습니다.</p></li>
@@ -1130,10 +1147,10 @@
       <div class="pbrand tabpanel" id="b-kcc">
         <div class="pseg" role="tablist" aria-label="KCC 창호 구분" data-tabs><button type="button" role="tab" data-t="kcc-gen" aria-selected="false">일반창호</button><button type="button" role="tab" data-t="kcc-bal" aria-selected="false">발코니창호</button></div>
       <div class="pline tabpanel" id="kcc-gen">
-        <p class="pline-lead">KCC 일반창호는 거실 분합창, 주방 출입문, 계단실 창처럼 집 안 곳곳의 쓰임에 맞춘 창호입니다.</p>
+        <p class="pline-lead">KCC 일반창호는 거실 분합창, 주방 출입문, 계단실 창처럼 <br class="m-br">집 안 곳곳의 쓰임에 맞춘 창호입니다.</p>
         <div class="pcat" role="tablist" aria-label="창호 종류" data-tabs><button type="button" role="tab" data-t="kg-1" aria-selected="false">단창</button><button type="button" role="tab" data-t="kg-2" aria-selected="false">이중창</button><button type="button" role="tab" data-t="kg-3" aria-selected="false">터닝도어</button><button type="button" role="tab" data-t="kg-4" aria-selected="false">프로젝트창</button></div>
         <div class="pgroup tabpanel" id="kg-1">
-          <div class="pgroup-head"><p>창틀 하나에 창이 한 겹. 거실 분합창이나 실내창처럼 공간을 넓게 쓰고 싶을 때 고릅니다.</p></div>
+          <div class="pgroup-head"><p>창틀 하나에 창이 한 겹. 거실 분합창이나 실내창처럼 <br class="m-br">공간을 넓게 쓰고 싶을 때 고릅니다.</p></div>
           <div class="psub" role="tablist" aria-label="제품" data-tabs><button type="button" role="tab" data-t="kcc-g118" aria-selected="false">와이드빌 단창 118</button><button type="button" role="tab" data-t="kcc-g225" aria-selected="false">공틀일체형 미서기창 225</button></div>
           <div class="pcards">
           <article class="pcard tabpanel" id="kcc-g118">
@@ -1141,7 +1158,7 @@
               <h4>와이드빌 단창 118</h4>
               <div class="pspec pspec-feat"><h5>특징</h5><ul><li>핸들을 달 수 있어 여닫기 편하고 외관이 단정함</li><li>레일 높이를 25mm로 올려 빗물을 더 잘 막음</li><li>안쪽 물막이턱을 10mm로 넓혀 묵직한 인상</li><li>바깥 면에 날씨에 강한 ASA 색상 적용 가능</li></ul></div>
               <div class="pspec-grid">
-                <div class="pspec"><h5>제품 용도</h5><ul><li>아파트·주택·빌라 거실 분합창 (발코니 바깥쪽에 쓸 때는 5층 이하)</li></ul></div>
+                <div class="pspec"><h5>제품 용도</h5><ul><li>아파트·주택·빌라 거실 분합창 <span class="nw">(발코니 바깥쪽에 쓸 때는 5층 이하)</span></li></ul></div>
                 <div class="pspec"><h5>색상</h5><ul><li>외부: White, ASA</li><li>내부: White, 인테리어필름</li></ul></div>
                 <div class="pspec"><h5>유리 두께</h5><ul><li class="tnum">16~22mm</li></ul></div>
                 <div class="pspec"><h5>창틀 폭</h5><ul><li class="tnum">118mm</li></ul></div>
@@ -1171,7 +1188,7 @@
           </div>
         </div>
         <div class="pgroup tabpanel" id="kg-2">
-          <div class="pgroup-head"><p>창틀 하나에 창이 두 겹. 창 사이 공기층 덕분에 바깥 소음과 찬 공기를 한 번 더 막아 줍니다.</p></div>
+          <div class="pgroup-head"><p>창틀 하나에 창이 두 겹. 창 사이 공기층 덕분에 바깥 <br class="m-br">소음과 찬 공기를 한 번 더 막아 줍니다.</p></div>
           <div class="psub" role="tablist" aria-label="제품" data-tabs><button type="button" role="tab" data-t="kcc-g230" aria-selected="false">와이드빌 이중창 230</button></div>
           <div class="pcards">
           <article class="pcard tabpanel" id="kcc-g230">
@@ -1179,7 +1196,7 @@
               <h4>와이드빌 이중창 230</h4>
               <div class="pspec pspec-feat"><h5>특징</h5><ul><li>핸들을 달 수 있어 여닫기 편하고 외관이 단정함</li><li>레일 높이를 25mm로 올려 빗물을 더 잘 막음</li><li>안쪽 물막이턱을 10mm로 넓혀 묵직한 인상</li><li>바깥 면에 날씨에 강한 ASA 색상 적용 가능</li></ul></div>
               <div class="pspec-grid">
-                <div class="pspec"><h5>제품 용도</h5><ul><li>아파트·주택·빌라 거실 분합창 (발코니 바깥쪽에 쓸 때는 5층 이하)</li></ul></div>
+                <div class="pspec"><h5>제품 용도</h5><ul><li>아파트·주택·빌라 거실 분합창 <span class="nw">(발코니 바깥쪽에 쓸 때는 5층 이하)</span></li></ul></div>
                 <div class="pspec"><h5>색상</h5><ul><li>외부: White, ASA</li><li>내부: White, 인테리어필름</li></ul></div>
                 <div class="pspec"><h5>유리 두께</h5><ul><li class="tnum">16~22mm</li></ul></div>
                 <div class="pspec"><h5>창틀 폭</h5><ul><li class="tnum">228mm</li></ul></div>
@@ -1193,7 +1210,7 @@
           </div>
         </div>
         <div class="pgroup tabpanel" id="kg-3">
-          <div class="pgroup-head"><p>손잡이를 돌려 여닫는 문 형태의 창호. 주방 출입문, 실외기실 입구, 중문에 씁니다.</p></div>
+          <div class="pgroup-head"><p>손잡이를 돌려 여닫는 문 형태의 창호. 주방 출입문, <br class="m-br">실외기실 입구, 중문에 씁니다.</p></div>
           <div class="psub" role="tablist" aria-label="제품" data-tabs><button type="button" role="tab" data-t="kcc-td140" aria-selected="false">고단열 터닝도어 140</button></div>
           <div class="pcards">
           <article class="pcard tabpanel" id="kcc-td140">
@@ -1203,7 +1220,7 @@
               <div class="pspec-grid">
                 <div class="pspec"><h5>제품 용도</h5><ul><li>아파트·단독주택·고급빌라 주방 출입문, 확장형 중문, 실외기실 입구</li></ul></div>
                 <div class="pspec"><h5>색상</h5><ul><li>외부: White, ASA</li><li>내부: White, 인테리어필름</li></ul></div>
-                <div class="pspec"><h5>유리 두께</h5><ul><li class="tnum">22~42mm (단열·차음 판넬 가능)</li></ul></div>
+                <div class="pspec"><h5>유리 두께</h5><ul><li class="tnum">22~42mm <span class="nw">(단열·차음 판넬 가능)</span></li></ul></div>
                 <div class="pspec"><h5>창틀 폭</h5><ul><li class="tnum">140mm</li></ul></div>
               </div>
             </div>
@@ -1215,7 +1232,7 @@
           </div>
         </div>
         <div class="pgroup tabpanel" id="kg-4">
-          <div class="pgroup-head"><p>창짝을 밀어 여는 작은 창. 계단실, 주방, 욕실처럼 크기가 작은 창 자리에 씁니다.</p></div>
+          <div class="pgroup-head"><p>창짝을 밀어 여는 작은 창. 계단실, 주방, 욕실처럼 <br class="m-br">크기가 작은 창 자리에 씁니다.</p></div>
           <div class="psub" role="tablist" aria-label="제품" data-tabs><button type="button" role="tab" data-t="kcc-pjf60" aria-selected="false">60mm 프로젝트창</button></div>
           <div class="pcards">
           <article class="pcard tabpanel" id="kcc-pjf60">
@@ -1223,7 +1240,7 @@
               <h4>60mm 프로젝트창</h4>
               <div class="pspec pspec-feat"><h5>특징</h5><ul><li>여러 두께의 유리를 쓸 수 있음</li><li>밖으로 밀어 열기, 아래로 당겨 열기, 옆으로 열기 중 선택</li><li>이중 실링과 넓힌 창짝 겹침으로 밀폐가 좋음</li></ul></div>
               <div class="pspec-grid">
-                <div class="pspec"><h5>제품 용도</h5><ul><li>단독주택·고급빌라 계단창, 주방, 욕실 / 숙박시설, 병원, 상가</li></ul></div>
+                <div class="pspec"><h5>제품 용도</h5><ul><li>단독주택·고급빌라 계단창, 주방, 욕실 <span class="nw">/ 숙박시설, 병원, 상가</span></li></ul></div>
                 <div class="pspec"><h5>색상</h5><ul><li>외부: White, ASA</li><li>내부: White, 인테리어필름</li></ul></div>
                 <div class="pspec"><h5>유리 두께</h5><ul><li class="tnum">16~26mm</li></ul></div>
                 <div class="pspec"><h5>창틀 폭</h5><ul><li class="tnum">60mm</li></ul></div>
@@ -1238,10 +1255,10 @@
         </div>
       </div>
       <div class="pline tabpanel" id="kcc-bal">
-        <p class="pline-lead">KCC 발코니창호는 바깥과 바로 맞닿는 발코니에 맞춰 단열과 기밀, 바람에 견디는 힘을 높인 창호입니다.</p>
+        <p class="pline-lead">KCC 발코니창호는 바깥과 바로 맞닿는 발코니에 맞춰 <br class="m-br">단열과 기밀, 바람에 견디는 힘을 높인 창호입니다.</p>
         <div class="pcat" role="tablist" aria-label="창호 종류" data-tabs><button type="button" role="tab" data-t="kb-1" aria-selected="false">단창</button><button type="button" role="tab" data-t="kb-2" aria-selected="false">이중창</button></div>
         <div class="pgroup tabpanel" id="kb-1">
-          <div class="pgroup-head"><p>창틀 하나에 창이 한 겹. 발코니 깊이가 얕거나 공간을 넓게 쓰고 싶을 때 고릅니다.</p></div>
+          <div class="pgroup-head"><p>창틀 하나에 창이 한 겹. 발코니 깊이가 얕거나 공간을 <br class="m-br">넓게 쓰고 싶을 때 고릅니다.</p></div>
           <div class="psub" role="tablist" aria-label="제품" data-tabs><button type="button" role="tab" data-t="p-140" aria-selected="false">뉴프라임 단창 140</button><button type="button" role="tab" data-t="p-145" aria-selected="false">프라임 E+ 단창 145</button></div>
           <div class="pcards">
           <article class="pcard tabpanel" id="p-140">
@@ -1279,7 +1296,7 @@
           </div>
         </div>
         <div class="pgroup tabpanel" id="kb-2">
-          <div class="pgroup-head"><p>창틀 하나에 창이 두 겹. 창 사이 공기층 덕분에 바깥 소음과 찬 공기를 한 번 더 막아 줍니다.</p></div>
+          <div class="pgroup-head"><p>창틀 하나에 창이 두 겹. 창 사이 공기층 덕분에 바깥 <br class="m-br">소음과 찬 공기를 한 번 더 막아 줍니다.</p></div>
           <div class="psub" role="tablist" aria-label="제품" data-tabs><button type="button" role="tab" data-t="p-242" aria-selected="false">프라임 이중창 242</button><button type="button" role="tab" data-t="p-250" aria-selected="false">프라임 E+ 이중창 250</button></div>
           <div class="pcards">
           <article class="pcard tabpanel" id="p-242">
@@ -1321,10 +1338,10 @@
       <div class="pbrand tabpanel" id="b-lx">
         <div class="pseg" role="tablist" aria-label="LX Z:IN 창호 구분" data-tabs><button type="button" role="tab" data-t="lx-gen" aria-selected="false">일반창호</button><button type="button" role="tab" data-t="lx-bal" aria-selected="false">발코니창호</button></div>
       <div class="pline tabpanel" id="lx-gen">
-        <p class="pline-lead">LX Z:IN 뷰프레임 일반창은 실내창, 후면 발코니창, 분합문, 실내 출입문, 소형창까지 쓰임별로 나뉩니다.</p>
+        <p class="pline-lead">LX Z:IN 뷰프레임 일반창은 실내창, 후면 발코니창, 분합문, <br class="m-br">실내 출입문, 소형창까지 쓰임별로 나뉩니다.</p>
         <div class="pcat" role="tablist" aria-label="창호 종류" data-tabs><button type="button" role="tab" data-t="lg-1" aria-selected="false">단창</button><button type="button" role="tab" data-t="lg-2" aria-selected="false">이중창</button><button type="button" role="tab" data-t="lg-3" aria-selected="false">터닝도어</button><button type="button" role="tab" data-t="lg-4" aria-selected="false">프로젝트창</button></div>
         <div class="pgroup tabpanel" id="lg-1">
-          <div class="pgroup-head"><p>창틀 하나에 창이 한 겹. 거실 분합창이나 실내창처럼 공간을 넓게 쓰고 싶을 때 고릅니다.</p></div>
+          <div class="pgroup-head"><p>창틀 하나에 창이 한 겹. 거실 분합창이나 실내창처럼 <br class="m-br">공간을 넓게 쓰고 싶을 때 고릅니다.</p></div>
           <div class="psub" role="tablist" aria-label="제품" data-tabs><button type="button" role="tab" data-t="lx-g130i" aria-selected="false">뷰프레임 단창 130I</button><button type="button" role="tab" data-t="lx-g230w" aria-selected="false">뷰프레임 광폭단창 230W</button></div>
           <div class="pcards">
           <article class="pcard tabpanel" id="lx-g130i">
@@ -1362,7 +1379,7 @@
           </div>
         </div>
         <div class="pgroup tabpanel" id="lg-2">
-          <div class="pgroup-head"><p>창틀 하나에 창이 두 겹. 창 사이 공기층 덕분에 바깥 소음과 찬 공기를 한 번 더 막아 줍니다.</p></div>
+          <div class="pgroup-head"><p>창틀 하나에 창이 두 겹. 창 사이 공기층 덕분에 바깥 <br class="m-br">소음과 찬 공기를 한 번 더 막아 줍니다.</p></div>
           <div class="psub" role="tablist" aria-label="제품" data-tabs><button type="button" role="tab" data-t="lx-g250i" aria-selected="false">뷰프레임 이중창 250I</button></div>
           <div class="pcards">
           <article class="pcard tabpanel" id="lx-g250i">
@@ -1384,7 +1401,7 @@
           </div>
         </div>
         <div class="pgroup tabpanel" id="lg-3">
-          <div class="pgroup-head"><p>손잡이를 돌려 여닫는 문 형태의 창호. 주방 출입문, 실외기실 입구, 중문에 씁니다.</p></div>
+          <div class="pgroup-head"><p>손잡이를 돌려 여닫는 문 형태의 창호. 주방 출입문, <br class="m-br">실외기실 입구, 중문에 씁니다.</p></div>
           <div class="psub" role="tablist" aria-label="제품" data-tabs><button type="button" role="tab" data-t="lx-td140" aria-selected="false">뷰프레임 터닝도어 140</button></div>
           <div class="pcards">
           <article class="pcard tabpanel" id="lx-td140">
@@ -1406,7 +1423,7 @@
           </div>
         </div>
         <div class="pgroup tabpanel" id="lg-4">
-          <div class="pgroup-head"><p>창짝을 밀어 여는 작은 창. 계단실, 주방, 욕실처럼 크기가 작은 창 자리에 씁니다.</p></div>
+          <div class="pgroup-head"><p>창짝을 밀어 여는 작은 창. 계단실, 주방, 욕실처럼 <br class="m-br">크기가 작은 창 자리에 씁니다.</p></div>
           <div class="psub" role="tablist" aria-label="제품" data-tabs><button type="button" role="tab" data-t="lx-sh60s" aria-selected="false">뷰프레임 프로젝트창 SH60S</button></div>
           <div class="pcards">
           <article class="pcard tabpanel" id="lx-sh60s">
@@ -1432,7 +1449,7 @@
         <p class="pline-lead">LX Z:IN 뷰프레임 발코니창은 슬림한 프레임으로 바깥 풍경을 넓게 보여 주는 발코니용 창호입니다.</p>
         <div class="pcat" role="tablist" aria-label="창호 종류" data-tabs><button type="button" role="tab" data-t="lb-1" aria-selected="false">단창</button><button type="button" role="tab" data-t="lb-2" aria-selected="false">이중창</button></div>
         <div class="pgroup tabpanel" id="lb-1">
-          <div class="pgroup-head"><p>창틀 하나에 창이 한 겹. 발코니 깊이가 얕거나 공간을 넓게 쓰고 싶을 때 고릅니다.</p></div>
+          <div class="pgroup-head"><p>창틀 하나에 창이 한 겹. 발코니 깊이가 얕거나 공간을 <br class="m-br">넓게 쓰고 싶을 때 고릅니다.</p></div>
           <div class="psub" role="tablist" aria-label="제품" data-tabs><button type="button" role="tab" data-t="lx-b140" aria-selected="false">뷰프레임 발코니 단창 140</button></div>
           <div class="pcards">
           <article class="pcard tabpanel" id="lx-b140">
@@ -1454,7 +1471,7 @@
           </div>
         </div>
         <div class="pgroup tabpanel" id="lb-2">
-          <div class="pgroup-head"><p>창틀 하나에 창이 두 겹. 창 사이 공기층 덕분에 바깥 소음과 찬 공기를 한 번 더 막아 줍니다.</p></div>
+          <div class="pgroup-head"><p>창틀 하나에 창이 두 겹. 창 사이 공기층 덕분에 바깥 <br class="m-br">소음과 찬 공기를 한 번 더 막아 줍니다.</p></div>
           <div class="psub" role="tablist" aria-label="제품" data-tabs><button type="button" role="tab" data-t="lx-b250" aria-selected="false">뷰프레임 발코니 이중창 250</button></div>
           <div class="pcards">
           <article class="pcard tabpanel" id="lx-b250">

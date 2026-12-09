@@ -36,6 +36,7 @@
   .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--pad); }
   .d-br { display: inline; }
   .m-br { display: none; }
+  .nw { white-space: nowrap; }
   .tnum { font-variant-numeric: tabular-nums; }
   .ico { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 
@@ -176,6 +177,27 @@
     .period h3 { font-size: 21px; }
     .ask .btn { padding: 0 14px; }
   }
+  /* 2026-12-10 수정 요청 반영 */
+  .summary b { font-size: 46px; }
+  .summary b small { font-size: 20.7px; }
+  .sticker img { width: 232px; }
+  .period .yr { font-size: 73.6px; }
+  .period .yr small { font-size: 25.3px; }
+  .period.main li { font-size: 17.6px; }
+  .period li em { color: #b3412f; }
+  .notes li span.ex { display: block; }
+  .notes li span.ex i, .notes li span.ex b { font-style: normal; font-weight: inherit; }
+  .excl li { grid-template-columns: 48px 1fr; }
+  .excl li::before { font-size: 28px; line-height: 1; padding-top: 1px; white-space: nowrap; }
+  @media (max-width: 640px) {
+    .summary b { font-size: 39.1px; }
+    .summary b small { font-size: 18.4px; }
+    .period .yr { font-size: 59.8px; }
+    .period.main li { font-size: 16px; }
+    .pc-only { display: none; }
+    .notes li span.ex { display: grid; grid-template-columns: auto 1fr; column-gap: 4px; }
+    .excl li { grid-template-columns: 38px 1fr; gap: 8px; }
+  }
 </style>
 </head>
 <body>
@@ -230,18 +252,13 @@
           </ul>
         </article>
         <article class="period">
-          <div class="period-top"><h3>하드웨어 등</h3><p class="yr tnum">2<small>년</small></p></div>
+          <div class="period-top"><h3>하드웨어 등 · 부품</h3><p class="yr tnum">2<small>년</small></p></div>
           <ul>
             <li>하드웨어 파손에 의한 심한 누기 및 개폐 불량</li>
-            <li>잠금장치(핸들, 크리센트 등)의 파손, 변형에 의한 잠금 불량</li>
+            <li>잠금장치(핸들, 크리센트 등)의 파손, 변형에 <br class="m-br">의한 잠금 불량</li>
             <li>롤러 파손 또는 변형에 의한 개폐 불량</li>
-            <li>벽체와 창틀 사이의 실리콘, <br class="d-br">유리와 창짝 <br class="m-br">사이의 실리콘 틈 발생으로 인한 누수<em>건물 벽체 균열(크랙), 도장 박리에 의한 누수는 제외합니다.</em></li>
-          </ul>
-        </article>
-        <article class="period">
-          <div class="period-top"><h3>부품</h3><p class="yr tnum">2<small>년</small></p></div>
-          <ul>
-            <li>방충망, 필터망 및 기밀재(모헤어, 필링피스, 가스켓 등)의 변형 및 손실</li>
+            <li>벽체와 창틀 사이의 실리콘, 유리와 창짝 사이의 <br class="m-br">실리콘 틈 발생으로 인한 누수<em>건물 벽체 균열(크랙), 도장 박리에 의한 <span class="nw">누수는 제외</span><span class="pc-only">합니다.</span></em></li>
+            <li>방충망, 필터망 및 기밀재<br class="m-br">(모헤어, 필링피스, 가스켓 등)의 변형 및 손실</li>
           </ul>
         </article>
       </div>
@@ -250,7 +267,7 @@
         <ul>
           <li>시간 경과에 따른 제품 표면의 변색, 유리 및 전자기기 부품의 보증기간은 1년으로 창호 보증기간과 다릅니다.</li>
           <li>본 제품 이외 타사 제품이 부착된 경우 품질보증이 불가합니다.</li>
-          <li>창호 부분 교체 시 교체한 제품만 품질보증 대상입니다.<span>예) 거실창만 교체하면 거실창만 보증하며, 창짝만 교체한 경우 창짝만 보증하고 창틀은 제외됩니다.</span></li>
+          <li>창호 부분 교체 시 교체한 제품만 품질보증 대상입니다.<span class="ex"><i>예)</i> <b>거실창만 교체하면 거실창만 보증하며, 창짝만 교체한 <br class="m-br">경우 창짝만 보증하고 창틀은 제외됩니다.</b></span></li>
         </ul>
       </div>
     </div>
@@ -260,17 +277,17 @@
     <div class="wrap">
       <div class="sec-head">
         <h2 id="excl-title">무상 보증이 되지 않는 경우</h2>
-        <p>아래의 경우는 무상 보증이 어렵고, A/S 비용이 추가로 발생할 수 있습니다.</p>
+        <p>아래의 경우는 무상 보증이 어렵고, A/S 비용이 <br class="m-br">추가로 발생할 수 있습니다.</p>
       </div>
       <ol class="excl">
         <li>건축물의 훼손 및 변형 등으로 인한 창호 품질의 문제 <br class="d-br">(창문의 변형 및 뒤틀림, 파손 등)</li>
-        <li>공사 범위 외에서 누수가 유입되어 발생한 하자 <br class="d-br">(건물 골조, 크랙 등)</li>
-        <li>생활 환경 조건에 의한 자연적인 결로 현상과 <br class="d-br">이로 인한 2차 피해 <br class="d-br">(창틀 결로수 고임, 곰팡이 발생 등)</li>
+        <li>공사 범위 외에서 누수가 유입되어 발생한 하자 <br class="d-br"><br class="m-br">(건물 골조, 크랙 등)</li>
+        <li>생활 환경 조건에 의한 자연적인 결로 현상과 <br class="d-br">이로 <br class="m-br">인한 2차 피해 (창틀 결로수 고임, 곰팡이 발생 등)</li>
         <li>시간 경과에 따른 제품 표면 변색 및 <br class="d-br">유리, 한지, 실란트의 오염 등</li>
-        <li>고객 요청에 따른 임의 변경, 타 용도 사용, <br class="d-br">오사용, 조작 미숙 등 사용설명서 미숙지로 인한 하자</li>
+        <li>고객 요청에 따른 임의 변경, 타 용도 사용, <br class="d-br">오사용, <br class="m-br">조작 미숙 등 사용설명서 미숙지로 인한 하자</li>
         <li>설계 품질을 초과하는 천재지변, 자연재해, <br class="d-br">불가항력적인 인적·물적 피해 등</li>
-        <li>유리 표면 또는 내부에 소비자가 임의로 부착한 <br class="d-br">필름 또는 스티커 등으로 인하여 발생한 하자</li>
-        <li>외벽 도장 박리에 의한 <br class="d-br">실리콘 들뜸 시 발생한 누수</li>
+        <li>유리 표면 또는 내부에 소비자가 임의로 부착한 <br class="d-br"><br class="m-br">필름 또는 스티커 등으로 인하여 발생한 하자</li>
+        <li>외벽 도장 박리에 의한 실리콘 들뜸 시 발생한 누수</li>
       </ol>
     </div>
   </section>
