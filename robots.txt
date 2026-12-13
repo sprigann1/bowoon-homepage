@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://bounwin.co.kr/sitemap.xml
+
+#DaumWebMasterTool:e2a22c157e7925ed5d5609ce3996ced1b8e2eda8aa34bf8d180b01dc8b8d2344:1A5u7eMXIdHic+ydal5Maw==
