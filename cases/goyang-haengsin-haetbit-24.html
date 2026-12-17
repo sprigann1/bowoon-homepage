@@ -42,7 +42,7 @@
 <dialog class="zoom" aria-label="사진 크게 보기"><img alt=""><button type="button" aria-label="닫기">×</button></dialog>
 <script>
 (function(){var d=document.querySelector('.zoom'),im=d.querySelector('img');
-document.querySelectorAll('.shots img').forEach(function(i){i.style.cursor='zoom-in';i.addEventListener('click',function(){im.src=i.currentSrc||i.src;im.alt=i.alt;d.showModal()})});
+document.querySelectorAll('.shots img').forEach(function(i){i.style.cursor='zoom-in';i.addEventListener('click',function(){var o=i.currentSrc||i.src;im.onerror=function(){im.onerror=null;im.src=o};im.src=i.src.replace(/img\/(cases\/)?([^\/]+)\.jpg$/,'img/cases/z/$2.webp');im.alt=i.alt;d.showModal()})});
 d.addEventListener('click',function(){d.close()});})();
 </script>
 <footer><div class="wrap">주식회사 보운창호 · 경기도 고양시 일산동구 지영로 201 · 010-3018-3039</div></footer>

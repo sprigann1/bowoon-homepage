@@ -1,5 +1,7 @@
 """시공사례 페이지 생성기.
 
+사진을 누르면 img/cases/z/<사진이름>.webp (가로 1600px 큰 사진)이 열린다. 없으면 페이지 사진을 그대로 크게 보여준다.
+
 cases/cases.json 을 읽어서 아래를 만든다.
 - cases/<slug>.html : 현장별 상세 페이지
 - cases/index.html  : 전체 시공사례 목록
@@ -117,10 +119,10 @@ def head(title, desc, url, image, prefix, og_type="website", ld=None):
 """
 
 
-ZOOM = """<dialog class="zoom" aria-label="사진 크게 보기"><img alt=""><button type="button" aria-label="닫기">×</button></dialog>
+ZOOM = r"""<dialog class="zoom" aria-label="사진 크게 보기"><img alt=""><button type="button" aria-label="닫기">×</button></dialog>
 <script>
 (function(){var d=document.querySelector('.zoom'),im=d.querySelector('img');
-document.querySelectorAll('.shots img').forEach(function(i){i.style.cursor='zoom-in';i.addEventListener('click',function(){im.src=i.currentSrc||i.src;im.alt=i.alt;d.showModal()})});
+document.querySelectorAll('.shots img').forEach(function(i){i.style.cursor='zoom-in';i.addEventListener('click',function(){var o=i.currentSrc||i.src;im.onerror=function(){im.onerror=null;im.src=o};im.src=i.src.replace(/img\/(cases\/)?([^\/]+)\.jpg$/,'img/cases/z/$2.webp');im.alt=i.alt;d.showModal()})});
 d.addEventListener('click',function(){d.close()});})();
 </script>
 """
