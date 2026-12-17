@@ -46,12 +46,17 @@ def logo(brand, prefix=""):
     """브랜드는 글자 대신 로고 이미지로."""
     if brand.startswith("LX"):
         return f'<img class="cblogo" src="{prefix}img/lx-zin-logo.png" width="73" height="14" alt="LX Z:IN">'
-    return f'<img class="cblogo" src="{prefix}img/kcc-logo.png" width="32" height="18" alt="KCC">'
+    return f'<img class="cblogo" src="{prefix}img/kcc-logo.png" width="43" height="24" alt="KCC">'
 
 
-def pic(src, w, h, alt, lazy=True, prefix=""):
+def pic(src, w, h, alt, lazy=True, prefix="", zoom=False):
+    z = f' data-zoom="{prefix}img/cases/z/{src.rsplit("/", 1)[-1]}.webp"' if zoom else ""
     return (f'<picture><source type="image/webp" srcset="{prefix}{src}.webp">'
-            f'<img src="{prefix}{src}.jpg" width="{w}" height="{h}" loading="{"lazy" if lazy else "eager"}" alt="{e(alt)}"></picture>')
+            f'<img src="{prefix}{src}.jpg" width="{w}" height="{h}" loading="{"lazy" if lazy else "eager"}" alt="{e(alt)}"{z}></picture>')
+
+
+def land(w, h):
+    return w > h
 
 
 def thumb(c, prefix=""):
@@ -119,11 +124,27 @@ def head(title, desc, url, image, prefix, og_type="website", ld=None):
 """
 
 
-ZOOM = r"""<dialog class="zoom" aria-label="사진 크게 보기"><img alt=""><button type="button" aria-label="닫기">×</button></dialog>
+ZOOM = r"""<dialog class="zoom" aria-label="사진 크게 보기"><div class="ztrack"></div><p class="zcap"></p>
+<button type="button" class="zbtn zclose" aria-label="닫기">×</button><button type="button" class="zbtn zprev" aria-label="이전 사진">‹</button><button type="button" class="zbtn znext" aria-label="다음 사진">›</button></dialog>
 <script>
-(function(){var d=document.querySelector('.zoom'),im=d.querySelector('img');
-document.querySelectorAll('.shots img').forEach(function(i){i.style.cursor='zoom-in';i.addEventListener('click',function(){var o=i.currentSrc||i.src;im.onerror=function(){im.onerror=null;im.src=o};im.src=i.src.replace(/img\/(cases\/)?([^\/]+)\.jpg$/,'img/cases/z/$2.webp');im.alt=i.alt;d.showModal()})});
-d.addEventListener('click',function(){d.close()});})();
+(function(){var d=document.querySelector('.zoom'),tr=d.querySelector('.ztrack'),cap=d.querySelector('.zcap'),
+pics=[].slice.call(document.querySelectorAll('.shots img')),n=pics.length,cur=0;
+pics.forEach(function(p){var f=p.closest('figure'),b=f.querySelector('b'),t=f.classList.contains('pair')?(p.alt.indexOf('시공 전')>-1?'시공 전':'시공 후'):'',
+s=document.createElement('div'),im=document.createElement('img');s.className='zs';im.alt=p.alt;
+im.dataset.src=p.getAttribute('data-zoom')||p.currentSrc||p.src;im.dataset.fb=p.src;
+im.onerror=function(){if(im.src!==im.dataset.fb)im.src=im.dataset.fb};
+im.dataset.cap=(b?b.textContent:'')+(t?' · '+t:'');s.appendChild(im);tr.appendChild(s);
+p.style.cursor='zoom-in';p.addEventListener('click',function(){open(pics.indexOf(p))})});
+var ims=tr.querySelectorAll('img');
+function load(i){if(i>=0&&i<n&&!ims[i].src)ims[i].src=ims[i].dataset.src}
+function show(i){cur=i;load(i-1);load(i);load(i+1);cap.textContent=(i+1)+' / '+n+'  '+ims[i].dataset.cap}
+function go(i){i=Math.max(0,Math.min(n-1,i));tr.scrollTo({left:i*tr.clientWidth,behavior:'smooth'})}
+function open(i){d.showModal();tr.style.scrollBehavior='auto';tr.scrollLeft=i*tr.clientWidth;tr.style.scrollBehavior='';show(i)}
+var tm;tr.addEventListener('scroll',function(){clearTimeout(tm);tm=setTimeout(function(){var i=Math.round(tr.scrollLeft/tr.clientWidth);if(i!==cur)show(i)},60)});
+d.querySelector('.zprev').onclick=function(){go(cur-1)};d.querySelector('.znext').onclick=function(){go(cur+1)};
+d.querySelector('.zclose').onclick=function(){d.close()};
+tr.addEventListener('click',function(e){if(e.target.tagName!=='IMG')d.close()});
+d.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')go(cur-1);if(e.key==='ArrowRight')go(cur+1)});})();
 </script>
 """
 
@@ -157,15 +178,18 @@ def detail(c, cases):
         model = (s["product"] or "").split(" · ")[0]
         alt_tail = f", {model}" if model else ""
         cap = f'<figcaption><b>{e(s["title"])}</b>{"<span>" + e(s["product"]) + "</span>" if s["product"] else ""}</figcaption>'
+        # 규칙: 사진은 자르지 않는다. 틀은 사진 비율 그대로(가로는 가로, 세로는 세로).
         if s["before"]:
+            both_land = land(s["bw"], s["bh"]) and land(s["w"], s["h"])
             shots.append(
-                f'<figure class="shot pair"><div class="ba">'
-                f'<div class="ph">{pic(s["before"], s["w"], s["h"], f"{n} {s["title"]} 시공 전", i > 0, "../")}<span>BEFORE 시공 전</span></div>'
-                f'<div class="ph">{pic(s["after"], s["w"], s["h"], f"{n} {s["title"]} 샤시교체 시공 후{alt_tail}", i > 0, "../")}<span class="a">AFTER 시공 후</span></div>'
+                # 전후 사진 높이가 같도록 비율대로 칸 너비를 나눈다 (사진에 BEFORE/AFTER 배지가 이미 있음)
+                f'<figure class="shot pair{" land" if both_land else ""}"><div class="ba" style="grid-template-columns:{s["bw"] / s["bh"]:.3f}fr {s["w"] / s["h"]:.3f}fr">'
+                f'<div class="ph">{pic(s["before"], s["bw"], s["bh"], f"{n} {s["title"]} 시공 전", i > 0, "../", True)}</div>'
+                f'<div class="ph">{pic(s["after"], s["w"], s["h"], f"{n} {s["title"]} 샤시교체 시공 후{alt_tail}", i > 0, "../", True)}</div>'
                 f'</div>{cap}</figure>')
         else:
             shots.append(
-                f'<figure class="shot"><div class="ph">{pic(s["after"], s["w"], s["h"], f"{n} {s["title"]} 샤시교체 시공 후{alt_tail}", i > 0, "../")}</div>{cap}</figure>')
+                f'<figure class="shot{" land" if land(s["w"], s["h"]) else ""}"><div class="ph">{pic(s["after"], s["w"], s["h"], f"{n} {s["title"]} 샤시교체 시공 후{alt_tail}", i > 0, "../", True)}</div>{cap}</figure>')
     meta = "".join(f"<li>{e(x)}</li>" for x in ([c["size"]] if c["size"] else []) + [f"시공 공간 {len(names)}곳"])
     same = [o for o in cases if o is not c and o["region"] == c["region"]]
     rest = [o for o in cases if o is not c and o["region"] != c["region"]]

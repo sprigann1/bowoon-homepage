@@ -19,34 +19,42 @@
    {
     "title": "거실 발코니",
     "product": "뷰프레임 140 · D로이 복층유리 28mm",
-    "before": "img/c-haetbit-1b",
-    "after": "img/c-haetbit-1a",
-    "w": 720,
-    "h": 720
+    "before": "img/cases/p/c-haetbit-1b",
+    "after": "img/cases/p/c-haetbit-1a",
+    "w": 900,
+    "h": 604,
+    "bw": 900,
+    "bh": 1200
    },
    {
     "title": "거실 분합",
     "product": "공틀일체형 230W · 복층유리 28mm",
-    "before": "img/c-haetbit-2b",
-    "after": "img/c-haetbit-2a",
-    "w": 720,
-    "h": 720
+    "before": "img/cases/p/c-haetbit-2b",
+    "after": "img/cases/p/c-haetbit-2a",
+    "w": 900,
+    "h": 604,
+    "bw": 900,
+    "bh": 1200
    },
    {
     "title": "안방 발코니",
     "product": "뷰프레임 140 · D로이 복층유리 28mm",
-    "before": "img/c-haetbit-3b",
-    "after": "img/c-haetbit-3a",
-    "w": 720,
-    "h": 720
+    "before": "img/cases/p/c-haetbit-3b",
+    "after": "img/cases/p/c-haetbit-3a",
+    "w": 900,
+    "h": 1112,
+    "bw": 900,
+    "bh": 1200
    },
    {
     "title": "입구 방 확장",
     "product": "뷰프레임 250 · D로이 복층유리 28mm",
-    "before": "img/c-haetbit-4b",
-    "after": "img/c-haetbit-4a",
-    "w": 720,
-    "h": 720
+    "before": "img/cases/p/c-haetbit-4b",
+    "after": "img/cases/p/c-haetbit-4a",
+    "w": 900,
+    "h": 1112,
+    "bw": 900,
+    "bh": 1200
    }
   ]
  },
@@ -68,34 +76,42 @@
    {
     "title": "거실 확장",
     "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
-    "before": "img/c-hugok-1b",
-    "after": "img/c-hugok-1a",
-    "w": 720,
-    "h": 720
+    "before": "img/cases/p/c-hugok-1b",
+    "after": "img/cases/p/c-hugok-1a",
+    "w": 900,
+    "h": 675,
+    "bw": 900,
+    "bh": 1200
    },
    {
     "title": "건너방 확장",
     "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
-    "before": "img/c-hugok-2b",
-    "after": "img/c-hugok-2a",
-    "w": 720,
-    "h": 720
+    "before": "img/cases/p/c-hugok-2b",
+    "after": "img/cases/p/c-hugok-2a",
+    "w": 900,
+    "h": 675,
+    "bw": 900,
+    "bh": 1200
    },
    {
     "title": "안방 발코니",
     "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
-    "before": "img/c-hugok-3b",
-    "after": "img/c-hugok-3a",
-    "w": 720,
-    "h": 720
+    "before": "img/cases/p/c-hugok-3b",
+    "after": "img/cases/p/c-hugok-3a",
+    "w": 900,
+    "h": 675,
+    "bw": 900,
+    "bh": 1200
    },
    {
     "title": "세탁실·다용도실",
     "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
-    "before": "img/c-hugok-4b",
-    "after": "img/c-hugok-4a",
-    "w": 720,
-    "h": 720
+    "before": "img/cases/p/c-hugok-4b",
+    "after": "img/cases/p/c-hugok-4a",
+    "w": 900,
+    "h": 675,
+    "bw": 900,
+    "bh": 675
    }
   ]
  },
@@ -117,34 +133,42 @@
    {
     "title": "거실 확장",
     "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
-    "before": "img/c-muwon-1b",
-    "after": "img/c-muwon-1a",
-    "w": 720,
-    "h": 720
+    "before": "img/cases/p/c-muwon-1b",
+    "after": "img/cases/p/c-muwon-1a",
+    "w": 900,
+    "h": 1200,
+    "bw": 900,
+    "bh": 1200
    },
    {
     "title": "안방 발코니",
     "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
-    "before": "img/c-muwon-2b",
-    "after": "img/c-muwon-2a",
-    "w": 720,
-    "h": 720
+    "before": "img/cases/p/c-muwon-2b",
+    "after": "img/cases/p/c-muwon-2a",
+    "w": 900,
+    "h": 1200,
+    "bw": 900,
+    "bh": 1200
    },
    {
     "title": "입구 방 확장",
     "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
-    "before": "img/c-muwon-3b",
-    "after": "img/c-muwon-3a",
-    "w": 720,
-    "h": 720
+    "before": "img/cases/p/c-muwon-3b",
+    "after": "img/cases/p/c-muwon-3a",
+    "w": 900,
+    "h": 1200,
+    "bw": 900,
+    "bh": 1200
    },
    {
     "title": "주방 방 분합",
     "product": "뉴프라임 VBF 250 · 복층유리 28mm",
-    "before": "img/c-muwon-4b",
-    "after": "img/c-muwon-4a",
-    "w": 720,
-    "h": 720
+    "before": "img/cases/p/c-muwon-4b",
+    "after": "img/cases/p/c-muwon-4a",
+    "w": 900,
+    "h": 1200,
+    "bw": 900,
+    "bh": 1200
    }
   ]
  },
@@ -166,26 +190,32 @@
    {
     "title": "거실 확장",
     "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
-    "before": "img/c-geumho-1b",
-    "after": "img/c-geumho-1a",
-    "w": 720,
-    "h": 720
+    "before": "img/cases/p/c-geumho-1b",
+    "after": "img/cases/p/c-geumho-1a",
+    "w": 900,
+    "h": 1200,
+    "bw": 900,
+    "bh": 1200
    },
    {
     "title": "안방 발코니",
     "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
-    "before": "img/c-geumho-2b",
-    "after": "img/c-geumho-2a",
-    "w": 720,
-    "h": 720
+    "before": "img/cases/p/c-geumho-2b",
+    "after": "img/cases/p/c-geumho-2a",
+    "w": 900,
+    "h": 675,
+    "bw": 900,
+    "bh": 675
    },
    {
     "title": "입구 방",
     "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
-    "before": "img/c-geumho-3b",
-    "after": "img/c-geumho-3a",
-    "w": 720,
-    "h": 720
+    "before": "img/cases/p/c-geumho-3b",
+    "after": "img/cases/p/c-geumho-3a",
+    "w": 900,
+    "h": 1200,
+    "bw": 900,
+    "bh": 1200
    }
   ]
  },
@@ -209,33 +239,33 @@
     "title": "거실 확장",
     "product": null,
     "before": null,
-    "after": "img/c-munchon-1a",
-    "w": 720,
-    "h": 720
+    "after": "img/cases/p/c-munchon-1a",
+    "w": 900,
+    "h": 604
    },
    {
     "title": "안방 발코니",
     "product": null,
     "before": null,
-    "after": "img/c-munchon-2a",
-    "w": 720,
-    "h": 720
+    "after": "img/cases/p/c-munchon-2a",
+    "w": 900,
+    "h": 1112
    },
    {
     "title": "건너방 분합",
     "product": null,
     "before": null,
-    "after": "img/c-munchon-3a",
-    "w": 720,
-    "h": 720
+    "after": "img/cases/p/c-munchon-3a",
+    "w": 900,
+    "h": 1112
    },
    {
     "title": "세탁실 발코니",
     "product": null,
     "before": null,
-    "after": "img/c-munchon-4a",
-    "w": 720,
-    "h": 720
+    "after": "img/cases/p/c-munchon-4a",
+    "w": 900,
+    "h": 1112
    }
   ]
  },
@@ -259,33 +289,33 @@
     "title": "거실 확장",
     "product": null,
     "before": null,
-    "after": "img/c-muakjae-1a",
-    "w": 720,
-    "h": 720
+    "after": "img/cases/p/c-muakjae-1a",
+    "w": 900,
+    "h": 1113
    },
    {
     "title": "안방 발코니",
     "product": null,
     "before": null,
-    "after": "img/c-muakjae-2a",
-    "w": 720,
-    "h": 720
+    "after": "img/cases/p/c-muakjae-2a",
+    "w": 900,
+    "h": 1113
    },
    {
     "title": "작은방 확장",
     "product": null,
     "before": null,
-    "after": "img/c-muakjae-3a",
-    "w": 720,
-    "h": 720
+    "after": "img/cases/p/c-muakjae-3a",
+    "w": 900,
+    "h": 1113
    },
    {
     "title": "세탁실·다용도실",
     "product": null,
     "before": null,
-    "after": "img/c-muakjae-4a",
-    "w": 720,
-    "h": 720
+    "after": "img/cases/p/c-muakjae-4a",
+    "w": 900,
+    "h": 1113
    }
   ]
  },
@@ -307,34 +337,42 @@
    {
     "title": "거실 발코니",
     "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
-    "before": "img/c-gyeongnam-1b",
-    "after": "img/c-gyeongnam-1a",
-    "w": 720,
-    "h": 720
+    "before": "img/cases/p/c-gyeongnam-1b",
+    "after": "img/cases/p/c-gyeongnam-1a",
+    "w": 900,
+    "h": 675,
+    "bw": 900,
+    "bh": 675
    },
    {
     "title": "건너방 발코니",
     "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
-    "before": "img/c-gyeongnam-2b",
-    "after": "img/c-gyeongnam-2a",
-    "w": 720,
-    "h": 720
+    "before": "img/cases/p/c-gyeongnam-2b",
+    "after": "img/cases/p/c-gyeongnam-2a",
+    "w": 900,
+    "h": 675,
+    "bw": 900,
+    "bh": 675
    },
    {
     "title": "안방 발코니",
     "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
-    "before": "img/c-gyeongnam-3b",
-    "after": "img/c-gyeongnam-3a",
-    "w": 720,
-    "h": 720
+    "before": "img/cases/p/c-gyeongnam-3b",
+    "after": "img/cases/p/c-gyeongnam-3a",
+    "w": 900,
+    "h": 1200,
+    "bw": 900,
+    "bh": 675
    },
    {
     "title": "작은방 확장",
     "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
-    "before": "img/c-gyeongnam-4b",
-    "after": "img/c-gyeongnam-4a",
-    "w": 720,
-    "h": 720
+    "before": "img/cases/p/c-gyeongnam-4b",
+    "after": "img/cases/p/c-gyeongnam-4a",
+    "w": 900,
+    "h": 675,
+    "bw": 900,
+    "bh": 675
    }
   ]
  },
@@ -357,34 +395,42 @@
    {
     "title": "거실 확장",
     "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
-    "before": "img/c-raemian-1b",
-    "after": "img/c-raemian-1a",
-    "w": 720,
-    "h": 720
+    "before": "img/cases/p/c-raemian-1b",
+    "after": "img/cases/p/c-raemian-1a",
+    "w": 900,
+    "h": 1200,
+    "bw": 900,
+    "bh": 1200
    },
    {
     "title": "건너방",
     "product": "뉴프라임 VBF 250 · 복층유리 28mm",
-    "before": "img/c-raemian-2b",
-    "after": "img/c-raemian-2a",
-    "w": 720,
-    "h": 720
+    "before": "img/cases/p/c-raemian-2b",
+    "after": "img/cases/p/c-raemian-2a",
+    "w": 900,
+    "h": 1200,
+    "bw": 900,
+    "bh": 1200
    },
    {
     "title": "안방 발코니",
     "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
-    "before": "img/c-raemian-3b",
-    "after": "img/c-raemian-3a",
-    "w": 720,
-    "h": 720
+    "before": "img/cases/p/c-raemian-3b",
+    "after": "img/cases/p/c-raemian-3a",
+    "w": 900,
+    "h": 1200,
+    "bw": 900,
+    "bh": 1200
    },
    {
     "title": "입구 방 확장",
     "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
-    "before": "img/c-raemian-4b",
-    "after": "img/c-raemian-4a",
-    "w": 720,
-    "h": 720
+    "before": "img/cases/p/c-raemian-4b",
+    "after": "img/cases/p/c-raemian-4a",
+    "w": 900,
+    "h": 1200,
+    "bw": 900,
+    "bh": 1200
    }
   ]
  },
@@ -403,7 +449,7 @@
     "title": "거실 확장",
     "product": "뷰프레임 250 · D로이 복층유리 26mm",
     "before": null,
-    "after": "img/cases/gimpo-hansin-thehue-terrace-12-01",
+    "after": "img/cases/p/gimpo-hansin-thehue-terrace-12-01",
     "w": 900,
     "h": 628
    },
@@ -411,7 +457,7 @@
     "title": "안방 발코니",
     "product": "뷰프레임 250 · D로이 복층유리 26mm",
     "before": null,
-    "after": "img/cases/gimpo-hansin-thehue-terrace-12-02",
+    "after": "img/cases/p/gimpo-hansin-thehue-terrace-12-02",
     "w": 900,
     "h": 1116
    },
@@ -419,7 +465,7 @@
     "title": "입구방",
     "product": "뷰프레임 250 · D로이 복층유리 26mm",
     "before": null,
-    "after": "img/cases/gimpo-hansin-thehue-terrace-12-03",
+    "after": "img/cases/p/gimpo-hansin-thehue-terrace-12-03",
     "w": 900,
     "h": 1116
    },
@@ -427,7 +473,7 @@
     "title": "작은방",
     "product": "뷰프레임 250 · D로이 복층유리 26mm",
     "before": null,
-    "after": "img/cases/gimpo-hansin-thehue-terrace-12-04",
+    "after": "img/cases/p/gimpo-hansin-thehue-terrace-12-04",
     "w": 900,
     "h": 1116
    },
@@ -435,7 +481,7 @@
     "title": "드레스룸",
     "product": "뷰프레임 250 · D로이 복층유리 26mm",
     "before": null,
-    "after": "img/cases/gimpo-hansin-thehue-terrace-12-05",
+    "after": "img/cases/p/gimpo-hansin-thehue-terrace-12-05",
     "w": 900,
     "h": 1116
    },
@@ -443,7 +489,7 @@
     "title": "욕실창",
     "product": "뷰프레임 250 · D로이 복층유리 26mm",
     "before": null,
-    "after": "img/cases/gimpo-hansin-thehue-terrace-12-06",
+    "after": "img/cases/p/gimpo-hansin-thehue-terrace-12-06",
     "w": 900,
     "h": 1116
    },
@@ -451,7 +497,7 @@
     "title": "세탁실 및 다용도실",
     "product": "뷰프레임 140 · D로이 복층유리 26mm",
     "before": null,
-    "after": "img/cases/gimpo-hansin-thehue-terrace-12-07",
+    "after": "img/cases/p/gimpo-hansin-thehue-terrace-12-07",
     "w": 900,
     "h": 1116
    },
@@ -459,7 +505,7 @@
     "title": "2층 테라스",
     "product": "뷰프레임 250",
     "before": null,
-    "after": "img/cases/gimpo-hansin-thehue-terrace-12-08",
+    "after": "img/cases/p/gimpo-hansin-thehue-terrace-12-08",
     "w": 900,
     "h": 1116
    },
@@ -467,7 +513,7 @@
     "title": "2층 테라스",
     "product": "뷰프레임 250",
     "before": null,
-    "after": "img/cases/gimpo-hansin-thehue-terrace-12-09",
+    "after": "img/cases/p/gimpo-hansin-thehue-terrace-12-09",
     "w": 900,
     "h": 628
    }
@@ -488,7 +534,7 @@
     "title": "거실 확장",
     "product": "뉴프라임 VBF250 · 복층유리 28mm",
     "before": null,
-    "after": "img/cases/gangseo-magok-seogwang-01",
+    "after": "img/cases/p/gangseo-magok-seogwang-01",
     "w": 900,
     "h": 1200
    },
@@ -496,7 +542,7 @@
     "title": "건너방 확장",
     "product": "뉴프라임 VBF250 · 복층유리 28mm",
     "before": null,
-    "after": "img/cases/gangseo-magok-seogwang-02",
+    "after": "img/cases/p/gangseo-magok-seogwang-02",
     "w": 900,
     "h": 1200
    },
@@ -504,7 +550,7 @@
     "title": "안방 분합",
     "product": "뉴프라임 VBF250 · 복층유리 28mm",
     "before": null,
-    "after": "img/cases/gangseo-magok-seogwang-03",
+    "after": "img/cases/p/gangseo-magok-seogwang-03",
     "w": 900,
     "h": 1200
    },
@@ -512,7 +558,7 @@
     "title": "입구 좌방 분합",
     "product": "뉴프라임 VBF250 · 복층유리 28mm",
     "before": null,
-    "after": "img/cases/gangseo-magok-seogwang-04",
+    "after": "img/cases/p/gangseo-magok-seogwang-04",
     "w": 900,
     "h": 1200
    },
@@ -520,7 +566,7 @@
     "title": "안방 발코니",
     "product": "뉴프라임 VBF145 · 복층유리 28mm",
     "before": null,
-    "after": "img/cases/gangseo-magok-seogwang-05",
+    "after": "img/cases/p/gangseo-magok-seogwang-05",
     "w": 900,
     "h": 1200
    },
@@ -528,7 +574,7 @@
     "title": "다용도 발코니",
     "product": "뉴프라임 VBF145 · 복층유리 28mm",
     "before": null,
-    "after": "img/cases/gangseo-magok-seogwang-06",
+    "after": "img/cases/p/gangseo-magok-seogwang-06",
     "w": 900,
     "h": 1200
    },
@@ -536,7 +582,7 @@
     "title": "씽크창",
     "product": "와이드빌 VBF230 · 복층유리 28mm",
     "before": null,
-    "after": "img/cases/gangseo-magok-seogwang-07",
+    "after": "img/cases/p/gangseo-magok-seogwang-07",
     "w": 900,
     "h": 1200
    },
@@ -544,7 +590,7 @@
     "title": "주방 터닝도어",
     "product": "TD 140 · 복층유리 24mm",
     "before": null,
-    "after": "img/cases/gangseo-magok-seogwang-08",
+    "after": "img/cases/p/gangseo-magok-seogwang-08",
     "w": 900,
     "h": 1200
    }
@@ -565,7 +611,7 @@
     "title": "거실 발코니",
     "product": "뷰프레임 140 · D로이 복층유리 28mm",
     "before": null,
-    "after": "img/cases/goyang-hwajeong-byeolbit-9-01",
+    "after": "img/cases/p/goyang-hwajeong-byeolbit-9-01",
     "w": 900,
     "h": 1200
    },
@@ -573,7 +619,7 @@
     "title": "거실 분합",
     "product": "공틀일체형 230W · 복층유리 28mm",
     "before": null,
-    "after": "img/cases/goyang-hwajeong-byeolbit-9-02",
+    "after": "img/cases/p/goyang-hwajeong-byeolbit-9-02",
     "w": 900,
     "h": 1200
    },
@@ -581,7 +627,7 @@
     "title": "안방 발코니",
     "product": "뷰프레임 140 · D로이 복층유리 28mm",
     "before": null,
-    "after": "img/cases/goyang-hwajeong-byeolbit-9-03",
+    "after": "img/cases/p/goyang-hwajeong-byeolbit-9-03",
     "w": 900,
     "h": 1200
    },
@@ -589,7 +635,7 @@
     "title": "안방 분합",
     "product": "뷰프레임 250 · 복층유리 28mm",
     "before": null,
-    "after": "img/cases/goyang-hwajeong-byeolbit-9-04",
+    "after": "img/cases/p/goyang-hwajeong-byeolbit-9-04",
     "w": 900,
     "h": 1200
    },
@@ -597,7 +643,7 @@
     "title": "건너방 확장",
     "product": "뷰프레임 250 · D로이 복층유리 28mm",
     "before": null,
-    "after": "img/cases/goyang-hwajeong-byeolbit-9-05",
+    "after": "img/cases/p/goyang-hwajeong-byeolbit-9-05",
     "w": 900,
     "h": 1200
    },
@@ -605,7 +651,7 @@
     "title": "입구 우방 분합",
     "product": "뷰프레임 250 · 복층유리 28mm",
     "before": null,
-    "after": "img/cases/goyang-hwajeong-byeolbit-9-06",
+    "after": "img/cases/p/goyang-hwajeong-byeolbit-9-06",
     "w": 900,
     "h": 1200
    },
@@ -613,7 +659,7 @@
     "title": "다용도실",
     "product": "뷰프레임 140+FIX · D로이 복층유리 28mm",
     "before": null,
-    "after": "img/cases/goyang-hwajeong-byeolbit-9-07",
+    "after": "img/cases/p/goyang-hwajeong-byeolbit-9-07",
     "w": 900,
     "h": 1200
    },
@@ -621,7 +667,7 @@
     "title": "씽크창",
     "product": "뷰프레임 250NI · D로이 복층유리 28mm",
     "before": null,
-    "after": "img/cases/goyang-hwajeong-byeolbit-9-08",
+    "after": "img/cases/p/goyang-hwajeong-byeolbit-9-08",
     "w": 900,
     "h": 1200
    },
@@ -629,7 +675,7 @@
     "title": "터닝도어",
     "product": "TD 140 · 복층유리 24mm",
     "before": null,
-    "after": "img/cases/goyang-hwajeong-byeolbit-9-09",
+    "after": "img/cases/p/goyang-hwajeong-byeolbit-9-09",
     "w": 900,
     "h": 1200
    }
