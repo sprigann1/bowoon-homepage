@@ -421,24 +421,22 @@
   .foot-btns a:hover { background: #fff; color: #262626; text-decoration: none; }
   .foot-copy { border-top: 1px solid rgba(255,255,255,0.08); padding: 24px 0 28px; font-size: 13px; color: #8c8c8c; letter-spacing: 0.01em; }
 
-  /* Floating quick menu (desktop) */
-  .quick { position: fixed; right: 20px; top: 50%; transform: translateY(-50%); z-index: 25; width: 100px; border-radius: 18px; background: #fff; overflow: hidden;
-    box-shadow: 0 0 0 1px rgba(28, 25, 23,0.06), 0 2px 4px rgba(28, 25, 23,0.04), 0 12px 32px rgba(28, 25, 23,0.10); }
-  .quick-head { margin: 0; padding: 12px 0 11px; background: #2a2523; color: #fff; text-align: center; font-size: 12px; font-weight: 700; letter-spacing: 0.02em; line-height: 1.2; }
-  .quick-head span { display: block; margin-top: 3px; font-size: 10px; font-weight: 500; color: rgba(255,255,255,0.7); letter-spacing: 0; }
-  .quick ul { list-style: none; margin: 0; padding: 6px; display: grid; gap: 2px; }
-  .quick a { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 10px 0 9px; border-radius: 12px; text-decoration: none; font-size: 12px; font-weight: 600; line-height: 1.2; color: var(--text-2); transition: background-color 150ms ease-out, color 150ms ease-out; }
-  .quick a:hover { background: #f4f2f0; color: var(--text); }
-  .quick a:active i { transform: scale(0.94); }
-  .quick i { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; color: #fff; background: var(--accent); transition: transform 150ms var(--ease); }
-  .quick i .ico { width: 20px; height: 20px; }
-  .quick i.kakao { background: #fee500; color: #3c1e1e; }
-  .quick i.kakao .kk { width: 24px; height: 24px; }
-  .quick i .nv { width: 20px; height: 20px; color: #fff; }
-  .quick i.blog { background: #03c75a; }
-  .quick .top { display: flex; flex-direction: row; padding: 0; border-radius: 0; align-items: center; justify-content: center; gap: 4px; width: 100%; height: 40px; border: 0; border-top: 1px solid var(--line); background: #faf9f8; color: var(--text-3); font: inherit; font-size: 11px; font-weight: 700; letter-spacing: 0.06em; cursor: pointer; transition: color 150ms ease-out, background-color 150ms ease-out; }
-  .quick .top:hover { color: var(--text); background: #f4f2f0; }
-  .quick .top .ico { width: 14px; height: 14px; stroke-width: 2; }
+  /* Floating quick menu (desktop): 동그란 버튼, 마우스를 올리면 왼쪽에 이름 */
+  .quick { position: fixed; right: 24px; top: 50%; transform: translateY(-50%); z-index: 25; }
+  .quick ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+  .quick a { position: relative; width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; color: #fff; background: var(--accent); text-decoration: none;
+    box-shadow: 0 2px 4px rgba(28,25,23,0.08), 0 8px 20px rgba(28,25,23,0.14); transition: transform 150ms var(--ease), box-shadow 150ms ease-out; }
+  .quick a:hover { transform: translateY(-2px); box-shadow: 0 2px 4px rgba(28,25,23,0.08), 0 12px 26px rgba(28,25,23,0.18); }
+  .quick a:active { transform: scale(0.96); }
+  .quick .ico { width: 22px; height: 22px; }
+  .quick a.kakao { background: #fee500; color: #3c1e1e; }
+  .quick a.kakao .kk { width: 26px; height: 26px; }
+  .quick a.blog { background: #03c75a; }
+  .quick a.blog .nv { width: 22px; height: 22px; color: #fff; }
+  .quick a.qtop { background: #fff; color: var(--text-2); box-shadow: 0 0 0 1px rgba(28,25,23,0.10), 0 6px 16px rgba(28,25,23,0.08); }
+  .quick a.qtop .ico { width: 18px; height: 18px; stroke-width: 2; }
+  .quick a span { position: absolute; right: 64px; top: 50%; transform: translate(6px, -50%); white-space: nowrap; padding: 7px 12px; border-radius: 8px; background: #2a2523; color: #fff; font-size: 13px; font-weight: 600; line-height: 1; opacity: 0; pointer-events: none; transition: opacity 150ms ease-out, transform 150ms ease-out; }
+  .quick a:hover span, .quick a:focus-visible span { opacity: 1; transform: translate(0, -50%); }
 
 
   @media (max-width: 1280px) { .quick { display: none; } }
@@ -1357,13 +1355,12 @@ if(!lim&&location.hash){var h=decodeURIComponent(location.hash.slice(1)),t=box.q
 </footer>
 
 <nav class="quick" aria-label="빠른 상담">
-  <p class="quick-head">빠른 상담</p>
   <ul>
-    <li><a href="tel:01030183039"><i><svg class="ico"><use href="#i-phone"/></svg></i>전화 상담</a></li>
-    <li><a href="https://open.kakao.com/o/sxc6RfOi" target="_blank" rel="noopener"><i class="kakao"><svg class="kk" aria-hidden="true"><use href="#i-bubble"/></svg></i>카카오톡</a></li>
-    <li><a href="https://blog.naver.com/bounwin" target="_blank" rel="noopener"><i class="blog"><svg class="nv"><use href="#i-nblog"/></svg></i>블로그</a></li>
+    <li><a href="tel:01030183039" aria-label="전화 상담"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span>전화 상담 010-3018-3039</span></a></li>
+    <li><a class="kakao" href="https://open.kakao.com/o/sxc6RfOi" target="_blank" rel="noopener" aria-label="카카오톡 상담"><svg class="kk" aria-hidden="true"><use href="#i-bubble"/></svg><span>카카오톡 상담</span></a></li>
+    <li><a class="blog" href="https://blog.naver.com/bounwin" target="_blank" rel="noopener" aria-label="블로그"><svg class="nv" aria-hidden="true"><use href="#i-nblog"/></svg><span>블로그</span></a></li>
+    <li><a class="qtop" href="#top" aria-label="맨 위로"><svg class="ico" aria-hidden="true"><use href="#i-up"/></svg><span>맨 위로</span></a></li>
   </ul>
-  <a class="top" href="#top" aria-label="맨 위로"><svg class="ico"><use href="#i-up"/></svg>TOP</a>
 </nav>
 
 <script>
