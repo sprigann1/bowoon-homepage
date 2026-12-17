@@ -58,12 +58,12 @@
    }
   ],
   "thumb": {
-   "before": "img/cases/t/c-haetbit-1b",
+   "before": "img/cases/t/c-haetbit-3b",
    "before_w": 600,
-   "before_h": 536,
-   "after": "img/cases/t/c-haetbit-1a",
+   "before_h": 720,
+   "after": "img/cases/t/c-haetbit-3a",
    "after_w": 600,
-   "after_h": 270
+   "after_h": 720
   }
  },
  {
@@ -125,10 +125,10 @@
   "thumb": {
    "before": "img/cases/t/c-hugok-1b",
    "before_w": 600,
-   "before_h": 536,
+   "before_h": 720,
    "after": "img/cases/t/c-hugok-1a",
    "after_w": 600,
-   "after_h": 302
+   "after_h": 720
   }
  },
  {
@@ -190,10 +190,10 @@
   "thumb": {
    "before": "img/cases/t/c-muwon-1b",
    "before_w": 600,
-   "before_h": 536,
+   "before_h": 720,
    "after": "img/cases/t/c-muwon-1a",
    "after_w": 600,
-   "after_h": 536
+   "after_h": 720
   }
  },
  {
@@ -245,10 +245,10 @@
   "thumb": {
    "before": "img/cases/t/c-geumho-1b",
    "before_w": 600,
-   "before_h": 536,
+   "before_h": 720,
    "after": "img/cases/t/c-geumho-1a",
    "after_w": 600,
-   "after_h": 536
+   "after_h": 720
   }
  },
  {
@@ -303,7 +303,7 @@
   "thumb": {
    "after": "img/cases/t/c-munchon-1a",
    "after_w": 600,
-   "after_h": 270
+   "after_h": 360
   }
  },
  {
@@ -358,7 +358,7 @@
   "thumb": {
    "after": "img/cases/t/c-muakjae-1a",
    "after_w": 600,
-   "after_h": 497
+   "after_h": 360
   }
  },
  {
@@ -420,10 +420,10 @@
   "thumb": {
    "before": "img/cases/t/c-gyeongnam-1b",
    "before_w": 600,
-   "before_h": 302,
+   "before_h": 720,
    "after": "img/cases/t/c-gyeongnam-1a",
    "after_w": 600,
-   "after_h": 302
+   "after_h": 720
   }
  },
  {
@@ -486,10 +486,10 @@
   "thumb": {
    "before": "img/cases/t/c-raemian-1b",
    "before_w": 600,
-   "before_h": 536,
+   "before_h": 720,
    "after": "img/cases/t/c-raemian-1a",
    "after_w": 600,
-   "after_h": 536
+   "after_h": 720
   }
  },
  {
@@ -579,7 +579,7 @@
   "thumb": {
    "after": "img/cases/t/gimpo-hansin-thehue-terrace-12-01",
    "after_w": 600,
-   "after_h": 280
+   "after_h": 360
   }
  },
  {
@@ -661,7 +661,7 @@
   "thumb": {
    "after": "img/cases/t/gangseo-magok-seogwang-01",
    "after_w": 600,
-   "after_h": 536
+   "after_h": 360
   }
  },
  {
@@ -751,7 +751,7 @@
   "thumb": {
    "after": "img/cases/t/goyang-hwajeong-byeolbit-9-01",
    "after_w": 600,
-   "after_h": 536
+   "after_h": 360
   }
  }
 ]
