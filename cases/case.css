@@ -8,7 +8,7 @@ a{color:inherit}img{max-width:100%;display:block}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none}.logo .lx{height:20px;width:auto}.logo img:first-child{height:34px;width:auto}
 .logo .sep{width:1px;height:20px;background:var(--line)}.logo .txt{font-weight:800;font-size:18px;letter-spacing:-.02em}
-.top .back{font-size:15px;font-weight:700;text-decoration:none;color:var(--text-2)}
+.tnav{display:flex;gap:6px}.tnav a{font-size:15px;font-weight:700;text-decoration:none;color:var(--text-2);padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:#fff}
 .crumb{font-size:14px;color:var(--text-3);margin:32px 0 10px}.crumb a{text-decoration:none}.crumb a:hover{color:var(--text)}
 .eyebrow{font-size:15px;font-weight:700;color:var(--text-2)}
 h1{font-size:clamp(28px,4.4vw,40px);line-height:1.25;letter-spacing:-.03em;margin:6px 0 16px;text-wrap:balance}
@@ -43,6 +43,11 @@ h1{font-size:clamp(28px,4.4vw,40px);line-height:1.25;letter-spacing:-.03em;margi
 .cbody{padding:14px 16px 16px;display:flex;flex-direction:column;gap:2px}.cbody small{font-size:13px;color:var(--text-3);font-weight:600}
 .cbody b{font-size:17px;letter-spacing:-.02em;line-height:1.35}.cbody span{font-size:13.5px;color:var(--text-2)}
 .cbody em{font-style:normal;margin-top:8px;font-size:14px;font-weight:700;color:var(--kcc)}
+.cblogo{margin-left:8px}
+.eyebrow{display:flex;align-items:center}.cbody small{display:flex;align-items:center}
+.zoom{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh}.zoom::backdrop{background:rgba(0,0,0,.88)}
+.zoom img{display:block;max-width:96vw;max-height:92vh;width:auto;height:auto;object-fit:contain;cursor:zoom-out}
+.zoom button{position:fixed;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.9);font-size:26px;line-height:1;cursor:pointer}
 footer{border-top:1px solid var(--line);background:#fff;font-size:13px;color:var(--text-3);padding:24px 0}
 @media (max-width:960px){.cgrid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:640px){

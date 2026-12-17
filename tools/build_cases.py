@@ -40,6 +40,13 @@ def space_names(c):
     return out
 
 
+def logo(brand, prefix=""):
+    """브랜드는 글자 대신 로고 이미지로."""
+    if brand.startswith("LX"):
+        return f'<img class="cblogo" src="{prefix}img/lx-zin-logo.png" width="73" height="14" alt="LX Z:IN">'
+    return f'<img class="cblogo" src="{prefix}img/kcc-logo.png" width="32" height="18" alt="KCC">'
+
+
 def pic(src, w, h, alt, lazy=True, prefix=""):
     return (f'<picture><source type="image/webp" srcset="{prefix}{src}.webp">'
             f'<img src="{prefix}{src}.jpg" width="{w}" height="{h}" loading="{"lazy" if lazy else "eager"}" alt="{e(alt)}"></picture>')
@@ -57,7 +64,7 @@ def thumb(c, prefix=""):
 def card(c, prefix, href, hidden=False):
     hid = ' hidden' if hidden else ''
     return (f'<a class="ccard" href="{href}" data-region="{e(c["region"])}"{hid}>{thumb(c, prefix)}'
-            f'<div class="cbody"><small>{e(c["loc"])} · {e(c["brand"])}</small><b>{e(c["name"])}</b>'
+            f'<div class="cbody"><small>{e(c["loc"])}{logo(c["brand"], prefix)}</small><b>{e(c["name"])}</b>'
             f'<span>공간 {len(space_names(c))}곳 · {"시공 전후" if has_before(c) else "시공 후"} 사진</span><em>사례 자세히 보기 ›</em></div></a>')
 
 
@@ -105,10 +112,18 @@ def head(title, desc, url, image, prefix, og_type="website", ld=None):
 <body>
 <header class="top"><div class="wrap">
   <a class="logo" href="../" aria-label="보운창호 홈으로"><img src="../img/kcc-logo.png" srcset="../img/kcc-logo@2x.png 2x" width="72" height="40" alt="KCC"><img class="lx" src="../img/lx-zin-logo.png" srcset="../img/lx-zin-logo@2x.png 2x" width="111" height="22" alt="LX Z:IN"><i class="sep" aria-hidden="true"></i><span class="txt">보운창호</span></a>
-  <a class="back" href="./">‹ 시공사례</a>
+  <nav class="tnav"><a href="../">홈</a><a href="./">시공사례</a></nav>
 </div></header>
 """
 
+
+ZOOM = """<dialog class="zoom" aria-label="사진 크게 보기"><img alt=""><button type="button" aria-label="닫기">×</button></dialog>
+<script>
+(function(){var d=document.querySelector('.zoom'),im=d.querySelector('img');
+document.querySelectorAll('.shots img').forEach(function(i){i.style.cursor='zoom-in';i.addEventListener('click',function(){im.src=i.currentSrc||i.src;im.alt=i.alt;d.showModal()})});
+d.addEventListener('click',function(){d.close()});})();
+</script>
+"""
 
 FOOT = """<footer><div class="wrap">주식회사 보운창호 · 경기도 고양시 일산동구 지영로 201 · 010-3018-3039</div></footer>
 </body>
@@ -149,7 +164,7 @@ def detail(c, cases):
         else:
             shots.append(
                 f'<figure class="shot"><div class="ph">{pic(s["after"], s["w"], s["h"], f"{n} {s["title"]} 샤시교체 시공 후{alt_tail}", i > 0, "../")}</div>{cap}</figure>')
-    meta = "".join(f"<li>{e(x)}</li>" for x in ([c["size"]] if c["size"] else []) + [c["brand"], f"시공 공간 {len(names)}곳"])
+    meta = "".join(f"<li>{e(x)}</li>" for x in ([c["size"]] if c["size"] else []) + [f"시공 공간 {len(names)}곳"])
     same = [o for o in cases if o is not c and o["region"] == c["region"]]
     rest = [o for o in cases if o is not c and o["region"] != c["region"]]
     rel = (same + rest)[:3]
@@ -157,7 +172,7 @@ def detail(c, cases):
     tags = f'<ul class="meta tags">{"".join(f"<li>{e(t)}</li>" for t in c["tags"])}</ul>' if c["tags"] else ""
     body = f"""<main class="wrap">
   <nav class="crumb" aria-label="현재 위치"><a href="../">홈</a> › <a href="./">시공사례</a> › <a href="./#{e(c['region'])}">{e(c['region'])}</a></nav>
-  <p class="eyebrow">{e(c['loc'])} · {e(c['brand'])}</p>
+  <p class="eyebrow">{e(c['loc'])}{logo(c['brand'], '../')}</p>
   <h1>{e(n)} 샤시교체</h1>
   <ul class="meta">{meta}</ul>
   <p class="intro">{e(where)} {e(n)}{e(size)} 세대의 {e(c['brand'])} 샤시교체 현장입니다. <br class="m-br">공간별 {kind} 사진과 사용한 모델, 유리 사양을 정리했습니다.</p>
@@ -171,7 +186,7 @@ def detail(c, cases):
   <section class="rel"><h2>{rel_title}</h2><div class="cgrid three">{''.join(card(o, '../', o['slug'] + '.html') for o in rel)}</div></section>
 </main>
 """
-    return head(title, desc, page_url(c), f"{SITE}/{first}.jpg", "../", "article", ld) + body + FOOT
+    return head(title, desc, page_url(c), f"{SITE}/{first}.jpg", "../", "article", ld) + body + ZOOM + FOOT
 
 
 def listing(cases):
