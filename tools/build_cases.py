@@ -1,0 +1,229 @@
+"""시공사례 페이지 생성기.
+
+cases/cases.json 을 읽어서 아래를 만든다.
+- cases/<slug>.html : 현장별 상세 페이지
+- cases/index.html  : 전체 시공사례 목록
+- index.html 의 <!-- cases:start --> ~ <!-- cases:end --> 사이 : 메인 카드
+- sitemap.xml 의 시공사례 주소
+
+실행: python tools/build_cases.py
+"""
+import html
+import json
+import re
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SITE = "https://bounwin.co.kr"
+BLOG = "https://blog.naver.com/bounwin"
+KAKAO = "https://open.kakao.com/o/sxc6RfOi"
+MAIN_LIMIT = 6
+REGIONS = ["서울", "고양", "김포", "인천", "경기"]
+
+e = html.escape
+
+
+def page_url(c):
+    return f"{SITE}/cases/{c['slug']}.html"
+
+
+def has_before(c):
+    return any(s["before"] for s in c["spaces"])
+
+
+def space_names(c):
+    out = []
+    for s in c["spaces"]:
+        if s["title"] not in out:
+            out.append(s["title"])
+    return out
+
+
+def pic(src, w, h, alt, lazy=True, prefix=""):
+    return (f'<picture><source type="image/webp" srcset="{prefix}{src}.webp">'
+            f'<img src="{prefix}{src}.jpg" width="{w}" height="{h}" loading="{"lazy" if lazy else "eager"}" alt="{e(alt)}"></picture>')
+
+
+def thumb(c, prefix=""):
+    """카드 썸네일: 전후 사진이 있으면 반반, 없으면 시공 후 한 장."""
+    s = c["spaces"][0]
+    if s["before"]:
+        return (f'<div class="cth"><div>{pic(s["before"], s["w"], s["h"], c["name"] + " 시공 전", prefix=prefix)}<span>BEFORE</span></div>'
+                f'<div>{pic(s["after"], s["w"], s["h"], c["name"] + " 시공 후", prefix=prefix)}<span class="a">AFTER</span></div></div>')
+    return f'<div class="cth one"><div>{pic(s["after"], s["w"], s["h"], c["name"] + " 시공 후", prefix=prefix)}<span class="a">AFTER</span></div></div>'
+
+
+def card(c, prefix, href, hidden=False):
+    hid = ' hidden' if hidden else ''
+    return (f'<a class="ccard" href="{href}" data-region="{e(c["region"])}"{hid}>{thumb(c, prefix)}'
+            f'<div class="cbody"><small>{e(c["loc"])} · {e(c["brand"])}</small><b>{e(c["name"])}</b>'
+            f'<span>공간 {len(space_names(c))}곳 · {"시공 전후" if has_before(c) else "시공 후"} 사진</span><em>사례 자세히 보기 ›</em></div></a>')
+
+
+def chips(cases):
+    counts = {r: sum(1 for c in cases if c["region"] == r) for r in REGIONS}
+    out = [f'<button type="button" class="chip" data-region="" aria-pressed="true">전체 <small>{len(cases)}</small></button>']
+    for r in REGIONS:
+        if counts[r]:
+            out.append(f'<button type="button" class="chip" data-region="{r}" aria-pressed="false">{r} <small>{counts[r]}</small></button>')
+    return '<div class="chips" role="group" aria-label="지역 선택">' + "".join(out) + "</div>"
+
+
+FILTER_JS = """<script>
+(function(){var box=document.currentScript.parentNode,lim=+box.getAttribute('data-limit')||0;
+box.querySelectorAll('.chip').forEach(function(b){b.addEventListener('click',function(){var r=b.getAttribute('data-region'),n=0;
+box.querySelectorAll('.chip').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+box.querySelectorAll('.ccard').forEach(function(c){var ok=!r||c.getAttribute('data-region')===r;if(ok)n++;c.hidden=!ok||(lim&&n>lim)});
+var a=box.querySelector('.call');if(a){a.href='cases/'+(r?'#'+encodeURIComponent(r):'')}});});
+if(!lim&&location.hash){var h=decodeURIComponent(location.hash.slice(1)),t=box.querySelector('.chip[data-region="'+h+'"]');if(t)t.click()}})();
+</script>"""
+
+
+def head(title, desc, url, image, prefix, og_type="website", ld=None):
+    ld_tag = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n' if ld else ""
+    return f"""<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(title)}</title>
+<meta name="description" content="{e(desc)}">
+<link rel="canonical" href="{url}">
+<meta property="og:type" content="{og_type}">
+<meta property="og:site_name" content="보운창호">
+<meta property="og:title" content="{e(title)}">
+<meta property="og:description" content="{e(desc)}">
+<meta property="og:url" content="{url}">
+<meta property="og:image" content="{image}">
+<meta property="og:locale" content="ko_KR">
+<link rel="icon" href="{prefix}favicon.ico" sizes="48x48 96x96 144x144">
+<link rel="apple-touch-icon" href="{prefix}apple-touch-icon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="case.css">
+{ld_tag}</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="../" aria-label="보운창호 홈으로"><img src="../img/kcc-logo.png" srcset="../img/kcc-logo@2x.png 2x" width="72" height="40" alt="KCC"><img class="lx" src="../img/lx-zin-logo.png" srcset="../img/lx-zin-logo@2x.png 2x" width="111" height="22" alt="LX Z:IN"><i class="sep" aria-hidden="true"></i><span class="txt">보운창호</span></a>
+  <a class="back" href="./">‹ 시공사례</a>
+</div></header>
+"""
+
+
+FOOT = """<footer><div class="wrap">주식회사 보운창호 · 경기도 고양시 일산동구 지영로 201 · 010-3018-3039</div></footer>
+</body>
+</html>
+"""
+
+
+def detail(c, cases):
+    n = c["name"]
+    names = space_names(c)
+    both = has_before(c)
+    where = c["addr"] or c["loc"]
+    size = f" {c['size']}" if c["size"] else ""
+    kind = "시공 전후" if both else "시공 후"
+    title = f"{n} 샤시교체 시공사례 | {c['loc']}{size} | 보운창호"
+    desc = f"{where} {n}{size} 샤시교체 시공사례. {c['brand']} {', '.join(names[:4])} 등 {len(names)}곳 {kind} 사진과 모델·유리 사양. 보운창호 010-3018-3039"
+    first = c["spaces"][0]["after"]
+    ld = [
+        {"@context": "https://schema.org", "@type": "Article", "headline": f"{n} 샤시교체 시공사례",
+         "image": [f"{SITE}/{first}.jpg"], "author": {"@type": "Organization", "name": "주식회사 보운창호", "url": SITE + "/"},
+         "publisher": {"@type": "Organization", "name": "주식회사 보운창호"}, "about": f"{where} {n}{size} 샤시교체", "mainEntityOfPage": page_url(c)},
+        {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "홈", "item": SITE + "/"},
+            {"@type": "ListItem", "position": 2, "name": "시공사례", "item": SITE + "/cases/"},
+            {"@type": "ListItem", "position": 3, "name": n, "item": page_url(c)}]},
+    ]
+    shots = []
+    for i, s in enumerate(c["spaces"]):
+        model = (s["product"] or "").split(" · ")[0]
+        alt_tail = f", {model}" if model else ""
+        cap = f'<figcaption><b>{e(s["title"])}</b>{"<span>" + e(s["product"]) + "</span>" if s["product"] else ""}</figcaption>'
+        if s["before"]:
+            shots.append(
+                f'<figure class="shot pair"><div class="ba">'
+                f'<div class="ph">{pic(s["before"], s["w"], s["h"], f"{n} {s["title"]} 시공 전", i > 0, "../")}<span>BEFORE 시공 전</span></div>'
+                f'<div class="ph">{pic(s["after"], s["w"], s["h"], f"{n} {s["title"]} 샤시교체 시공 후{alt_tail}", i > 0, "../")}<span class="a">AFTER 시공 후</span></div>'
+                f'</div>{cap}</figure>')
+        else:
+            shots.append(
+                f'<figure class="shot"><div class="ph">{pic(s["after"], s["w"], s["h"], f"{n} {s["title"]} 샤시교체 시공 후{alt_tail}", i > 0, "../")}</div>{cap}</figure>')
+    meta = "".join(f"<li>{e(x)}</li>" for x in ([c["size"]] if c["size"] else []) + [c["brand"], f"시공 공간 {len(names)}곳"])
+    same = [o for o in cases if o is not c and o["region"] == c["region"]]
+    rest = [o for o in cases if o is not c and o["region"] != c["region"]]
+    rel = (same + rest)[:3]
+    rel_title = f"{c['region']} 지역 다른 시공사례" if len(same) >= len(rel) else "다른 시공사례"
+    tags = f'<ul class="meta tags">{"".join(f"<li>{e(t)}</li>" for t in c["tags"])}</ul>' if c["tags"] else ""
+    body = f"""<main class="wrap">
+  <nav class="crumb" aria-label="현재 위치"><a href="../">홈</a> › <a href="./">시공사례</a> › <a href="./#{e(c['region'])}">{e(c['region'])}</a></nav>
+  <p class="eyebrow">{e(c['loc'])} · {e(c['brand'])}</p>
+  <h1>{e(n)} 샤시교체</h1>
+  <ul class="meta">{meta}</ul>
+  <p class="intro">{e(where)} {e(n)}{e(size)} 세대의 {e(c['brand'])} 샤시교체 현장입니다. <br class="m-br">공간별 {kind} 사진과 사용한 모델, 유리 사양을 정리했습니다.</p>
+  <div class="shots{' pairs' if both else ''}">{''.join(shots)}</div>
+  {tags}
+  <div class="cta">
+    <a class="c-blog" href="{BLOG}" target="_blank" rel="noopener">블로그에서 시공 과정 자세히 보기 ›</a>
+    <a class="c-kakao" href="{KAKAO}" target="_blank" rel="noopener">카카오톡 상담</a>
+    <a class="c-tel" href="tel:01030183039">전화 상담 010-3018-3039</a>
+  </div>
+  <section class="rel"><h2>{rel_title}</h2><div class="cgrid three">{''.join(card(o, '../', o['slug'] + '.html') for o in rel)}</div></section>
+</main>
+"""
+    return head(title, desc, page_url(c), f"{SITE}/{first}.jpg", "../", "article", ld) + body + FOOT
+
+
+def listing(cases):
+    title = "시공사례 | 서울·고양·김포 샤시교체 현장 | 보운창호"
+    desc = f"보운창호가 직접 시공한 샤시교체 현장 {len(cases)}곳. 지역별로 단지를 골라 공간별 시공 사진과 KCC·LX 모델, 유리 사양을 볼 수 있습니다."
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "보운창호 시공사례", "url": SITE + "/cases/",
+          "hasPart": [{"@type": "Article", "headline": f"{c['name']} 샤시교체 시공사례", "url": page_url(c)} for c in cases]}
+    body = f"""<main class="wrap">
+  <nav class="crumb" aria-label="현재 위치"><a href="../">홈</a> › 시공사례</nav>
+  <h1>시공사례</h1>
+  <p class="intro">보운창호가 직접 시공한 현장입니다. <br class="m-br">지역을 고르고 단지를 누르면 공간별 시공 사진을 볼 수 있습니다.</p>
+  <div class="cfilter" data-limit="0">{chips(cases)}<div class="cgrid">{''.join(card(c, '../', c['slug'] + '.html') for c in cases)}</div>{FILTER_JS}</div>
+  <div class="cta one"><a class="c-blog" href="{BLOG}" target="_blank" rel="noopener">더 많은 시공 사진은 블로그에서 보기 ›</a></div>
+</main>
+"""
+    return head(title, desc, SITE + "/cases/", f"{SITE}/{cases[0]['spaces'][0]['after']}.jpg", "../", "website", ld) + body + FOOT
+
+
+def main_block(cases):
+    # 메인에는 시공 전후 사진이 있는 현장만 (전체는 목록 페이지에서)
+    shown = [c for c in cases if has_before(c)]
+    cards = "".join(card(c, "", f"cases/{c['slug']}.html", hidden=i >= MAIN_LIMIT) for i, c in enumerate(shown))
+    return (f'<!-- cases:start (tools/build_cases.py 가 만드는 부분, 직접 고치지 마세요) -->\n'
+            f'      <div class="cfilter" data-limit="{MAIN_LIMIT}">{chips(shown)}<div class="cgrid">{cards}</div>'
+            f'<div class="cmore"><a class="call" href="cases/">시공사례 전체 {len(cases)}곳 보기 ›</a></div>{FILTER_JS}</div>\n'
+            f'      <!-- cases:end -->')
+
+
+def main():
+    cases = json.loads((ROOT / "cases/cases.json").read_text(encoding="utf-8"))
+    cases.sort(key=lambda c: not c.get("featured"))
+    for c in cases:
+        (ROOT / f"cases/{c['slug']}.html").write_text(detail(c, cases), encoding="utf-8", newline="\n")
+    (ROOT / "cases/index.html").write_text(listing(cases), encoding="utf-8", newline="\n")
+
+    idx = ROOT / "index.html"
+    s = idx.read_text(encoding="utf-8")
+    s, n = re.subn(r"<!-- cases:start.*?<!-- cases:end -->", lambda m: main_block(cases), s, flags=re.S)
+    if n != 1:
+        raise SystemExit("index.html 에 cases:start/end 표시가 없습니다")
+    idx.write_text(s, encoding="utf-8", newline="")
+
+    sm = ROOT / "sitemap.xml"
+    x = sm.read_text(encoding="utf-8")
+    x = re.sub(r"\s*<url><loc>https://bounwin\.co\.kr/cases/[^<]*</loc>.*?</url>", "", x)
+    today = date.today().isoformat()
+    add = f"  <url><loc>{SITE}/cases/</loc><lastmod>{today}</lastmod></url>\n" + "".join(
+        f"  <url><loc>{page_url(c)}</loc><lastmod>{today}</lastmod></url>\n" for c in cases)
+    x = x.replace("</urlset>", add + "</urlset>")
+    sm.write_text(x, encoding="utf-8", newline="\n")
+    print(f"사례 {len(cases)}곳 생성 완료")
+
+
+if __name__ == "__main__":
+    main()
