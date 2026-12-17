@@ -137,7 +137,7 @@
   /* 메뉴: 3선 버튼 아래 작은 팝오버 (PC·모바일 공통). PC는 마우스를 올려도 열림 */
   .top .wrap { position: relative; }
   .menu-btn { display: flex; margin: 0 -10px 0 auto; }
-  .top .nav { position: absolute; top: calc(100% - 6px); right: calc(var(--pad) - 8px); display: flex; flex-direction: column; gap: 2px; width: 188px; margin: 0; padding: 6px; background: rgba(255,255,255,.72); -webkit-backdrop-filter: saturate(1.6) blur(18px); backdrop-filter: saturate(1.6) blur(18px); border: 0; border-radius: 14px; box-shadow: 0 0 0 1px rgba(255,255,255,.5) inset, 0 0 0 1px rgba(28,25,23,.1), 0 2px 6px rgba(28,25,23,.06), 0 14px 32px rgba(28,25,23,.16); opacity: 0; visibility: hidden; transform: translateY(-4px) scale(.98); transform-origin: top right; transition: opacity 150ms ease-out, transform 150ms ease-out, visibility 0s linear 150ms; }
+  .top .nav { position: absolute; top: calc(100% - 6px); right: calc(var(--pad) - 8px); display: flex; flex-direction: column; gap: 2px; width: 188px; margin: 0; padding: 6px; background: rgba(255,255,255,.58); -webkit-backdrop-filter: saturate(1.6) blur(18px); backdrop-filter: saturate(1.6) blur(18px); border: 0; border-radius: 14px; box-shadow: 0 0 0 1px rgba(255,255,255,.5) inset, 0 0 0 1px rgba(28,25,23,.1), 0 2px 6px rgba(28,25,23,.06), 0 14px 32px rgba(28,25,23,.16); opacity: 0; visibility: hidden; transform: translateY(-4px) scale(.98); transform-origin: top right; transition: opacity 150ms ease-out, transform 150ms ease-out, visibility 0s linear 150ms; }
   .top .nav::before { content: ""; position: absolute; left: 0; right: 0; bottom: 100%; height: 16px; }
   .top .nav a, .top .nav a:nth-child(3) { display: block; padding: 10px 12px; border: 0; border-radius: 8px; font-size: 15px; font-weight: 600; line-height: 1.4; color: var(--text); transition: background-color 150ms ease-out; }
   .top .nav a:hover, .top .nav a:focus-visible { background: rgba(28,25,23,.06); }
@@ -283,6 +283,8 @@
   .opt-list strong { grid-column: 1; grid-row: 2; font-size: 44px; line-height: 1.1; font-weight: 700; letter-spacing: -0.02em; color: #e3b24f; }
   .opt-list strong:not(.tnum) { font-size: 28px; line-height: 1.5; color: #e3b24f; }
   .opt-list small { margin-left: 4px; font-size: 18px; font-weight: 600; }
+  .opt-list .opt-note { grid-column: 1; grid-row: 3; margin-top: 4px; font-size: 14px; font-weight: 600; color: #8ec5e0; }
+  .opt-list li:has(.opt-note) p { grid-row: 1 / span 3; }
   .opt-list p { grid-column: 2; grid-row: 1 / span 2; align-self: center; font-size: 16px; line-height: 1.75; color: #d5cfca; }
   .parts { margin-top: 80px; }
   .parts-head h3 { margin-top: 10px; font-size: 30px; line-height: 1.35; font-weight: 700; letter-spacing: -0.02em; text-wrap: balance; }
@@ -545,6 +547,7 @@
     .glass { max-width: 240px; }
     .opt-list li { grid-template-columns: 1fr; gap: 6px; padding: 24px 0; }
     .opt-list strong, .opt-list p { grid-column: 1; grid-row: auto; }
+    .opt-list li:has(.opt-note) p { grid-row: auto; }
     .opt-list strong { font-size: 36px; }
     .opt-list strong:not(.tnum) { font-size: 24px; }
     .opt-list p { font-size: 15px; }
@@ -666,6 +669,8 @@
     .why-stat.warranty img { height: 136px; }
     .actions { display: grid; justify-content: start; }
     .actions .btn { width: 100%; padding: 0 28px; }
+    /* 모바일 배너 버튼: 위 안내 글 끝선(약 196px)에 맞춤 */
+    .hero .actions .btn { width: 196px; height: 48px; padding: 0 8px; gap: 6px; font-size: 14.5px; letter-spacing: -0.02em; }
     .more .btn { width: auto; padding: 0 28px; }
     .why-card h3 { font-size: 16px; }
     .why-card p { font-size: 18px; }
@@ -922,7 +927,7 @@
           </svg>
         </figure>
         <ol class="opt-list">
-          <li><span class="opt-k">복층유리 두께</span><strong class="tnum">28<small>mm</small></strong><p>대다수 업체에서 사용하는 26mm보다 넓은<br>28mm 복층유리를 적용하여 제작합니다.<br>유리 사이 공기층이 넓어져 단열과 방음에 유리합니다.</p></li>
+          <li><span class="opt-k">복층유리 두께</span><strong class="tnum">28<small>mm</small></strong><span class="opt-note">26mm 가격과 동일합니다.<br class="d-br"> (추가금 없음)</span><p>대다수 업체에서 사용하는 26mm보다 넓은<br>28mm 복층유리를 적용하여 제작합니다.<br>유리 사이 공기층이 넓어져 단열과 방음에 유리합니다.</p></li>
           <li><span class="opt-k">유리사양</span><strong>더블로이</strong><p>열을 반사하는 은(Ag) 코팅층을 두 겹으로 입힌<br><span class="nw">로이(Low-E)</span> 유리를 적용 단열성능이 30% 올라갑니다.<br>여름 햇볕의 열은 막고 겨울 실내 온기는 지켜 <br class="d-br">냉난방비와 <br class="m-br">결로를 줄여 줍니다.</p></li>
           <li><span class="opt-k">아르곤 가스</span><strong class="tnum">80<small>% 이상</small></strong><p>유리 사이에 정품 아르곤 가스를 80% 이상 채웁니다.<br>공기보다 열을 덜 전해 창가 냉기를 줄여 줍니다.</p></li>
           <li><span class="opt-k">단열 간봉</span><strong>복합단열소재</strong><p class="hi-group">복층유리 두 장 사이를 띄워 주는 간봉을 열이 잘 새어나가는 <br class="d-br"><span class="xmark">알루미늄<svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M6 6L94 34"/><path pathLength="1" d="M94 6L6 34"/></svg></span>이 아닌 열이 잘 안 통하는 단열 소재로 적용합니다.<br>유리 가장자리로 새는 열을 줄여 결로를 줄여 줍니다.</p></li>
