@@ -115,7 +115,8 @@
   .btn-sm { height: 40px; padding: 0 16px; font-size: 15px; border-radius: 8px; }
 
   /* Header */
-  .top { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,0.92); backdrop-filter: saturate(1.4) blur(12px); -webkit-backdrop-filter: saturate(1.4) blur(12px); border-bottom: 1px solid var(--line); }
+  .top { position: sticky; top: 0; z-index: 20; border-bottom: 1px solid var(--line); }
+  .top::before { content: ""; position: absolute; inset: 0; z-index: -1; background: rgba(255,255,255,0.92); backdrop-filter: saturate(1.4) blur(12px); -webkit-backdrop-filter: saturate(1.4) blur(12px); }
   .top .wrap { display: flex; align-items: center; height: 72px; gap: 40px; }
   .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
   .logo img { width: auto; height: 30px; }
@@ -136,11 +137,11 @@
   /* 메뉴: 3선 버튼 아래 작은 팝오버 (PC·모바일 공통). PC는 마우스를 올려도 열림 */
   .top .wrap { position: relative; }
   .menu-btn { display: flex; margin: 0 -10px 0 auto; }
-  .top .nav { position: absolute; top: calc(100% - 6px); right: calc(var(--pad) - 8px); display: flex; flex-direction: column; gap: 2px; width: 188px; margin: 0; padding: 6px; background: #fff; border: 0; border-radius: 14px; box-shadow: 0 0 0 1px rgba(28,25,23,.14), 0 2px 6px rgba(28,25,23,.08), 0 14px 32px rgba(28,25,23,.18); opacity: 0; visibility: hidden; transform: translateY(-4px) scale(.98); transform-origin: top right; transition: opacity 150ms ease-out, transform 150ms ease-out, visibility 0s linear 150ms; }
+  .top .nav { position: absolute; top: calc(100% - 6px); right: calc(var(--pad) - 8px); display: flex; flex-direction: column; gap: 2px; width: 188px; margin: 0; padding: 6px; background: rgba(255,255,255,.72); -webkit-backdrop-filter: saturate(1.6) blur(18px); backdrop-filter: saturate(1.6) blur(18px); border: 0; border-radius: 14px; box-shadow: 0 0 0 1px rgba(255,255,255,.5) inset, 0 0 0 1px rgba(28,25,23,.1), 0 2px 6px rgba(28,25,23,.06), 0 14px 32px rgba(28,25,23,.16); opacity: 0; visibility: hidden; transform: translateY(-4px) scale(.98); transform-origin: top right; transition: opacity 150ms ease-out, transform 150ms ease-out, visibility 0s linear 150ms; }
   .top .nav::before { content: ""; position: absolute; left: 0; right: 0; bottom: 100%; height: 16px; }
   .top .nav a, .top .nav a:nth-child(3) { display: block; padding: 10px 12px; border: 0; border-radius: 8px; font-size: 15px; font-weight: 600; line-height: 1.4; color: var(--text); transition: background-color 150ms ease-out; }
-  .top .nav a:hover, .top .nav a:focus-visible { background: var(--alt); }
-  .top .nav a.on { background: var(--accent-soft); }
+  .top .nav a:hover, .top .nav a:focus-visible { background: rgba(28,25,23,.06); }
+  .top .nav a.on { background: rgba(28,25,23,.06); }
   .top.open .nav, .top .nav:focus-within { opacity: 1; visibility: visible; transform: none; transition: opacity 200ms var(--ease), transform 200ms var(--ease), visibility 0s; }
   @media (hover: hover) and (min-width: 641px) {
     .menu-btn:hover ~ .nav, .top .nav:hover { opacity: 1; visibility: visible; transform: none; transition: opacity 200ms var(--ease), transform 200ms var(--ease), visibility 0s; }
@@ -297,7 +298,6 @@
   .pv figcaption { position: absolute; left: 8px; top: 8px; padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; background: rgba(28,25,23,.72); color: #d5cfca; }
   .pv .new figcaption { background: #e3b24f; color: #1d1a18; }
   .d-br { display: inline; }
-  .m-t { display: none; }
 
   /* Product lineup */
   .ltitle { display: flex; align-items: center; justify-content: center; gap: 14px; }
@@ -553,8 +553,6 @@
     .parts-head p { font-size: 15px; }
     .parts-list { grid-template-columns: 1fr; gap: 36px; }
     .d-br { display: none; }
-    .d-t { display: none; }
-    .m-t { display: inline; }
     .top .nav { width: 150px; padding: 4px; border-radius: 12px; }
     .top .nav a, .top .nav a:nth-child(3) { padding: 8px 12px; font-size: 14px; }
     .feat-icons { gap: 0; margin-top: 20px; }
@@ -935,7 +933,7 @@
         <div class="parts-head">
           <span class="opt-k">부자재</span>
           <h3>성능에 디자인까지 챙겼습니다.<br>보운창호는 <em>신형 부자재</em>를 사용합니다.</h3>
-          <p><span class="d-t">아직도 많은 업체들이 기존 부자재를 사용하여 제작하고 있습니다.</span><span class="m-t">많은 업체들이 기존 부자재로 제작하고 있습니다.</span><br>보운창호는 손잡이, 스토퍼, 풍지판까지 신형으로 제작합니다.</p>
+          <p>대부분 업체들이 기존 부자재를 사용하고 있습니다.<br>보운창호는 손잡이, 스토퍼, 풍지판까지 신형을 사용합니다.</p>
         </div>
         <ul class="parts-list">
           <li>
