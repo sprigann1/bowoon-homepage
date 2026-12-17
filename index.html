@@ -281,6 +281,19 @@
   .opt-list strong:not(.tnum) { font-size: 28px; line-height: 1.5; color: #e3b24f; }
   .opt-list small { margin-left: 4px; font-size: 18px; font-weight: 600; }
   .opt-list p { grid-column: 2; grid-row: 1 / span 2; align-self: center; font-size: 16px; line-height: 1.75; color: #d5cfca; }
+  .parts { margin-top: 80px; }
+  .parts-head h3 { margin-top: 10px; font-size: 30px; line-height: 1.35; font-weight: 700; letter-spacing: -0.02em; text-wrap: balance; }
+  .parts-head h3 em { font-style: normal; color: #e3b24f; }
+  .parts-head p { margin-top: 12px; font-size: 16px; line-height: 1.7; color: #bdb6b0; }
+  .parts-list { list-style: none; margin: 36px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .parts-list b { display: block; margin-top: 16px; font-size: 19px; font-weight: 700; }
+  .parts-list p { margin-top: 6px; font-size: 15px; line-height: 1.65; color: #d5cfca; text-wrap: pretty; }
+  .pv { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .pv figure { position: relative; margin: 0; border-radius: 12px; overflow: hidden; }
+  .pv img { display: block; width: 100%; height: auto; }
+  .pv figure:not(.new) img { filter: grayscale(.6) brightness(.82); }
+  .pv figcaption { position: absolute; left: 8px; top: 8px; padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; background: rgba(28,25,23,.72); color: #d5cfca; }
+  .pv .new figcaption { background: #e3b24f; color: #1d1a18; }
   .d-br { display: inline; }
 
   /* Product lineup */
@@ -533,6 +546,10 @@
     .opt-list strong { font-size: 36px; }
     .opt-list strong:not(.tnum) { font-size: 24px; }
     .opt-list p { font-size: 15px; }
+    .parts { margin-top: 56px; }
+    .parts-head h3 { font-size: 21px; }
+    .parts-head p { font-size: 15px; }
+    .parts-list { grid-template-columns: 1fr; gap: 36px; }
     .d-br { display: none; }
     .feat-icons { gap: 0; margin-top: 20px; }
     .feat-icons button { width: 20%; gap: 8px; }
@@ -914,6 +931,27 @@
           <li><span class="opt-k">단열 간봉</span><strong>복합단열소재</strong><p class="hi-group">복층유리 두 장 사이를 띄워 주는 간봉을 열이 잘 새어나가는 <br class="d-br"><span class="xmark">알루미늄<svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M6 6L94 34"/><path pathLength="1" d="M94 6L6 34"/></svg></span>이 아닌 열이 잘 안 통하는 단열 소재로 적용합니다.<br>유리 가장자리로 새는 열을 줄여 결로를 줄여 줍니다.</p></li>
           <li><span class="opt-k">핸들</span><strong>자동핸들</strong><p>창을 닫으면 별도로 잠그지 않아도 자동으로 잠깁니다.<br>창 잠그는 것을 깜빡해도 걱정이 없습니다.</p></li>
         </ol>
+      </div>
+      <div class="parts">
+        <div class="parts-head">
+          <span class="opt-k">부자재</span>
+          <h3>성능에 디자인까지 챙겼습니다.<br>보운창호는 <em>신형 부자재</em>를 사용합니다.</h3>
+          <p>아직도 많은 업체들이 기존 부자재를 사용하여 제작하고 있습니다.<br>보운창호는 손잡이, 스토퍼, 풍지판까지 신형으로 제작합니다.</p>
+        </div>
+        <ul class="parts-list">
+          <li>
+            <div class="pv"><figure><picture><source type="image/webp" srcset="img/parts/handle-old.webp"><img src="img/parts/handle-old.jpg" width="600" height="713" loading="lazy" alt="기존 곡선형 창호 손잡이"></picture><figcaption>기존</figcaption></figure><figure class="new"><picture><source type="image/webp" srcset="img/parts/handle-new.webp"><img src="img/parts/handle-new.jpg" width="600" height="713" loading="lazy" alt="신형 일자형 창호 손잡이"></picture><figcaption>신형</figcaption></figure></div>
+            <b>손잡이</b><p>매일 손이 닿는 곳이라 가장 눈에 띄는 부분입니다.<br>기존의 둥근 형태의 손잡이가 아닌 슬림한 디자인의 신형 손잡이를 사용합니다.</p>
+          </li>
+          <li>
+            <div class="pv"><figure><picture><source type="image/webp" srcset="img/parts/stopper-old.webp"><img src="img/parts/stopper-old.jpg" width="600" height="713" loading="lazy" alt="기존 창호 스토퍼"></picture><figcaption>기존</figcaption></figure><figure class="new"><picture><source type="image/webp" srcset="img/parts/stopper-new.webp"><img src="img/parts/stopper-new.jpg" width="600" height="713" loading="lazy" alt="신형 창호 스토퍼"></picture><figcaption>신형</figcaption></figure></div>
+            <b>스토퍼</b><p>창짝이 레일 끝에서 부딪히지 않게 하는 부자재입니다.<br>밋밋한 화이트가 아닌 실버와 블랙이 조합된 고급스런 신형 스토퍼를 사용합니다.</p>
+          </li>
+          <li>
+            <div class="pv"><figure><picture><source type="image/webp" srcset="img/parts/windseal-old.webp"><img src="img/parts/windseal-old.jpg" width="600" height="713" loading="lazy" alt="기존 창호 풍지판"></picture><figcaption>기존</figcaption></figure><figure class="new"><picture><source type="image/webp" srcset="img/parts/windseal-new.webp"><img src="img/parts/windseal-new.jpg" width="600" height="713" loading="lazy" alt="신형 창호 풍지판"></picture><figcaption>신형</figcaption></figure></div>
+            <b>풍지판</b><p>레일 밑으로 들어오는 바람을 막아주는 부자재입니다.<br>블랙 고무판 대신 고급스런 실버와 블랙 조합의 신형 풍지판을 사용합니다.</p>
+          </li>
+        </ul>
       </div>
     </div>
   </section>
