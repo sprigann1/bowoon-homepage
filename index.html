@@ -133,17 +133,17 @@
   .top.open .menu-btn span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
   .top.open .menu-btn span:nth-child(2) { opacity: 0; }
   .top.open .menu-btn span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
-  /* PC 메뉴: 오른쪽 3선 버튼에 마우스를 올리면 아래로 세로 펼침 (모바일과 같은 모양) */
-  @media (min-width: 641px) {
-    .top .wrap { position: relative; }
-    .menu-btn { display: flex; margin: 0 -10px 0 auto; }
-    .nav { position: absolute; top: 100%; right: calc(var(--pad) - 16px); flex-direction: column; gap: 0; width: 220px; margin: 0; padding: 4px 20px 8px; background: #fff; border: 1px solid var(--line); border-radius: 0 0 14px 14px; box-shadow: 0 12px 24px rgba(28, 25, 23, 0.08); opacity: 0; visibility: hidden; transform: translateY(-6px); transition: opacity 180ms var(--ease), transform 220ms var(--ease), visibility 0s linear 220ms; }
-    .nav::before { content: ""; position: absolute; left: 0; right: 0; bottom: 100%; height: 16px; }
-    .nav a, .nav a:nth-child(3) { display: block; padding: 14px 0; font-size: 16px; }
-    .nav a + a { border-top: 1px solid var(--line); }
-    .top .nav { gap: 0; }
-    .top .nav a:nth-child(3) { display: block; }
-    .menu-btn:hover ~ .nav, .menu-btn:focus-visible ~ .nav, .nav:hover, .nav:focus-within, .top.open .nav { opacity: 1; visibility: visible; transform: none; transition: opacity 180ms var(--ease), transform 220ms var(--ease), visibility 0s; }
+  /* 메뉴: 3선 버튼 아래 작은 팝오버 (PC·모바일 공통). PC는 마우스를 올려도 열림 */
+  .top .wrap { position: relative; }
+  .menu-btn { display: flex; margin: 0 -10px 0 auto; }
+  .top .nav { position: absolute; top: calc(100% - 6px); right: calc(var(--pad) - 8px); display: flex; flex-direction: column; gap: 2px; width: 188px; margin: 0; padding: 6px; background: #fff; border: 0; border-radius: 14px; box-shadow: 0 0 0 1px rgba(28,25,23,.08), 0 2px 4px rgba(28,25,23,.04), 0 12px 32px rgba(28,25,23,.12); opacity: 0; visibility: hidden; transform: translateY(-4px) scale(.98); transform-origin: top right; transition: opacity 150ms ease-out, transform 150ms ease-out, visibility 0s linear 150ms; }
+  .top .nav::before { content: ""; position: absolute; left: 0; right: 0; bottom: 100%; height: 16px; }
+  .top .nav a, .top .nav a:nth-child(3) { display: block; padding: 10px 12px; border: 0; border-radius: 8px; font-size: 15px; font-weight: 600; line-height: 1.4; color: var(--text); transition: background-color 150ms ease-out; }
+  .top .nav a:hover, .top .nav a:focus-visible { background: var(--alt); }
+  .top .nav a.on { background: var(--accent-soft); }
+  .top.open .nav, .top .nav:focus-within { opacity: 1; visibility: visible; transform: none; transition: opacity 200ms var(--ease), transform 200ms var(--ease), visibility 0s; }
+  @media (hover: hover) and (min-width: 641px) {
+    .menu-btn:hover ~ .nav, .top .nav:hover { opacity: 1; visibility: visible; transform: none; transition: opacity 200ms var(--ease), transform 200ms var(--ease), visibility 0s; }
   }
 
   /* Hero banner */
@@ -476,7 +476,6 @@
   }
   @media (max-width: 640px) {
     :root { --pad: 20px; }
-    .nav { display: none; }
     .top .wrap { height: 64px; justify-content: space-between; }
     .logo { gap: 8px; }
     .logo img { height: 24px; }
@@ -722,13 +721,6 @@
   .pspec h5 { font-size: 18px; }
   .pspec li { font-size: 17px; }
   @media (max-width: 640px) {
-    /* 모바일 메뉴: 오른쪽 위 3선 버튼으로 펼침 */
-    .menu-btn { display: flex; }
-    .nav { position: absolute; top: 100%; left: 0; right: 0; display: none; flex-direction: column; gap: 0; margin: 0; padding: 4px var(--pad) 12px; background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); box-shadow: 0 12px 24px rgba(28, 25, 23, 0.08); }
-    .top.open .nav { display: flex; }
-    .nav a, .nav a:nth-child(3) { display: block; padding: 14px 0; font-size: 16px; color: var(--text); }
-    .nav a + a { border-top: 1px solid var(--line); }
-    .nav a.on { color: #6b645f; }
     section { scroll-margin-top: 72px; }
     .ds-in { display: contents; }
     .why-stat.dark .ds-in > span { font-size: 23px; }
