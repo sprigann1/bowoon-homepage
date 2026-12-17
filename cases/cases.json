@@ -56,7 +56,15 @@
     "bw": 900,
     "bh": 1200
    }
-  ]
+  ],
+  "thumb": {
+   "before": "img/cases/t/c-haetbit-1b",
+   "before_w": 600,
+   "before_h": 536,
+   "after": "img/cases/t/c-haetbit-1a",
+   "after_w": 600,
+   "after_h": 270
+  }
  },
  {
   "slug": "goyang-ilsan-hugok-7",
@@ -113,7 +121,15 @@
     "bw": 900,
     "bh": 675
    }
-  ]
+  ],
+  "thumb": {
+   "before": "img/cases/t/c-hugok-1b",
+   "before_w": 600,
+   "before_h": 536,
+   "after": "img/cases/t/c-hugok-1a",
+   "after_w": 600,
+   "after_h": 302
+  }
  },
  {
   "slug": "goyang-haengsin-muwon-7",
@@ -170,7 +186,15 @@
     "bw": 900,
     "bh": 1200
    }
-  ]
+  ],
+  "thumb": {
+   "before": "img/cases/t/c-muwon-1b",
+   "before_w": 600,
+   "before_h": 536,
+   "after": "img/cases/t/c-muwon-1a",
+   "after_w": 600,
+   "after_h": 536
+  }
  },
  {
   "slug": "seoul-eungbong-geumho-hyundai",
@@ -217,7 +241,15 @@
     "bw": 900,
     "bh": 1200
    }
-  ]
+  ],
+  "thumb": {
+   "before": "img/cases/t/c-geumho-1b",
+   "before_w": 600,
+   "before_h": 536,
+   "after": "img/cases/t/c-geumho-1a",
+   "after_w": 600,
+   "after_h": 536
+  }
  },
  {
   "slug": "goyang-ilsan-munchon-17",
@@ -267,7 +299,12 @@
     "w": 900,
     "h": 1112
    }
-  ]
+  ],
+  "thumb": {
+   "after": "img/cases/t/c-munchon-1a",
+   "after_w": 600,
+   "after_h": 270
+  }
  },
  {
   "slug": "seoul-hongje-muakjae-hanwha",
@@ -317,7 +354,12 @@
     "w": 900,
     "h": 1113
    }
-  ]
+  ],
+  "thumb": {
+   "after": "img/cases/t/c-muakjae-1a",
+   "after_w": 600,
+   "after_h": 497
+  }
  },
  {
   "slug": "seoul-oryu-gyeongnam-honorsville",
@@ -374,7 +416,15 @@
     "bw": 900,
     "bh": 675
    }
-  ]
+  ],
+  "thumb": {
+   "before": "img/cases/t/c-gyeongnam-1b",
+   "before_w": 600,
+   "before_h": 302,
+   "after": "img/cases/t/c-gyeongnam-1a",
+   "after_w": 600,
+   "after_h": 302
+  }
  },
  {
   "slug": "seoul-dangsan-raemian-1",
@@ -432,7 +482,15 @@
     "bw": 900,
     "bh": 1200
    }
-  ]
+  ],
+  "thumb": {
+   "before": "img/cases/t/c-raemian-1b",
+   "before_w": 600,
+   "before_h": 536,
+   "after": "img/cases/t/c-raemian-1a",
+   "after_w": 600,
+   "after_h": 536
+  }
  },
  {
   "slug": "gimpo-hansin-thehue-terrace-12",
@@ -517,7 +575,12 @@
     "w": 900,
     "h": 628
    }
-  ]
+  ],
+  "thumb": {
+   "after": "img/cases/t/gimpo-hansin-thehue-terrace-12-01",
+   "after_w": 600,
+   "after_h": 280
+  }
  },
  {
   "slug": "gangseo-magok-seogwang",
@@ -594,7 +657,12 @@
     "w": 900,
     "h": 1200
    }
-  ]
+  ],
+  "thumb": {
+   "after": "img/cases/t/gangseo-magok-seogwang-01",
+   "after_w": 600,
+   "after_h": 536
+  }
  },
  {
   "slug": "goyang-hwajeong-byeolbit-9",
@@ -679,6 +747,11 @@
     "w": 900,
     "h": 1200
    }
-  ]
+  ],
+  "thumb": {
+   "after": "img/cases/t/goyang-hwajeong-byeolbit-9-01",
+   "after_w": 600,
+   "after_h": 536
+  }
  }
 ]

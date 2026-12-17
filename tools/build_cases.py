@@ -8,7 +8,7 @@ cases/cases.json 을 읽어서 아래를 만든다.
 - index.html 의 <!-- cases:start --> ~ <!-- cases:end --> 사이 : 메인 카드
 - sitemap.xml 의 시공사례 주소
 
-실행: python tools/build_cases.py
+실행: python tools/card_thumbs.py && python tools/build_cases.py
 """
 import html
 import json
@@ -60,12 +60,14 @@ def land(w, h):
 
 
 def thumb(c, prefix=""):
-    """카드 썸네일: 전후 사진이 있으면 반반, 없으면 시공 후 한 장."""
-    s = c["spaces"][0]
-    if s["before"]:
-        return (f'<div class="cth"><div>{pic(s["before"], s["w"], s["h"], c["name"] + " 시공 전", prefix=prefix)}<span>BEFORE</span></div>'
-                f'<div>{pic(s["after"], s["w"], s["h"], c["name"] + " 시공 후", prefix=prefix)}<span class="a">AFTER</span></div></div>')
-    return f'<div class="cth one"><div>{pic(s["after"], s["w"], s["h"], c["name"] + " 시공 후", prefix=prefix)}<span class="a">AFTER</span></div></div>'
+    """카드 썸네일: 배지를 잘라낸 사진(tools/card_thumbs.py)을 쓴다. 전후가 있으면 반반, 없으면 시공 후 한 장."""
+    t = c["thumb"]
+    a = pic(t["after"], t["after_w"], t["after_h"], c["name"] + " 시공 후", prefix=prefix)
+    if t.get("before"):
+        b = pic(t["before"], t["before_w"], t["before_h"], c["name"] + " 시공 전", prefix=prefix)
+        return (f'<div class="cth"><div>{b}<span>BEFORE</span></div>'
+                f'<div>{a}<span class="a">AFTER</span></div></div>')
+    return f'<div class="cth one"><div>{a}<span class="a">AFTER</span></div></div>'
 
 
 def card(c, prefix, href, hidden=False):
