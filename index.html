@@ -289,8 +289,15 @@
   .parts { margin-top: 80px; }
   .parts-head h3 { margin-top: 10px; font-size: 30px; line-height: 1.35; font-weight: 700; letter-spacing: -0.02em; text-wrap: balance; }
   .parts-head h3 em { font-style: normal; color: #e3b24f; }
-  .parts-head .circ { margin: 0 8px; padding: 0; font-weight: inherit; }
-  .parts-head .circ svg { top: -5px; bottom: -6px; height: calc(100% + 11px); }
+  /* 신형 부자재: 붉은 밑줄 2개 (화면에 보이면 왼쪽부터 그려짐) */
+  .dline { position: relative; display: inline-block; }
+  .dline::before, .dline::after { content: ""; position: absolute; left: 0; right: 0; height: 2px; border-radius: 1px; background: #e5484d; }
+  .dline::before { bottom: -3px; }
+  .dline::after { bottom: -8px; }
+  .js .dline::before, .js .dline::after { transform: scaleX(0); transform-origin: left; transition: transform 700ms var(--ease) 300ms; }
+  .js .dline::after { transition-delay: 550ms; }
+  .js .on .dline::before, .js .on .dline::after { transform: none; }
+  @media (prefers-reduced-motion: reduce) { .js .dline::before, .js .dline::after { transform: none; transition: none; } }
   .parts-head p { margin-top: 12px; font-size: 16px; line-height: 1.7; color: #bdb6b0; }
   .parts-list { list-style: none; margin: 36px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
   .parts-list b { display: block; margin-top: 16px; font-size: 19px; font-weight: 700; }
@@ -940,7 +947,7 @@
       <div class="parts">
         <div class="parts-head">
           <span class="opt-k">부자재</span>
-          <h3 class="hi-group">성능에 디자인까지 챙겼습니다.<br>보운창호는 <span class="circ"><em>신형 부자재</em><svg viewBox="0 0 120 44" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M70 5C40 2 8 8 4 22C1 35 40 41 66 40C96 39 118 32 116 19C114 7 86 2 52 6"/></svg></span>를 사용합니다.</h3>
+          <h3 class="hi-group">성능에 디자인까지 챙겼습니다.<br>보운창호는 <em class="dline">신형 부자재</em>를 사용합니다.</h3>
           <p>대부분 업체들이 기존 부자재를 사용하고 있습니다.<br>보운창호는 손잡이, 스토퍼, 풍지판까지 신형을 사용합니다.</p>
         </div>
         <ul class="parts-list">
