@@ -289,15 +289,15 @@
   .parts { margin-top: 80px; }
   .parts-head h3 { margin-top: 10px; font-size: 30px; line-height: 1.35; font-weight: 700; letter-spacing: -0.02em; text-wrap: balance; }
   .parts-head h3 em { font-style: normal; color: #e3b24f; }
-  /* 신형 부자재: 붉은 밑줄 2개 (화면에 보이면 왼쪽부터 그려짐) */
+  /* 신형 부자재: 색연필로 그은 듯한 붉은 밑줄 2개 (화면에 보이면 왼쪽부터 그려짐) */
   .dline { position: relative; display: inline-block; }
-  .dline::before, .dline::after { content: ""; position: absolute; left: 0; right: 0; height: 2px; border-radius: 1px; background: #e5484d; }
-  .dline::before { bottom: -3px; }
-  .dline::after { bottom: -8px; }
-  .js .dline::before, .js .dline::after { transform: scaleX(0); transform-origin: left; transition: transform 700ms var(--ease) 300ms; }
-  .js .dline::after { transition-delay: 550ms; }
-  .js .on .dline::before, .js .on .dline::after { transform: none; }
-  @media (prefers-reduced-motion: reduce) { .js .dline::before, .js .dline::after { transform: none; transition: none; } }
+  .dline svg { position: absolute; left: -2px; right: -2px; top: 100%; width: calc(100% + 4px); height: 15px; margin-top: -2px; overflow: visible; pointer-events: none; }
+  .dline path { fill: none; stroke: #e5484d; stroke-width: 2.6; stroke-linecap: round; opacity: .88; vector-effect: non-scaling-stroke; filter: url(#crayon); }
+  .dline path + path { stroke-width: 2.2; opacity: .78; }
+  .js .dline path { stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 650ms var(--ease) 300ms; }
+  .js .dline path + path { transition-delay: 700ms; }
+  .js .on .dline path { stroke-dashoffset: 0; }
+  @media (prefers-reduced-motion: reduce) { .js .dline path { stroke-dashoffset: 0; transition: none; } }
   .parts-head p { margin-top: 12px; font-size: 16px; line-height: 1.7; color: #bdb6b0; }
   .parts-list { list-style: none; margin: 36px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
   .parts-list b { display: block; margin-top: 16px; font-size: 19px; font-weight: 700; }
@@ -947,7 +947,7 @@
       <div class="parts">
         <div class="parts-head">
           <span class="opt-k">부자재</span>
-          <h3 class="hi-group">성능에 디자인까지 챙겼습니다.<br>보운창호는 <em class="dline">신형 부자재</em>를 사용합니다.</h3>
+          <h3 class="hi-group">성능에 디자인까지 챙겼습니다.<br>보운창호는 <em class="dline">신형 부자재<svg viewBox="0 0 200 22" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="crayon" x="-5%" y="-50%" width="110%" height="200%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="2.2"/></filter></defs><path pathLength="1" d="M2 7C30 4 62 9 98 6S160 3 198 7"/><path pathLength="1" d="M10 16C44 13 84 18 120 15S172 12 193 15"/></svg></em>를 사용합니다.</h3>
           <p>대부분 업체들이 기존 부자재를 사용하고 있습니다.<br>보운창호는 손잡이, 스토퍼, 풍지판까지 신형을 사용합니다.</p>
         </div>
         <ul class="parts-list">
