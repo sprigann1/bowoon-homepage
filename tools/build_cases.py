@@ -218,7 +218,7 @@ def detail(c, cases):
   <p class="eyebrow">{e(c['loc'])}{logo(c['brand'], '../')}</p>
   <h1>{e(n)} 샤시교체</h1>
   <ul class="meta">{meta}</ul>
-  <p class="intro">{e(where)} {e(n)}{e(size)} <br class="m-br">{e(c['brand'])} 샤시교체 현장입니다.<br>공간별 시공사진과 모델 및 유리사양을 정리했습니다.</p>
+  <p class="intro">{e(where)} {e(n)}{e(size)} <br class="m-br">{e(c['brand'] + (' 샤시' if c['brand'] == 'KCC' else ''))}<br>공간별 시공사진과 모델 및 유리사양을 정리했습니다.</p>
   <div class="shots{' pairs' if both else ''}">{''.join(shots)}</div>
   {tags}
   <div class="cta">
