@@ -203,6 +203,10 @@ def detail(c, cases):
         else:
             shots.append(
                 f'<figure class="shot{" land" if land(s["w"], s["h"]) else ""}"><div class="ph">{pic(s["after"], s["w"], s["h"], f"{n} {s["title"]} 샤시교체 시공 후{alt_tail}", i > 0, "../", True)}</div>{cap}</figure>')
+    if not both:
+        # 가로·세로가 섞이면 같은 방향끼리 모아 빈칸을 줄인다 (먼저 나온 방향 먼저, 그 안의 순서는 그대로)
+        ori = [land(s["w"], s["h"]) for s in c["spaces"]]
+        shots = [h for o in dict.fromkeys(ori) for h, x in zip(shots, ori) if x == o]
     meta = "".join(f"<li>{e(x)}</li>" for x in ([c["size"]] if c["size"] else []) + [f"시공범위 {len(names)}개소"])
     same = [o for o in cases if o is not c and o["region"] == c["region"]]
     rest = [o for o in cases if o is not c and o["region"] != c["region"]]
