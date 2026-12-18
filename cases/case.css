@@ -78,3 +78,4 @@ footer{border-top:1px solid var(--line);background:#fff;font-size:13px;color:var
 .cta .ib{flex:none}.cta .nb{display:grid;place-items:center;width:24px;height:24px;border-radius:7px;background:#fff;margin-right:2px}.cta .nb svg{width:13px;height:13px;fill:var(--naver)}
 .cta .kk{width:22px;height:22px;fill:#191600}.cta .ph{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-right:2px}
 @media (max-width:380px){.logo{margin-right:8px}.tnav{gap:0}.tnav a.go{padding:0 6px 0 0}.tnav a.hm{padding:0 4px 0 6px}}
+.zoom,.zoom .ztrack{outline:none}
