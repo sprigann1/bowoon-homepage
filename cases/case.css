@@ -31,7 +31,7 @@ h1{font-size:clamp(28px,4.4vw,40px);line-height:1.25;letter-spacing:-.03em;margi
 .shot .ba .ph span{position:absolute;left:12px;bottom:12px;background:rgba(0,0,0,.6);color:#fff;font-size:13px;font-weight:700;padding:5px 10px;border-radius:8px}
 .shot .ba .ph span.a{background:var(--accent)}
 .meta.tags{margin-top:24px}.meta.tags li{background:transparent}
-.cta.one{grid-template-columns:1fr;max-width:420px;margin-inline:auto}
+.cta.one{grid-template-columns:auto;justify-content:center}.cta.one a{padding:0 28px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
 .chip{height:40px;padding:0 16px;border-radius:999px;border:1px solid rgba(28,25,23,.12);background:#fff;color:var(--text);font:inherit;font-size:15px;font-weight:600;display:inline-flex;align-items:center;gap:6px;cursor:pointer}
 .chip small{font-size:13px;color:var(--text-3);font-weight:600}.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}.chip[aria-pressed="true"] small{color:rgba(255,255,255,.7)}
