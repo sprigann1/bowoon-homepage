@@ -395,7 +395,9 @@
   .flow h3 { margin-top: 20px; font-size: 19px; font-weight: 700; letter-spacing: -0.01em; }
   .flow p { margin-top: 8px; font-size: 15px; line-height: 1.7; color: var(--text-2); }
   .flow a { color: #03a14a; font-weight: 700; text-underline-offset: 3px; }
-  .direct { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .direct { position: relative; grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .why-sub { grid-column: 1 / -1; margin: 32px 0 0; font-size: 24px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.35; word-break: keep-all; }
+  .dr-vs { position: absolute; left: 50%; top: 50%; z-index: 1; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: #fff; color: var(--text); font-size: 15px; font-weight: 800; letter-spacing: 0.02em; box-shadow: 0 0 0 6px #fff, inset 0 0 0 1.5px #d9d1ca, 0 4px 12px rgba(28, 25, 23, 0.1); transform: translate(-50%, -50%); }
   .dr { --r: 32px; --step: 260ms; display: flex; flex-direction: column; gap: 24px; padding: 28px 24px 24px; border-radius: 20px; }
   .dr-us { --line: #e3b866; background: #5c524b; color: #fff; }
   .dr-them { --line: #c9b9ad; background: #efebe7; color: var(--text-2); box-shadow: inset 0 0 0 1px var(--line); }
@@ -454,9 +456,11 @@
   @keyframes dr-hit { 0%, 17%, 39%, 100% { opacity: 0; transform: scale(.9); } 18%, 40% { opacity: .9; transform: scale(.9); } 30%, 52% { opacity: 0; transform: scale(1.25); } }
   @keyframes dr-glow { 0% { box-shadow: inset 0 0 0 1px rgba(227, 184, 102, 0.4), 0 0 0 0 rgba(243, 217, 166, 0.6); } 60%, 100% { box-shadow: inset 0 0 0 1px rgba(227, 184, 102, 0.4), 0 0 0 14px rgba(243, 217, 166, 0); } }
   @keyframes dr-shine { 0%, 100% { color: #f3d9a6; } 20% { color: #fff; filter: drop-shadow(0 0 6px rgba(255, 236, 190, 0.9)); } 50% { color: #f3d9a6; filter: none; } }
-  @media (max-width: 960px) { .direct { grid-template-columns: 1fr; } }
+  @media (max-width: 960px) { .direct { grid-template-columns: 1fr; } .dr-vs { position: relative; left: auto; top: auto; justify-self: center; margin: -32px 0; transform: none; } }
   @media (max-width: 640px) {
     .dr { --r: 26px; padding: 24px 12px 20px; gap: 20px; }
+    .why-sub { margin-top: 24px; font-size: 20px; }
+    .dr-vs { width: 44px; height: 44px; font-size: 14px; margin: -30px 0; }
     .dr-name { padding: 0 4px; }
     .dr-name b { font-size: 18px; }
     .dr-name span { font-size: 13.5px; }
@@ -941,6 +945,7 @@
       </div>
       <div class="why-grid">
         <figure class="why-photo"><picture><source type="image/webp" srcset="img/company-sm.webp 720w, img/company.webp 1240w" sizes="(max-width: 1200px) 100vw, 1120px"><img src="img/company.jpg" width="1240" height="930" loading="lazy" alt="KCC 창호 간판이 걸린 보운창호 사업장과 창호 자재"></picture></figure>
+        <h3 class="why-sub">창호가격 왜 업체마다 다를까요?</h3>
         <div class="direct" role="img" aria-label="보운창호는 실측부터 공장 제작, 시공, AS까지 자체 합니다. 판매대리점은 공장에서 물건을 받아 시공하므로 유통마진이 추가됩니다.">
           <div class="dr dr-us">
             <p class="dr-name"><b>보운창호</b><span>실측 · 제작 · 시공 · AS 모두 자체</span></p>
@@ -952,6 +957,7 @@
             </ol>
             <p class="dr-note">한 회사가 처음부터 끝까지 <em>유통마진 없음</em></p>
           </div>
+          <span class="dr-vs" aria-hidden="true">VS</span>
           <div class="dr dr-them">
             <p class="dr-name"><b>판매대리점</b><span>공장에서 받아서 시공</span></p>
             <ol class="dr-steps">
@@ -963,6 +969,7 @@
             <p class="dr-note">공장에서 물건을 받아 시공하기 때문에 <em>유통마진이 추가</em>됩니다</p>
           </div>
         </div>
+        <h3 class="why-sub">믿고 맡겨도 되는 3가지 이유</h3>
         <div class="why-stat dark"><div class="ds-in"><span>누적 <br class="m-br">시공</span><strong class="tnum"><b class="count" data-to="3000">3,000</b><small>세대 이상</small></strong></div></div>
         <div class="why-card"><span class="why-logo"><img src="img/ohouse-logo-lg.png" srcset="img/ohouse-logo-lg@2x.png 2x" width="198" height="56" alt="오늘의집"></span><div><p>보운창호는 <mark class="oh-mark">오늘의집 등록업체</mark>로서 <br class="keep">오늘의집 공사도 시공 가능합니다.</p></div></div>
         <div class="why-stat warranty"><div class="w-txt"><div><span>무상보증기간</span><a class="w-more" href="warranty.html" target="_blank" rel="noopener">보증기준 상세보기<svg class="ico" aria-hidden="true"><use href="#i-chev"/></svg></a></div><strong class="tnum">10<small>년</small></strong></div><picture><source type="image/webp" srcset="img/warranty-sticker.webp"><img src="img/warranty-sticker.png" width="314" height="393" loading="lazy" alt="창호몸체 10년 무상보증 스티커"></picture></div>
