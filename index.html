@@ -399,7 +399,7 @@
   .direct { position: relative; grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
   .why-sub { grid-column: 1 / -1; margin: 32px 0 0; font-size: 24px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.35; word-break: keep-all; }
   .why-sub { position: relative; }
-  .why-sub .ck { position: absolute; left: -8px; top: -22px; width: 20px; height: 18px; overflow: visible; pointer-events: none; }
+  .why-sub .ck { position: absolute; left: calc(0.5em - 10px); top: -19px; width: 20px; height: 18px; overflow: visible; pointer-events: none; }
   .why-sub .ck path { fill: none; stroke: rgba(200, 52, 38, 0.82); stroke-width: 6.5; stroke-linecap: round; stroke-linejoin: round; filter: url(#pencil); }
   .why-sub .ck .ck2 { stroke-width: 3; stroke: rgba(200, 52, 38, 0.45); }
   @media (prefers-reduced-motion: no-preference) {
@@ -454,13 +454,13 @@
   .smk { top: 10px; left: calc(50% + 4px); width: 8px; height: 8px; border-radius: 50%; background: rgba(255, 255, 255, 0.75); }
   .hit { inset: -4px; border-radius: 50%; box-shadow: 0 0 0 2px #f3d9a6; }
   @media (prefers-reduced-motion: no-preference) {
-    .direct:not(.wait) .dr-us .smk { animation: dr-smoke 2.4s ease-out calc(1s + var(--d, 0s)) 1 both; }
+    .direct:not(.wait) .dr-us .smk { animation: dr-smoke 2.4s ease-out calc(1s + var(--d, 0s)) infinite; }
     .direct:not(.wait) .dr-us .smk:nth-child(2) { --d: .8s; left: calc(50% + 1px); }
     .direct:not(.wait) .dr-us .smk:nth-child(3) { --d: 1.6s; left: calc(50% + 7px); }
-    .direct:not(.wait) .dr-us li:nth-child(3) .ico { transform-origin: 25% 80%; animation: dr-tap 2.4s ease-in-out 1.2s 1 both; }
-    .direct:not(.wait) .dr-us .hit { animation: dr-hit 2.4s ease-out 1.2s 1 both; }
-    .direct:not(.wait) .dr-us li:nth-child(4) .dr-ico { animation: dr-glow 2.4s ease-out 1.6s 1 both; }
-    .direct:not(.wait) .dr-us li:nth-child(4) .ico { animation: dr-shine 2.4s ease-out 1.6s 1 both; }
+    .direct:not(.wait) .dr-us li:nth-child(3) .ico { transform-origin: 25% 80%; animation: dr-tap 2.4s ease-in-out 1.2s infinite; }
+    .direct:not(.wait) .dr-us .hit { animation: dr-hit 2.4s ease-out 1.2s infinite; }
+    .direct:not(.wait) .dr-us li:nth-child(4) .dr-ico { animation: dr-glow 2.4s ease-out 1.6s infinite; }
+    .direct:not(.wait) .dr-us li:nth-child(4) .ico { animation: dr-shine 2.4s ease-out 1.6s infinite; }
   }
   @keyframes dr-smoke { 0% { opacity: 0; transform: translate(0, 0) scale(.6); } 20% { opacity: .8; } 100% { opacity: 0; transform: translate(6px, -22px) scale(1.8); } }
   @keyframes dr-tap { 0%, 50%, 100% { transform: rotate(0); } 10%, 32% { transform: rotate(-30deg); } 18%, 40% { transform: rotate(8deg); } 24%, 46% { transform: rotate(0); } }
