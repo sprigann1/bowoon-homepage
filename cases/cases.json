@@ -947,8 +947,9 @@
   "tags": [
    "VBF 140 단창",
    "더블로이 복층유리 26mm",
-   "VBF 242 이중창",
+   "VBF 140 + 공틀 단창",
    "복층유리 26mm",
+   "VBF 242 이중창",
    "VBF 230 이중창"
   ],
   "featured": false,
@@ -963,7 +964,7 @@
    },
    {
     "title": "거실 분합",
-    "product": null,
+    "product": "VBF 140 + 공틀 단창 · 복층유리 26mm",
     "before": null,
     "after": "img/cases/p/seoul-hwagok-chorok-3-02",
     "w": 900,
@@ -1840,7 +1841,9 @@
   "tags": [
    "VBF 242",
    "D로이 복층유리 26mm",
-   "VBF 140"
+   "VBF 140",
+   "VBF 140 + 공틀",
+   "복층유리 26mm"
   ],
   "featured": false,
   "spaces": [
@@ -1862,7 +1865,7 @@
    },
    {
     "title": "안방 분합",
-    "product": null,
+    "product": "VBF 140 + 공틀 · 복층유리 26mm",
     "before": null,
     "after": "img/cases/p/seoul-deungchon-kolon-haneulchae-03",
     "w": 900,
@@ -1906,7 +1909,7 @@
    "복층유리 26mm",
    "복층유리 28mm",
    "뷰프레임 250",
-   "250NI",
+   "뷰프레임 250NI",
    "터닝도어 TD 140",
    "복층유리 24mm"
   ],
@@ -1962,7 +1965,7 @@
    },
    {
     "title": "씽크창",
-    "product": "250NI · D로이 복층유리 28mm",
+    "product": "뷰프레임 250NI · D로이 복층유리 28mm",
     "before": null,
     "after": "img/cases/p/goyang-juyeop-gangseon-8-07",
     "w": 900,
@@ -2151,7 +2154,7 @@
    "D로이 복층유리 28mm",
    "복층유리 28mm",
    "뷰프레임 250",
-   "250NI"
+   "뷰프레임 250NI"
   ],
   "featured": false,
   "spaces": [
@@ -2197,7 +2200,7 @@
    },
    {
     "title": "다용도 발코니",
-    "product": "250NI · D로이 복층유리 28mm",
+    "product": "뷰프레임 250NI · D로이 복층유리 28mm",
     "before": null,
     "after": "img/cases/p/seoul-guro-dasom-kumho-06",
     "w": 900,
@@ -2205,7 +2208,7 @@
    },
    {
     "title": "다용도 발코니",
-    "product": "250NI · D로이 복층유리 28mm",
+    "product": "뷰프레임 250NI · D로이 복층유리 28mm",
     "before": null,
     "after": "img/cases/p/seoul-guro-dasom-kumho-07",
     "w": 900,
@@ -2434,7 +2437,7 @@
  {
   "slug": "seoul-mapo-ssangyong-hwanggeum",
   "region": "서울",
-  "loc": "서울 마포구",
+  "loc": "서울 마포구 마포동",
   "addr": null,
   "name": "마포 쌍용황금아파트",
   "size": null,
@@ -2675,7 +2678,7 @@
    "뷰프레임 140",
    "복층유리 28mm",
    "뷰프레임 250",
-   "250NI",
+   "뷰프레임 250NI",
    "D로이 복층유리 28mm"
   ],
   "featured": false,
@@ -2714,7 +2717,7 @@
    },
    {
     "title": "씽크창",
-    "product": "250NI · D로이 복층유리 28mm",
+    "product": "뷰프레임 250NI · D로이 복층유리 28mm",
     "before": null,
     "after": "img/cases/p/goyang-hwajeong-byeolbit-9-2-05",
     "w": 900,
@@ -3365,8 +3368,9 @@
   "tags": [
    "VBF 140",
    "D로이 복층유리 26mm",
-   "VBF 242",
-   "복층유리 26mm"
+   "VBF 140 + 공틀",
+   "복층유리 26mm",
+   "VBF 242"
   ],
   "featured": false,
   "spaces": [
@@ -3380,7 +3384,7 @@
    },
    {
     "title": "거실 분합",
-    "product": null,
+    "product": "VBF 140 + 공틀 · 복층유리 26mm",
     "before": null,
     "after": "img/cases/p/goyang-haengsin-soman-7-1-02",
     "w": 900,
@@ -3491,7 +3495,7 @@
    "D로이 복층유리 28mm",
    "공틀일체형 230W",
    "복층유리 28mm",
-   "250NI"
+   "뷰프레임 250NI"
   ],
   "featured": false,
   "spaces": [
@@ -3521,7 +3525,7 @@
    },
    {
     "title": "안방 분합",
-    "product": "250NI · 복층유리 28mm",
+    "product": "뷰프레임 250NI · 복층유리 28mm",
     "before": null,
     "after": "img/cases/p/uijeongbu-singok-punglim-hanguk-04",
     "w": 900,
@@ -3529,7 +3533,7 @@
    },
    {
     "title": "건너방 분합",
-    "product": "250NI · 복층유리 28mm",
+    "product": "뷰프레임 250NI · 복층유리 28mm",
     "before": null,
     "after": "img/cases/p/uijeongbu-singok-punglim-hanguk-05",
     "w": 900,
@@ -3623,8 +3627,9 @@
   "tags": [
    "뉴프라임 VBF 140",
    "D로이 복층유리 26mm",
-   "뉴프라임 VBF 242",
-   "복층유리 26mm"
+   "뉴프라임 VBF 140 + 공틀",
+   "복층유리 26mm",
+   "뉴프라임 VBF 242"
   ],
   "featured": false,
   "spaces": [
@@ -3638,7 +3643,7 @@
    },
    {
     "title": "거실 분합",
-    "product": null,
+    "product": "뉴프라임 VBF 140 + 공틀 · 복층유리 26mm",
     "before": null,
     "after": "img/cases/p/goyang-hwajeong-okbit-13-02",
     "w": 900,
@@ -3678,7 +3683,7 @@
    },
    {
     "title": "입구 좌방 분합",
-    "product": null,
+    "product": "뉴프라임 VBF 140 + 공틀 · 복층유리 26mm",
     "before": null,
     "after": "img/cases/p/goyang-hwajeong-okbit-13-07",
     "w": 900,
@@ -3686,7 +3691,7 @@
    },
    {
     "title": "주방 분합",
-    "product": null,
+    "product": "뉴프라임 VBF 140 + 공틀 · 복층유리 26mm",
     "before": null,
     "after": "img/cases/p/goyang-hwajeong-okbit-13-08",
     "w": 900,
@@ -3719,7 +3724,7 @@
    "뷰프레임 140",
    "D로이 복층유리 28mm",
    "복층유리 28mm",
-   "250NI",
+   "뷰프레임 250NI",
    "뷰프레임 250"
   ],
   "featured": false,
@@ -3750,7 +3755,7 @@
    },
    {
     "title": "안방 분합",
-    "product": "250NI · 복층유리 28mm",
+    "product": "뷰프레임 250NI · 복층유리 28mm",
     "before": null,
     "after": "img/cases/p/uijeongbu-jangam-hyundai-1-04",
     "w": 900,
@@ -3758,7 +3763,7 @@
    },
    {
     "title": "입구 좌방 분합",
-    "product": "250NI · 복층유리 28mm",
+    "product": "뷰프레임 250NI · 복층유리 28mm",
     "before": null,
     "after": "img/cases/p/uijeongbu-jangam-hyundai-1-05",
     "w": 900,
@@ -3774,7 +3779,7 @@
    },
    {
     "title": "씽크창",
-    "product": "250NI · D로이 복층유리 28mm",
+    "product": "뷰프레임 250NI · D로이 복층유리 28mm",
     "before": null,
     "after": "img/cases/p/uijeongbu-jangam-hyundai-1-07",
     "w": 900,
@@ -5124,7 +5129,7 @@
  {
   "slug": "seoul-hongje-hillstate",
   "region": "서울",
-  "loc": "서울 서대문구",
+  "loc": "서울 서대문구 홍제동",
   "addr": null,
   "name": "홍제원 힐스테이트",
   "size": null,
@@ -5278,6 +5283,117 @@
   ],
   "thumb": {
    "after": "img/cases/t/goyang-ilsan-hugok-9-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "seoul-majang-hanyoung-church",
+  "region": "서울",
+  "loc": "서울 성동구 마장동",
+  "addr": null,
+  "name": "한영교회",
+  "size": null,
+  "unit": "",
+  "brand": "KCC",
+  "tags": [
+   "뉴프라임 VBF 145",
+   "D로이 복층유리 28mm",
+   "뉴프라임 VBF 250"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "B1~2층 계단",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-majang-hanyoung-church-01",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "B1~2층 계단",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-majang-hanyoung-church-02",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "B1~2층 계단",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-majang-hanyoung-church-03",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "1·2층 화장실",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-majang-hanyoung-church-04",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "1·2층 화장실",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-majang-hanyoung-church-05",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "청년예배실",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-majang-hanyoung-church-06",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "청년예배실",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-majang-hanyoung-church-07",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "청년예배실",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-majang-hanyoung-church-08",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "청년예배실",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-majang-hanyoung-church-09",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "청년예배실",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-majang-hanyoung-church-10",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "청년예배실",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-majang-hanyoung-church-11",
+    "w": 900,
+    "h": 1200
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/seoul-majang-hanyoung-church-01",
    "after_w": 600,
    "after_h": 360
   }
