@@ -97,14 +97,14 @@ box.querySelectorAll('.ccard').forEach(function(c){var t=(c.getAttribute('data-q
 if(em)em.hidden=n>0;var a=box.querySelector('.call');if(a){a.href='cases/'+(r?'#'+encodeURIComponent(r):'')}}
 box.querySelectorAll('.chip').forEach(function(b){b.addEventListener('click',function(){r=b.getAttribute('data-region');
 box.querySelectorAll('.chip').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});go()});});
-if(q)q.addEventListener('input',go);
+if(q){q.addEventListener('input',go);q.form.addEventListener('submit',function(ev){ev.preventDefault();go();q.blur()})}
 if(!lim&&location.hash){var h=decodeURIComponent(location.hash.slice(1)),t=box.querySelector('.chip[data-region="'+h+'"]');if(t)t.click()}else go()})();
 </script>"""
 
 
 def tnav(is_list):
-    home = '<a href="../"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 10v10h13V10"/></svg><span>홈으로</span></a>'
-    return home if is_list else home + '<a class="go" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg><span>시공사례 목록</span></a>'
+    home = '<a href="../"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 10v10h13V10"/></svg><span class="d">홈으로</span><span class="m">홈</span></a>'
+    return home if is_list else home + '<a class="go" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg><span class="d">시공사례 목록</span><span class="m">사례 목록</span></a>'
 
 
 def head(title, desc, url, image, prefix, og_type="website", ld=None, is_list=False):
@@ -236,8 +236,8 @@ def listing(cases):
     body = f"""<main class="wrap">
   <nav class="crumb" aria-label="현재 위치"><a href="../">홈</a> › 시공사례</nav>
   <h1>시공사례</h1>
-  <p class="intro">보운창호가 직접 시공한 현장입니다. <br class="m-br">지역을 고르고 단지를 누르면 공간별 시공 사진을 볼 수 있습니다.</p>
-  <div class="cfilter" data-limit="0"><label class="csearch"><span class="sr">시공사례 검색</span><input type="search" placeholder="단지명, 동네, 모델명으로 검색" autocomplete="off"></label>{chips(cases)}<div class="cgrid">{''.join(card(c, '../', c['slug'] + '.html') for c in cases)}</div><p class="cempty" hidden>검색 결과가 없습니다. 다른 단어로 찾아보세요.</p>{FILTER_JS}</div>
+  <p class="intro">보운창호가 직접 시공한 현장 사진입니다.<br>지역을 선택하거나 검색을 하시면 시공 사진을 볼 수 있습니다.</p>
+  <div class="cfilter" data-limit="0"><form class="csearch" role="search"><label><span class="sr">시공사례 검색</span><input type="search" placeholder="단지명, 동네, 모델명으로 검색" autocomplete="off" enterkeyhint="search"></label><button type="submit" aria-label="검색"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg></button></form>{chips(cases)}<div class="cgrid">{''.join(card(c, '../', c['slug'] + '.html') for c in cases)}</div><p class="cempty" hidden>검색 결과가 없습니다. 다른 단어로 찾아보세요.</p>{FILTER_JS}</div>
   <div class="cta one"><a class="c-blog" href="{BLOG}" target="_blank" rel="noopener">더 많은 시공 사진은 블로그에서 보기 ›</a></div>
 </main>
 """
