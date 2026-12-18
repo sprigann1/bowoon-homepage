@@ -203,7 +203,7 @@ def detail(c, cases):
         else:
             shots.append(
                 f'<figure class="shot{" land" if land(s["w"], s["h"]) else ""}"><div class="ph">{pic(s["after"], s["w"], s["h"], f"{n} {s["title"]} 샤시교체 시공 후{alt_tail}", i > 0, "../", True)}</div>{cap}</figure>')
-    meta = "".join(f"<li>{e(x)}</li>" for x in ([c["size"]] if c["size"] else []) + [f"시공 공간 {len(names)}곳"])
+    meta = "".join(f"<li>{e(x)}</li>" for x in ([c["size"]] if c["size"] else []) + [f"시공범위 {len(names)}개소"])
     same = [o for o in cases if o is not c and o["region"] == c["region"]]
     rest = [o for o in cases if o is not c and o["region"] != c["region"]]
     rel = (same + rest)[:3]
@@ -218,9 +218,9 @@ def detail(c, cases):
   <div class="shots{' pairs' if both else ''}">{''.join(shots)}</div>
   {tags}
   <div class="cta">
-    <a class="c-blog" href="{BLOG}" target="_blank" rel="noopener">블로그에서 시공 과정 자세히 보기 ›</a>
-    <a class="c-kakao" href="{KAKAO}" target="_blank" rel="noopener">카카오톡 상담</a>
-    <a class="c-tel" href="tel:01030183039">전화 상담 010-3018-3039</a>
+    <a class="c-blog" href="{BLOG}" target="_blank" rel="noopener"><span class="ib nb" aria-hidden="true"><svg viewBox="130 112 232 251"><path d="M209.56 308.19C161.97 303.95 161.51 227.70 206.99 221.55C269.97 213.04 272.16 313.78 209.56 308.19M174.50 204.49L174.50 136.29L137.11 136.29L137.11 339.04L172.63 339.04L172.63 325.96C176.07 326.98 178.61 330.45 181.67 332.33C212.92 351.54 259.83 340.71 279.94 310.37C297.96 283.17 296.83 237.56 275.47 212.41C251.09 183.71 202.98 179.55 174.50 204.49"/><path d="M354.89 119.47L341.34 119.47C341.24 119.47 339.94 120.77 339.94 120.87L339.94 355.86L354.89 355.86Z"/></svg></span>블로그에서 시공 과정 자세히 보기 ›</a>
+    <a class="c-kakao" href="{KAKAO}" target="_blank" rel="noopener"><svg class="ib kk" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c-5.25 0-9.5 3.3-9.5 7.37 0 2.62 1.76 4.92 4.4 6.23l-.9 3.3c-.08.3.26.53.52.36l3.94-2.6c.5.06 1.02.1 1.54.1 5.25 0 9.5-3.3 9.5-7.39S17.25 3.5 12 3.5z"/></svg>카카오톡 상담</a>
+    <a class="c-tel" href="tel:01030183039" aria-label="전화 상담 010-3018-3039"><svg class="ib ph" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>010-3018-3039</a>
   </div>
   <section class="rel"><h2>{rel_title}</h2><div class="cgrid three">{''.join(card(o, '../', o['slug'] + '.html') for o in rel)}</div></section>
 </main>
@@ -238,7 +238,7 @@ def listing(cases):
   <h1>시공사례</h1>
   <p class="intro">보운창호가 직접 시공한 현장 사진입니다.<br>지역을 선택하거나 검색을 하시면 시공 사진을 볼 수 있습니다.</p>
   <div class="cfilter" data-limit="0"><form class="csearch" role="search"><label><span class="sr">시공사례 검색</span><input type="search" placeholder="단지명, 동네, 모델명으로 검색" autocomplete="off" enterkeyhint="search"></label><button type="submit" aria-label="검색"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg></button></form>{chips(cases)}<div class="cgrid">{''.join(card(c, '../', c['slug'] + '.html') for c in cases)}</div><p class="cempty" hidden>검색 결과가 없습니다. 다른 단어로 찾아보세요.</p>{FILTER_JS}</div>
-  <div class="cta one"><a class="c-blog" href="{BLOG}" target="_blank" rel="noopener">더 많은 시공 사진은 블로그에서 보기 ›</a></div>
+  <div class="cta one"><a class="c-blog" href="{BLOG}" target="_blank" rel="noopener"><span class="ib nb" aria-hidden="true"><svg viewBox="130 112 232 251"><path d="M209.56 308.19C161.97 303.95 161.51 227.70 206.99 221.55C269.97 213.04 272.16 313.78 209.56 308.19M174.50 204.49L174.50 136.29L137.11 136.29L137.11 339.04L172.63 339.04L172.63 325.96C176.07 326.98 178.61 330.45 181.67 332.33C212.92 351.54 259.83 340.71 279.94 310.37C297.96 283.17 296.83 237.56 275.47 212.41C251.09 183.71 202.98 179.55 174.50 204.49"/><path d="M354.89 119.47L341.34 119.47C341.24 119.47 339.94 120.77 339.94 120.87L339.94 355.86L354.89 355.86Z"/></svg></span>더 많은 시공 사진은 블로그에서 보기 ›</a></div>
 </main>
 """
     return head(title, desc, SITE + "/cases/", f"{SITE}/{cases[0]['spaces'][0]['after']}.jpg", "../", "website", ld, is_list=True) + body + FOOT
