@@ -398,17 +398,17 @@
   .flow a { color: #03a14a; font-weight: 700; text-underline-offset: 3px; }
   .direct { position: relative; grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
   .why-sub { grid-column: 1 / -1; margin: 32px 0 0; font-size: 24px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.35; word-break: keep-all; }
-  .why-sub { display: flex; align-items: center; gap: 10px; }
-  .why-sub .ck { flex: none; width: 34px; height: 28px; overflow: visible; }
-  .why-sub .ck path { fill: none; stroke: #c8432f; stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; opacity: .9; }
-  .why-sub .ck .ck2 { stroke-width: 1.6; opacity: .45; }
+  .why-sub { position: relative; }
+  .why-sub .ck { position: absolute; left: -10px; top: 50%; width: 46px; height: 42px; margin-top: -26px; overflow: visible; pointer-events: none; }
+  .why-sub .ck path { fill: none; stroke: rgba(200, 52, 38, 0.82); stroke-width: 6.5; stroke-linecap: round; stroke-linejoin: round; filter: url(#pencil); }
+  .why-sub .ck .ck2 { stroke-width: 3; stroke: rgba(200, 52, 38, 0.45); }
   @media (prefers-reduced-motion: no-preference) {
     .js .why-sub .ck path { stroke-dasharray: 1; stroke-dashoffset: 1; }
-    .js .why-sub.drawn .ck path { stroke-dashoffset: 0; transition: stroke-dashoffset 700ms cubic-bezier(.4,0,.2,1) 200ms; }
-    .js .why-sub.drawn .ck .ck2 { transition-delay: 450ms; }
+    .js .why-sub.drawn .ck path { stroke-dashoffset: 0; transition: stroke-dashoffset 450ms cubic-bezier(.4,0,.2,1) 150ms; }
+    .js .why-sub.drawn .ck .ck2 { transition-delay: 300ms; }
   }
   .dr-vs { position: absolute; left: 50%; top: 50%; z-index: 1; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: #fff; color: var(--text); font-size: 15px; font-weight: 800; letter-spacing: 0.02em; box-shadow: 0 0 0 6px #fff, inset 0 0 0 1.5px #d9d1ca, 0 4px 12px rgba(28, 25, 23, 0.1); transform: translate(-50%, -50%); }
-  .dr { --r: 32px; --step: 520ms; display: flex; flex-direction: column; gap: 24px; padding: 28px 24px 24px; border-radius: 20px; }
+  .dr { --r: 32px; --step: 260ms; display: flex; flex-direction: column; gap: 24px; padding: 28px 24px 24px; border-radius: 20px; }
   .dr-us { --line: #e3b866; background: #5c524b; color: #fff; }
   .dr-them { --line: #c9b9ad; background: #efebe7; color: var(--text-2); box-shadow: inset 0 0 0 1px var(--line); }
   .dr-name { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 10px; }
@@ -444,23 +444,23 @@
     .direct.wait .dr-steps li + li::before { transform: scaleX(0); }
     .direct.wait .dr-tag { opacity: 0; transform: translate(-50%, -10px); }
     .direct.wait .dr-note { opacity: 0; transform: translateY(6px); }
-    .direct .dr-ico, .direct .dr-steps b, .direct .dr-note { transition: opacity 600ms cubic-bezier(.2,.7,.2,1), transform 600ms cubic-bezier(.2,.7,.2,1); transition-delay: calc(var(--i, 0) * var(--step) + 300ms); }
-    .direct .dr-steps li + li::before { transition: transform 420ms cubic-bezier(.2,.7,.2,1); transition-delay: calc(var(--i) * var(--step) - 120ms); }
-    .direct .dr-tag { transition: opacity 300ms ease-out, transform 360ms cubic-bezier(.3,1.4,.5,1); transition-delay: calc(3 * var(--step) + 700ms); }
+    .direct .dr-ico, .direct .dr-steps b, .direct .dr-note { transition: opacity 420ms cubic-bezier(.2,.7,.2,1), transform 420ms cubic-bezier(.2,.7,.2,1); transition-delay: calc(var(--i, 0) * var(--step) + 120ms); }
+    .direct .dr-steps li + li::before { transition: transform 260ms cubic-bezier(.2,.7,.2,1); transition-delay: calc(var(--i) * var(--step) - 140ms); }
+    .direct .dr-tag { transition: opacity 300ms ease-out, transform 360ms cubic-bezier(.3,1.4,.5,1); transition-delay: calc(3 * var(--step) + 200ms); }
     .direct .dr-note { --i: 4; }
-    .direct .dr-them { --step: 560ms; }
+    .direct .dr-them { --step: 300ms; }
   }
   .smk, .hit { position: absolute; pointer-events: none; opacity: 0; }
   .smk { top: 10px; left: calc(50% + 4px); width: 8px; height: 8px; border-radius: 50%; background: rgba(255, 255, 255, 0.75); }
   .hit { inset: -4px; border-radius: 50%; box-shadow: 0 0 0 2px #f3d9a6; }
   @media (prefers-reduced-motion: no-preference) {
-    .direct:not(.wait) .dr-us .smk { animation: dr-smoke 2.4s ease-out calc(1.8s + var(--d, 0s)) infinite; }
+    .direct:not(.wait) .dr-us .smk { animation: dr-smoke 2.4s ease-out calc(1s + var(--d, 0s)) infinite; }
     .direct:not(.wait) .dr-us .smk:nth-child(2) { --d: .8s; left: calc(50% + 1px); }
     .direct:not(.wait) .dr-us .smk:nth-child(3) { --d: 1.6s; left: calc(50% + 7px); }
-    .direct:not(.wait) .dr-us li:nth-child(3) .ico { transform-origin: 25% 80%; animation: dr-tap 2.4s ease-in-out 2.4s infinite; }
-    .direct:not(.wait) .dr-us .hit { animation: dr-hit 2.4s ease-out 2.4s infinite; }
-    .direct:not(.wait) .dr-us li:nth-child(4) .dr-ico { animation: dr-glow 2.4s ease-out 2.9s infinite; }
-    .direct:not(.wait) .dr-us li:nth-child(4) .ico { animation: dr-shine 2.4s ease-out 2.9s infinite; }
+    .direct:not(.wait) .dr-us li:nth-child(3) .ico { transform-origin: 25% 80%; animation: dr-tap 2.4s ease-in-out 1.2s infinite; }
+    .direct:not(.wait) .dr-us .hit { animation: dr-hit 2.4s ease-out 1.2s infinite; }
+    .direct:not(.wait) .dr-us li:nth-child(4) .dr-ico { animation: dr-glow 2.4s ease-out 1.6s infinite; }
+    .direct:not(.wait) .dr-us li:nth-child(4) .ico { animation: dr-shine 2.4s ease-out 1.6s infinite; }
   }
   @keyframes dr-smoke { 0% { opacity: 0; transform: translate(0, 0) scale(.6); } 20% { opacity: .8; } 100% { opacity: 0; transform: translate(6px, -22px) scale(1.8); } }
   @keyframes dr-tap { 0%, 50%, 100% { transform: rotate(0); } 10%, 32% { transform: rotate(-30deg); } 18%, 40% { transform: rotate(8deg); } 24%, 46% { transform: rotate(0); } }
@@ -471,7 +471,10 @@
   @media (max-width: 640px) {
     .dr { --r: 26px; padding: 24px 12px 20px; gap: 20px; }
     .why-sub { margin-top: 24px; font-size: 20px; }
-    .dr-vs { width: 44px; height: 44px; font-size: 14px; margin: -22px 0; }
+    .dr-vs { width: 40px; height: 40px; font-size: 13px; margin: -20px 0; }
+    .direct { row-gap: 0; }
+    .dr-us { border-radius: 20px 20px 0 0; padding-bottom: 24px; }
+    .dr-them { border-radius: 0 0 20px 20px; padding-top: 24px; }
     .dr-name { padding: 0 4px; }
     .dr-name b { font-size: 18px; }
     .dr-name span { font-size: 13.5px; }
@@ -885,6 +888,7 @@
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="pencil" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.2" result="d"/><feComposite in="d" in2="n" operator="out" result="g"/><feBlend in="d" in2="g" mode="multiply"/></filter>
   <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
   <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
   <symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
@@ -956,7 +960,7 @@
       </div>
       <div class="why-grid">
         <figure class="why-photo"><picture><source type="image/webp" srcset="img/company-sm.webp 720w, img/company.webp 1240w" sizes="(max-width: 1200px) 100vw, 1120px"><img src="img/company.jpg" width="1240" height="930" loading="lazy" alt="KCC 창호 간판이 걸린 보운창호 사업장과 창호 자재"></picture></figure>
-        <h3 class="why-sub"><svg class="ck" viewBox="0 0 40 32" aria-hidden="true"><path pathLength="1" d="M5 17c3 2 6 5 9 9 4-8 11-16 21-22"/><path pathLength="1" class="ck2" d="M6 18.5c3 2 5.5 4.5 8.4 8.2 4.2-7.6 10.8-15 20.6-21"/></svg>창호가격 왜 업체마다 다를까요?</h3>
+        <h3 class="why-sub"><svg class="ck" viewBox="0 0 46 42" aria-hidden="true"><path pathLength="1" d="M5 22c4 3 7.5 7 11 13 5-11 13-22 26-31"/><path pathLength="1" class="ck2" d="M7 24.5c3.6 2.6 6.6 6 9.6 11.2 5.4-10.4 12.6-20.4 24.4-29"/></svg>창호가격 왜 업체마다 다를까요?</h3>
         <div class="direct" role="img" aria-label="보운창호는 실측부터 공장 제작, 시공, AS까지 자체 합니다. 판매대리점은 공장에서 물건을 받아 시공하므로 유통마진이 추가됩니다.">
           <div class="dr dr-us">
             <p class="dr-name"><b>보운창호</b><span>실측 · 제작 · 시공 · AS 모두 자체</span></p>
@@ -980,7 +984,7 @@
             <p class="dr-note">공장에서 물건을 받아 시공하기 때문에 <em>유통마진이 추가</em>됩니다</p>
           </div>
         </div>
-        <h3 class="why-sub"><svg class="ck" viewBox="0 0 40 32" aria-hidden="true"><path pathLength="1" d="M5 17c3 2 6 5 9 9 4-8 11-16 21-22"/><path pathLength="1" class="ck2" d="M6 18.5c3 2 5.5 4.5 8.4 8.2 4.2-7.6 10.8-15 20.6-21"/></svg>믿고 맡겨도 되는 3가지 이유</h3>
+        <h3 class="why-sub"><svg class="ck" viewBox="0 0 46 42" aria-hidden="true"><path pathLength="1" d="M5 22c4 3 7.5 7 11 13 5-11 13-22 26-31"/><path pathLength="1" class="ck2" d="M7 24.5c3.6 2.6 6.6 6 9.6 11.2 5.4-10.4 12.6-20.4 24.4-29"/></svg>믿고 맡겨도 되는 3가지 이유</h3>
         <div class="why-stat dark"><div class="ds-in"><span>누적 <br class="m-br">시공</span><strong class="tnum"><b class="count" data-to="3000">3,000</b><small>세대 이상</small></strong></div></div>
         <div class="why-card"><span class="why-logo"><img src="img/ohouse-logo-lg.png" srcset="img/ohouse-logo-lg@2x.png 2x" width="198" height="56" alt="오늘의집"></span><div><p>보운창호는 <mark class="oh-mark">오늘의집 등록업체</mark>로서 <br class="keep">오늘의집 공사도 시공 가능합니다.</p></div></div>
         <div class="why-stat warranty"><div class="w-txt"><div><span>무상보증기간</span><a class="w-more" href="warranty.html" target="_blank" rel="noopener">보증기준 상세보기<svg class="ico" aria-hidden="true"><use href="#i-chev"/></svg></a></div><strong class="tnum">10<small>년</small></strong></div><picture><source type="image/webp" srcset="img/warranty-sticker.webp"><img src="img/warranty-sticker.png" width="314" height="393" loading="lazy" alt="창호몸체 10년 무상보증 스티커"></picture></div>
@@ -1543,8 +1547,8 @@ document.documentElement.classList.add('js');
     var to = +num.dataset.to;
     num.textContent = '0';
     var io = new IntersectionObserver(function (es) {
-      if (!es[0].isIntersecting) return;
-      io.disconnect();
+      if (!es[0].isIntersecting) { stat.classList.remove('on'); num.textContent = '0'; return; }
+      if (stat.classList.contains('on')) return;
       stat.classList.add('on');
       var t0 = performance.now(), dur = 1400;
       (function step(t) {
@@ -1561,17 +1565,18 @@ document.documentElement.classList.add('js');
     d.classList.add('wait');
     var o = new IntersectionObserver(function (es) {
       es.forEach(function (x) {
-        if (x.target === d) { if (x.intersectionRatio >= 0.6) d.classList.remove('wait'); else if (!x.isIntersecting) d.classList.add('wait'); }
-        else x.target.classList.toggle('drawn', x.intersectionRatio >= 0.9);
+        var on = x.target === d ? 'wait' : 'drawn';
+        if (x.intersectionRatio >= 0.5) x.target.classList.toggle(on, on === 'drawn');
+        else if (!x.isIntersecting) x.target.classList.toggle(on, on === 'wait');
       });
-    }, { threshold: [0, 0.6, 0.9] });
+    }, { threshold: [0, 0.5] });
     o.observe(d);
     document.querySelectorAll('.why-sub').forEach(function (h) { o.observe(h); });
   })();
   if ('IntersectionObserver' in window) {
     var hio = new IntersectionObserver(function (es) {
-      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('on'); hio.unobserve(e.target); } });
-    }, { threshold: 0.6 });
+      es.forEach(function (e) { if (e.intersectionRatio >= 0.6) e.target.classList.add('on'); else if (!e.isIntersecting) e.target.classList.remove('on'); });
+    }, { threshold: [0, 0.6] });
     [].slice.call(document.querySelectorAll('.hi-group')).forEach(function (g) { hio.observe(g); });
   } else {
     [].slice.call(document.querySelectorAll('.hi-group')).forEach(function (g) { g.classList.add('on'); });
