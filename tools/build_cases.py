@@ -76,7 +76,7 @@ def card(c, prefix, href, hidden=False):
     q = " ".join([c["name"], c["loc"], c["brand"]] + c["tags"] + space_names(c))
     return (f'<a class="ccard" href="{href}" data-region="{e(c["region"])}" data-q="{e(q)}"{hid}>{thumb(c, prefix)}'
             f'<div class="cbody"><small>{e(c["loc"])}{logo(c["brand"], prefix)}</small><b>{e(c["name"])}</b>'
-            f'<span>공간 {len(space_names(c))}곳 · {"시공 전후" if has_before(c) else "시공 후"} 사진</span><em>사례 자세히 보기 ›</em></div></a>')
+            f'<span>공간 {len(space_names(c))}곳 · {"시공 전후" if has_before(c) else "시공 후"} 사진</span><em>자세히 보기 ›</em></div></a>')
 
 
 def chips(cases):
@@ -102,7 +102,12 @@ if(!lim&&location.hash){var h=decodeURIComponent(location.hash.slice(1)),t=box.q
 </script>"""
 
 
-def head(title, desc, url, image, prefix, og_type="website", ld=None):
+def tnav(is_list):
+    home = '<a href="../"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 10v10h13V10"/></svg><span>홈으로</span></a>'
+    return home if is_list else home + '<a class="go" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg><span>시공사례 목록</span></a>'
+
+
+def head(title, desc, url, image, prefix, og_type="website", ld=None, is_list=False):
     ld_tag = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n' if ld else ""
     return f"""<!DOCTYPE html>
 <html lang="ko">
@@ -127,7 +132,7 @@ def head(title, desc, url, image, prefix, og_type="website", ld=None):
 <body>
 <header class="top"><div class="wrap">
   <a class="logo" href="../" aria-label="보운창호 홈으로"><img src="../img/kcc-logo.png" srcset="../img/kcc-logo@2x.png 2x" width="72" height="40" alt="KCC"><img class="lx" src="../img/lx-zin-logo.png" srcset="../img/lx-zin-logo@2x.png 2x" width="111" height="22" alt="LX Z:IN"><i class="sep" aria-hidden="true"></i><span class="txt">보운창호</span></a>
-  <nav class="tnav"><a href="../">홈</a><a href="./">시공사례</a></nav>
+  <nav class="tnav" aria-label="이동">{tnav(is_list)}</nav>
 </div></header>
 """
 
@@ -232,11 +237,11 @@ def listing(cases):
   <nav class="crumb" aria-label="현재 위치"><a href="../">홈</a> › 시공사례</nav>
   <h1>시공사례</h1>
   <p class="intro">보운창호가 직접 시공한 현장입니다. <br class="m-br">지역을 고르고 단지를 누르면 공간별 시공 사진을 볼 수 있습니다.</p>
-  <div class="cfilter" data-limit="0"><label class="csearch"><span class="sr">시공사례 검색</span><input type="search" placeholder="단지명, 지역, 모델명으로 검색 (예: 햇빛, 행신동, 뷰프레임)" autocomplete="off"></label>{chips(cases)}<div class="cgrid">{''.join(card(c, '../', c['slug'] + '.html') for c in cases)}</div><p class="cempty" hidden>검색 결과가 없습니다. 다른 단어로 찾아보세요.</p>{FILTER_JS}</div>
+  <div class="cfilter" data-limit="0"><label class="csearch"><span class="sr">시공사례 검색</span><input type="search" placeholder="단지명, 동네, 모델명으로 검색" autocomplete="off"></label>{chips(cases)}<div class="cgrid">{''.join(card(c, '../', c['slug'] + '.html') for c in cases)}</div><p class="cempty" hidden>검색 결과가 없습니다. 다른 단어로 찾아보세요.</p>{FILTER_JS}</div>
   <div class="cta one"><a class="c-blog" href="{BLOG}" target="_blank" rel="noopener">더 많은 시공 사진은 블로그에서 보기 ›</a></div>
 </main>
 """
-    return head(title, desc, SITE + "/cases/", f"{SITE}/{cases[0]['spaces'][0]['after']}.jpg", "../", "website", ld) + body + FOOT
+    return head(title, desc, SITE + "/cases/", f"{SITE}/{cases[0]['spaces'][0]['after']}.jpg", "../", "website", ld, is_list=True) + body + FOOT
 
 
 def main_block(cases):
