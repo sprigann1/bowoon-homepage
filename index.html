@@ -976,7 +976,7 @@ box.querySelectorAll('.ccard').forEach(function(c){var t=(c.getAttribute('data-q
 if(em)em.hidden=n>0;var a=box.querySelector('.call');if(a){a.href='cases/'+(r?'#'+encodeURIComponent(r):'')}}
 box.querySelectorAll('.chip').forEach(function(b){b.addEventListener('click',function(){r=b.getAttribute('data-region');
 box.querySelectorAll('.chip').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});go()});});
-if(q){q.addEventListener('input',go);q.form.addEventListener('submit',function(ev){ev.preventDefault();go();q.blur()})}
+if(q){q.form.addEventListener('submit',function(ev){ev.preventDefault();go();q.blur()})}
 if(!lim&&location.hash){var h=decodeURIComponent(location.hash.slice(1)),t=box.querySelector('.chip[data-region="'+h+'"]');if(t)t.click()}else go()})();
 </script></div>
       <!-- cases:end -->

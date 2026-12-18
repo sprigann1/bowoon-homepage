@@ -97,14 +97,14 @@ box.querySelectorAll('.ccard').forEach(function(c){var t=(c.getAttribute('data-q
 if(em)em.hidden=n>0;var a=box.querySelector('.call');if(a){a.href='cases/'+(r?'#'+encodeURIComponent(r):'')}}
 box.querySelectorAll('.chip').forEach(function(b){b.addEventListener('click',function(){r=b.getAttribute('data-region');
 box.querySelectorAll('.chip').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});go()});});
-if(q){q.addEventListener('input',go);q.form.addEventListener('submit',function(ev){ev.preventDefault();go();q.blur()})}
+if(q){q.form.addEventListener('submit',function(ev){ev.preventDefault();go();q.blur()})}
 if(!lim&&location.hash){var h=decodeURIComponent(location.hash.slice(1)),t=box.querySelector('.chip[data-region="'+h+'"]');if(t)t.click()}else go()})();
 </script>"""
 
 
 def tnav(is_list):
-    home = '<a href="../"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 10v10h13V10"/></svg><span class="d">홈으로</span><span class="m">홈</span></a>'
-    return home if is_list else home + '<a class="go" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg><span class="d">시공사례 목록</span><span class="m">사례 목록</span></a>'
+    home = '<a class="hm" href="../"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.2 12 4l8 6.2V19a1 1 0 0 1-1 1h-4.5v-5.5h-5V20H5a1 1 0 0 1-1-1z"/></svg><span class="d">홈으로</span><span class="m">홈</span></a>'
+    return home if is_list else '<a class="go" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span>시공사례</span></a>' + home
 
 
 def head(title, desc, url, image, prefix, og_type="website", ld=None, is_list=False):
@@ -214,7 +214,7 @@ def detail(c, cases):
   <p class="eyebrow">{e(c['loc'])}{logo(c['brand'], '../')}</p>
   <h1>{e(n)} 샤시교체</h1>
   <ul class="meta">{meta}</ul>
-  <p class="intro">{e(where)} {e(n)}{e(size)}{e(c.get('unit', ' 세대'))}의 {e(c['brand'])} 샤시교체 현장입니다. <br class="m-br">공간별 {kind} 사진과 사용한 모델, 유리 사양을 정리했습니다.</p>
+  <p class="intro">{e(where)} {e(n)}{e(size)}{'' if c.get('unit', ' 세대') else '의'} <br class="m-br">{e(c.get('unit', ' 세대').strip() + '의 ' if c.get('unit', ' 세대') else '')}{e(c['brand'])} 샤시교체 현장입니다.<br>공간별 시공사진과 모델 및 유리사양을 정리했습니다.</p>
   <div class="shots{' pairs' if both else ''}">{''.join(shots)}</div>
   {tags}
   <div class="cta">
