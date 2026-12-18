@@ -76,7 +76,7 @@ def card(c, prefix, href, hidden=False):
     q = " ".join([c["name"], c["loc"], c["brand"]] + c["tags"] + space_names(c))
     return (f'<a class="ccard" href="{href}" data-region="{e(c["region"])}" data-q="{e(q)}"{hid}>{thumb(c, prefix)}'
             f'<div class="cbody"><small>{e(c["loc"])}{logo(c["brand"], prefix)}</small><b>{e(c["name"])}</b>'
-            f'<span>공간 {len(space_names(c))}곳 · {"시공 전후" if has_before(c) else "시공 후"} 사진</span><em>자세히 보기 ›</em></div></a>')
+            f'<span>시공범위 {len(space_names(c))}개소 · {"시공 전후" if has_before(c) else "시공 후"} 사진</span><em>자세히 보기 ›</em></div></a>')
 
 
 def chips(cases):
@@ -175,7 +175,7 @@ def detail(c, cases):
     size = f" {c['size']}" if c["size"] else ""
     kind = "시공 전후" if both else "시공 후"
     title = f"{n} 샤시교체 시공사례 | {c['loc']}{size} | 보운창호"
-    desc = f"{where} {n}{size} 샤시교체 시공사례. {c['brand']} {', '.join(names[:4])} 등 {len(names)}곳 {kind} 사진과 모델·유리 사양. 보운창호 010-3018-3039"
+    desc = f"{where} {n}{size} 샤시교체 시공사례. {c['brand']} {', '.join(names[:4])} 등 시공범위 {len(names)}개소 {kind} 사진과 모델·유리 사양. 보운창호 010-3018-3039"
     first = c["spaces"][0]["after"]
     ld = [
         {"@context": "https://schema.org", "@type": "Article", "headline": f"{n} 샤시교체 시공사례",
