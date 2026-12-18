@@ -65,3 +65,8 @@ footer{border-top:1px solid var(--line);background:#fff;font-size:13px;color:var
  .shots{grid-template-columns:1fr;gap:16px}
  .cta{grid-template-columns:1fr}
 }
+.csearch{display:block;margin:0 0 14px}
+.csearch input{width:100%;height:48px;padding:0 16px;border-radius:12px;border:1px solid rgba(28,25,23,.14);background:#fff;color:var(--text);font:inherit;font-size:16px}
+.csearch input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.cempty{padding:40px 0;text-align:center;color:var(--text-3)}

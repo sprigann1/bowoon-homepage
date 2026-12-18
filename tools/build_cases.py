@@ -20,8 +20,9 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://bounwin.co.kr"
 BLOG = "https://blog.naver.com/bounwin"
 KAKAO = "https://open.kakao.com/o/sxc6RfOi"
-MAIN_LIMIT = 6
-REGIONS = ["서울", "고양", "김포", "인천", "경기"]
+MAIN_LIMIT = 12
+MAIN_LIMIT_M = 10  # 모바일
+REGIONS = ["서울", "고양", "김포", "파주", "인천", "의정부", "구리", "하남", "경기"]
 
 e = html.escape
 
@@ -72,27 +73,32 @@ def thumb(c, prefix=""):
 
 def card(c, prefix, href, hidden=False):
     hid = ' hidden' if hidden else ''
-    return (f'<a class="ccard" href="{href}" data-region="{e(c["region"])}"{hid}>{thumb(c, prefix)}'
+    q = " ".join([c["name"], c["loc"], c["brand"]] + c["tags"] + space_names(c))
+    return (f'<a class="ccard" href="{href}" data-region="{e(c["region"])}" data-q="{e(q)}"{hid}>{thumb(c, prefix)}'
             f'<div class="cbody"><small>{e(c["loc"])}{logo(c["brand"], prefix)}</small><b>{e(c["name"])}</b>'
             f'<span>공간 {len(space_names(c))}곳 · {"시공 전후" if has_before(c) else "시공 후"} 사진</span><em>사례 자세히 보기 ›</em></div></a>')
 
 
 def chips(cases):
-    counts = {r: sum(1 for c in cases if c["region"] == r) for r in REGIONS}
+    regs = REGIONS + sorted({c["region"] for c in cases} - set(REGIONS))
+    counts = {r: sum(1 for c in cases if c["region"] == r) for r in regs}
     out = [f'<button type="button" class="chip" data-region="" aria-pressed="true">전체 <small>{len(cases)}</small></button>']
-    for r in REGIONS:
+    for r in regs:
         if counts[r]:
             out.append(f'<button type="button" class="chip" data-region="{r}" aria-pressed="false">{r} <small>{counts[r]}</small></button>')
     return '<div class="chips" role="group" aria-label="지역 선택">' + "".join(out) + "</div>"
 
 
 FILTER_JS = """<script>
-(function(){var box=document.currentScript.parentNode,lim=+box.getAttribute('data-limit')||0;
-box.querySelectorAll('.chip').forEach(function(b){b.addEventListener('click',function(){var r=b.getAttribute('data-region'),n=0;
-box.querySelectorAll('.chip').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
-box.querySelectorAll('.ccard').forEach(function(c){var ok=!r||c.getAttribute('data-region')===r;if(ok)n++;c.hidden=!ok||(lim&&n>lim)});
-var a=box.querySelector('.call');if(a){a.href='cases/'+(r?'#'+encodeURIComponent(r):'')}});});
-if(!lim&&location.hash){var h=decodeURIComponent(location.hash.slice(1)),t=box.querySelector('.chip[data-region="'+h+'"]');if(t)t.click()}})();
+(function(){var box=document.currentScript.parentNode,lim=+box.getAttribute('data-limit')||0,limM=+box.getAttribute('data-limit-m')||lim,
+q=box.querySelector('.csearch input'),em=box.querySelector('.cempty'),r='';
+function go(){var n=0,L=matchMedia('(max-width:640px)').matches?limM:lim,w=q?q.value.trim().toLowerCase().split(/\\s+/).filter(Boolean):[];
+box.querySelectorAll('.ccard').forEach(function(c){var t=(c.getAttribute('data-q')||'').toLowerCase(),ok=(!r||c.getAttribute('data-region')===r)&&w.every(function(x){return t.indexOf(x)>=0});if(ok)n++;c.hidden=!ok||(L&&n>L)});
+if(em)em.hidden=n>0;var a=box.querySelector('.call');if(a){a.href='cases/'+(r?'#'+encodeURIComponent(r):'')}}
+box.querySelectorAll('.chip').forEach(function(b){b.addEventListener('click',function(){r=b.getAttribute('data-region');
+box.querySelectorAll('.chip').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});go()});});
+if(q)q.addEventListener('input',go);
+if(!lim&&location.hash){var h=decodeURIComponent(location.hash.slice(1)),t=box.querySelector('.chip[data-region="'+h+'"]');if(t)t.click()}else go()})();
 </script>"""
 
 
@@ -226,7 +232,7 @@ def listing(cases):
   <nav class="crumb" aria-label="현재 위치"><a href="../">홈</a> › 시공사례</nav>
   <h1>시공사례</h1>
   <p class="intro">보운창호가 직접 시공한 현장입니다. <br class="m-br">지역을 고르고 단지를 누르면 공간별 시공 사진을 볼 수 있습니다.</p>
-  <div class="cfilter" data-limit="0">{chips(cases)}<div class="cgrid">{''.join(card(c, '../', c['slug'] + '.html') for c in cases)}</div>{FILTER_JS}</div>
+  <div class="cfilter" data-limit="0"><label class="csearch"><span class="sr">시공사례 검색</span><input type="search" placeholder="단지명, 지역, 모델명으로 검색 (예: 햇빛, 행신동, 뷰프레임)" autocomplete="off"></label>{chips(cases)}<div class="cgrid">{''.join(card(c, '../', c['slug'] + '.html') for c in cases)}</div><p class="cempty" hidden>검색 결과가 없습니다. 다른 단어로 찾아보세요.</p>{FILTER_JS}</div>
   <div class="cta one"><a class="c-blog" href="{BLOG}" target="_blank" rel="noopener">더 많은 시공 사진은 블로그에서 보기 ›</a></div>
 </main>
 """
@@ -234,12 +240,12 @@ def listing(cases):
 
 
 def main_block(cases):
-    # 메인에는 시공 전후 사진이 있는 현장만 (전체는 목록 페이지에서)
-    shown = [c for c in cases if has_before(c)]
+    # 메인: 전체 현장을 지역별로 (전후 현장 먼저). PC 12개, 모바일 10개까지
+    shown = sorted(cases, key=lambda c: not has_before(c))
     cards = "".join(card(c, "", f"cases/{c['slug']}.html", hidden=i >= MAIN_LIMIT) for i, c in enumerate(shown))
     return (f'<!-- cases:start (tools/build_cases.py 가 만드는 부분, 직접 고치지 마세요) -->\n'
-            f'      <div class="cfilter" data-limit="{MAIN_LIMIT}">{chips(shown)}<div class="cgrid">{cards}</div>'
-            f'<div class="cmore"><a class="call" href="cases/">시공사례 전체 {len(cases)}곳 보기 ›</a></div>{FILTER_JS}</div>\n'
+            f'      <div class="cfilter" data-limit="{MAIN_LIMIT}" data-limit-m="{MAIN_LIMIT_M}">{chips(shown)}<div class="cgrid">{cards}</div>'
+            f'<div class="cmore"><a class="call" href="cases/">시공사례 전체보기 ›</a></div>{FILTER_JS}</div>\n'
             f'      <!-- cases:end -->')
 
 
