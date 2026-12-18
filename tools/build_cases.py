@@ -103,7 +103,7 @@ if(!lim&&location.hash){var h=decodeURIComponent(location.hash.slice(1)),t=box.q
 
 
 def tnav(is_list):
-    home = '<a class="hm" href="../"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.2 12 4l8 6.2V19a1 1 0 0 1-1 1h-4.5v-5.5h-5V20H5a1 1 0 0 1-1-1z"/></svg><span class="d">홈으로</span><span class="m">홈</span></a>'
+    home = '<a class="hm" href="../" aria-label="홈으로"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11 12 4l8.5 7"/><path d="M6 9.5V20h12V9.5"/><path d="M10 20v-5.5h4V20"/></svg><span class="d">홈으로</span><span class="m">홈</span></a>'
     return home if is_list else '<a class="go" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span>시공사례</span></a>' + home
 
 
@@ -214,7 +214,7 @@ def detail(c, cases):
   <p class="eyebrow">{e(c['loc'])}{logo(c['brand'], '../')}</p>
   <h1>{e(n)} 샤시교체</h1>
   <ul class="meta">{meta}</ul>
-  <p class="intro">{e(where)} {e(n)}{e(size)}{'' if c.get('unit', ' 세대') else '의'} <br class="m-br">{e(c.get('unit', ' 세대').strip() + '의 ' if c.get('unit', ' 세대') else '')}{e(c['brand'])} 샤시교체 현장입니다.<br>공간별 시공사진과 모델 및 유리사양을 정리했습니다.</p>
+  <p class="intro">{e(where)} {e(n)}{e(size)} <br class="m-br">{e(c['brand'])} 샤시교체 현장입니다.<br>공간별 시공사진과 모델 및 유리사양을 정리했습니다.</p>
   <div class="shots{' pairs' if both else ''}">{''.join(shots)}</div>
   {tags}
   <div class="cta">
