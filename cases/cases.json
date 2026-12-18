@@ -1602,5 +1602,3684 @@
    "after_w": 600,
    "after_h": 360
   }
+ },
+ {
+  "slug": "goyang-juyeop-gangseon-6",
+  "region": "고양",
+  "loc": "고양 일산서구 주엽동",
+  "addr": null,
+  "name": "강선마을 6단지 금호한양",
+  "size": null,
+  "brand": "KCC",
+  "tags": [],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 베란다",
+    "product": null,
+    "before": "img/cases/p/goyang-juyeop-gangseon-6-01b",
+    "after": "img/cases/p/goyang-juyeop-gangseon-6-01",
+    "w": 900,
+    "h": 1200,
+    "bw": 900,
+    "bh": 1200
+   },
+   {
+    "title": "안방 베란다",
+    "product": null,
+    "before": "img/cases/p/goyang-juyeop-gangseon-6-02b",
+    "after": "img/cases/p/goyang-juyeop-gangseon-6-02",
+    "w": 900,
+    "h": 1200,
+    "bw": 900,
+    "bh": 1200
+   },
+   {
+    "title": "작은방 확장",
+    "product": null,
+    "before": "img/cases/p/goyang-juyeop-gangseon-6-03b",
+    "after": "img/cases/p/goyang-juyeop-gangseon-6-03",
+    "w": 900,
+    "h": 675,
+    "bw": 900,
+    "bh": 1200
+   },
+   {
+    "title": "입구 우방 베란다",
+    "product": null,
+    "before": "img/cases/p/goyang-juyeop-gangseon-6-04b",
+    "after": "img/cases/p/goyang-juyeop-gangseon-6-04",
+    "w": 900,
+    "h": 1200,
+    "bw": 900,
+    "bh": 1200
+   },
+   {
+    "title": "세탁실",
+    "product": null,
+    "before": "img/cases/p/goyang-juyeop-gangseon-6-05b",
+    "after": "img/cases/p/goyang-juyeop-gangseon-6-05",
+    "w": 900,
+    "h": 675,
+    "bw": 900,
+    "bh": 1200
+   },
+   {
+    "title": "세탁실 픽스창",
+    "product": null,
+    "before": "img/cases/p/goyang-juyeop-gangseon-6-06b",
+    "after": "img/cases/p/goyang-juyeop-gangseon-6-06",
+    "w": 900,
+    "h": 1200,
+    "bw": 900,
+    "bh": 1200
+   }
+  ],
+  "thumb": {
+   "before": "img/cases/t/goyang-juyeop-gangseon-6-01b",
+   "before_w": 600,
+   "before_h": 720,
+   "after": "img/cases/t/goyang-juyeop-gangseon-6-01",
+   "after_w": 600,
+   "after_h": 720
+  }
+ },
+ {
+  "slug": "goyang-haengsin-haetbit-23",
+  "region": "고양",
+  "loc": "고양 덕양구 행신동",
+  "addr": null,
+  "name": "햇빛마을 23단지 주공",
+  "size": null,
+  "brand": "KCC",
+  "tags": [],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 베란다",
+    "product": null,
+    "before": "img/cases/p/goyang-haengsin-haetbit-23-01b",
+    "after": "img/cases/p/goyang-haengsin-haetbit-23-01",
+    "w": 900,
+    "h": 1200,
+    "bw": 900,
+    "bh": 1200
+   },
+   {
+    "title": "거실 분합",
+    "product": null,
+    "before": "img/cases/p/goyang-haengsin-haetbit-23-02b",
+    "after": "img/cases/p/goyang-haengsin-haetbit-23-02",
+    "w": 900,
+    "h": 1200,
+    "bw": 900,
+    "bh": 1200
+   },
+   {
+    "title": "안방 베란다",
+    "product": null,
+    "before": "img/cases/p/goyang-haengsin-haetbit-23-03b",
+    "after": "img/cases/p/goyang-haengsin-haetbit-23-03",
+    "w": 900,
+    "h": 1200,
+    "bw": 900,
+    "bh": 1200
+   },
+   {
+    "title": "안방 분합",
+    "product": null,
+    "before": "img/cases/p/goyang-haengsin-haetbit-23-04b",
+    "after": "img/cases/p/goyang-haengsin-haetbit-23-04",
+    "w": 900,
+    "h": 1200,
+    "bw": 900,
+    "bh": 1200
+   },
+   {
+    "title": "입구 좌방",
+    "product": null,
+    "before": "img/cases/p/goyang-haengsin-haetbit-23-05b",
+    "after": "img/cases/p/goyang-haengsin-haetbit-23-05",
+    "w": 900,
+    "h": 1200,
+    "bw": 900,
+    "bh": 1200
+   }
+  ],
+  "thumb": {
+   "before": "img/cases/t/goyang-haengsin-haetbit-23-01b",
+   "before_w": 600,
+   "before_h": 720,
+   "after": "img/cases/t/goyang-haengsin-haetbit-23-01",
+   "after_w": 600,
+   "after_h": 720
+  }
+ },
+ {
+  "slug": "seoul-beon-ssangyong",
+  "region": "서울",
+  "loc": "서울 강북구 번동",
+  "addr": null,
+  "name": "번동 쌍용아파트",
+  "size": null,
+  "brand": "KCC",
+  "tags": [],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 확장",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/seoul-beon-ssangyong-01",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "안방 베란다",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/seoul-beon-ssangyong-02",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "작은방 확장",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/seoul-beon-ssangyong-03",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "입구 우방",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/seoul-beon-ssangyong-04",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "주방방",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/seoul-beon-ssangyong-05",
+    "w": 900,
+    "h": 966
+   },
+   {
+    "title": "다용도실",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/seoul-beon-ssangyong-06",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "세탁실",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/seoul-beon-ssangyong-07",
+    "w": 900,
+    "h": 675
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/seoul-beon-ssangyong-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "seoul-deungchon-kolon-haneulchae",
+  "region": "서울",
+  "loc": "서울 강서구 등촌동",
+  "addr": null,
+  "name": "등촌 코오롱하늘채",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "VBF 242",
+   "D로이 복층유리 26mm",
+   "VBF 140"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 확장",
+    "product": "VBF 242 · D로이 복층유리 26mm",
+    "before": null,
+    "after": "img/cases/p/seoul-deungchon-kolon-haneulchae-01",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "안방 발코니",
+    "product": "VBF 140 · D로이 복층유리 26mm",
+    "before": null,
+    "after": "img/cases/p/seoul-deungchon-kolon-haneulchae-02",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "안방 분합",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/seoul-deungchon-kolon-haneulchae-03",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "입구 우방",
+    "product": "VBF 242 · D로이 복층유리 26mm",
+    "before": null,
+    "after": "img/cases/p/seoul-deungchon-kolon-haneulchae-04",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "입구 좌방",
+    "product": "VBF 242 · D로이 복층유리 26mm",
+    "before": null,
+    "after": "img/cases/p/seoul-deungchon-kolon-haneulchae-05",
+    "w": 900,
+    "h": 675
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/seoul-deungchon-kolon-haneulchae-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "goyang-juyeop-gangseon-8",
+  "region": "고양",
+  "loc": "고양 일산서구 주엽동",
+  "addr": null,
+  "name": "강선마을 8단지",
+  "size": null,
+  "brand": "LX Z:IN",
+  "tags": [
+   "뷰프레임 140",
+   "D로이 복층유리 28mm",
+   "공틀일체형 230W",
+   "복층유리 26mm",
+   "복층유리 28mm",
+   "뷰프레임 250",
+   "250NI",
+   "터닝도어 TD 140",
+   "복층유리 24mm"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 발코니",
+    "product": "뷰프레임 140 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-juyeop-gangseon-8-01",
+    "w": 900,
+    "h": 1114
+   },
+   {
+    "title": "거실 분합",
+    "product": "공틀일체형 230W · 복층유리 26mm",
+    "before": null,
+    "after": "img/cases/p/goyang-juyeop-gangseon-8-02",
+    "w": 900,
+    "h": 605
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뷰프레임 140 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-juyeop-gangseon-8-03",
+    "w": 900,
+    "h": 1114
+   },
+   {
+    "title": "입구 우방 발코니",
+    "product": "뷰프레임 140 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-juyeop-gangseon-8-04",
+    "w": 900,
+    "h": 1114
+   },
+   {
+    "title": "입구 우방 분합",
+    "product": "공틀일체형 230W · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-juyeop-gangseon-8-05",
+    "w": 900,
+    "h": 1114
+   },
+   {
+    "title": "주방방 분합",
+    "product": "뷰프레임 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-juyeop-gangseon-8-06",
+    "w": 900,
+    "h": 1114
+   },
+   {
+    "title": "씽크창",
+    "product": "250NI · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-juyeop-gangseon-8-07",
+    "w": 900,
+    "h": 605
+   },
+   {
+    "title": "세탁실·다용도실",
+    "product": "뷰프레임 140 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-juyeop-gangseon-8-08",
+    "w": 900,
+    "h": 1114
+   },
+   {
+    "title": "터닝도어",
+    "product": "터닝도어 TD 140 · 복층유리 24mm",
+    "before": null,
+    "after": "img/cases/p/goyang-juyeop-gangseon-8-09",
+    "w": 900,
+    "h": 1114
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/goyang-juyeop-gangseon-8-02",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "seoul-gaebong-hyundai",
+  "region": "서울",
+  "loc": "서울 구로구 개봉동",
+  "addr": null,
+  "name": "개봉동 현대아파트",
+  "size": null,
+  "brand": "KCC",
+  "tags": [],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 확장",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/seoul-gaebong-hyundai-01",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "안방 베란다",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/seoul-gaebong-hyundai-02",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 분합",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/seoul-gaebong-hyundai-03",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "입구 우방 확장",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/seoul-gaebong-hyundai-04",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "입구 좌방 확장",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/seoul-gaebong-hyundai-05",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "세탁·다용도실",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/seoul-gaebong-hyundai-06",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "세탁·다용도실",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/seoul-gaebong-hyundai-07",
+    "w": 900,
+    "h": 1200
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/seoul-gaebong-hyundai-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "seoul-gaehwa-a1-villa",
+  "region": "서울",
+  "loc": "서울 강서구 개화동",
+  "addr": null,
+  "name": "개화동 에이원빌라",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "뉴프라임 VBF 250",
+   "D로이 복층유리 28mm",
+   "뉴프라임 VBF 145",
+   "복층유리 28mm",
+   "와이드빌 VBF 230",
+   "D로이 복층유리 24mm"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 확장",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-gaehwa-a1-villa-01",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-gaehwa-a1-villa-02",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "안방 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-gaehwa-a1-villa-03",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 우방",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-gaehwa-a1-villa-04",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 좌방",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-gaehwa-a1-villa-05",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "씽크창",
+    "product": "와이드빌 VBF 230 · D로이 복층유리 24mm",
+    "before": null,
+    "after": "img/cases/p/seoul-gaehwa-a1-villa-06",
+    "w": 900,
+    "h": 675
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/seoul-gaehwa-a1-villa-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "seoul-guro-dasom-kumho",
+  "region": "서울",
+  "loc": "서울 구로구 구로동",
+  "addr": null,
+  "name": "다솜 금호아파트",
+  "size": null,
+  "brand": "LX Z:IN",
+  "tags": [
+   "뷰프레임 140",
+   "D로이 복층유리 28mm",
+   "복층유리 28mm",
+   "뷰프레임 250",
+   "250NI"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 발코니",
+    "product": "뷰프레임 140 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-guro-dasom-kumho-01",
+    "w": 900,
+    "h": 1115
+   },
+   {
+    "title": "거실 분합",
+    "product": "뷰프레임 140 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-guro-dasom-kumho-02",
+    "w": 900,
+    "h": 1115
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뷰프레임 140 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-guro-dasom-kumho-03",
+    "w": 900,
+    "h": 1115
+   },
+   {
+    "title": "안방 분합",
+    "product": "뷰프레임 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-guro-dasom-kumho-04",
+    "w": 900,
+    "h": 1115
+   },
+   {
+    "title": "입구 우방",
+    "product": "뷰프레임 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-guro-dasom-kumho-05",
+    "w": 900,
+    "h": 1115
+   },
+   {
+    "title": "다용도 발코니",
+    "product": "250NI · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-guro-dasom-kumho-06",
+    "w": 900,
+    "h": 1115
+   },
+   {
+    "title": "다용도 발코니",
+    "product": "250NI · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-guro-dasom-kumho-07",
+    "w": 900,
+    "h": 1115
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/seoul-guro-dasom-kumho-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "guri-gyomun-deokhyeon",
+  "region": "구리",
+  "loc": "구리 교문동",
+  "addr": null,
+  "name": "덕현아파트",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "뉴프라임 VBF 145",
+   "D로이 복층유리 28mm",
+   "복층유리 28mm",
+   "뉴프라임 VBF 250"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/guri-gyomun-deokhyeon-01",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "거실 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/guri-gyomun-deokhyeon-02",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/guri-gyomun-deokhyeon-03",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 분합",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/guri-gyomun-deokhyeon-04",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 우방",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/guri-gyomun-deokhyeon-05",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 좌방",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/guri-gyomun-deokhyeon-06",
+    "w": 900,
+    "h": 1200
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/guri-gyomun-deokhyeon-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "seoul-dobong-yangwoo-naeane",
+  "region": "서울",
+  "loc": "서울 도봉구 도봉동",
+  "addr": null,
+  "name": "양우내안애",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "뉴프라임 VBF 145",
+   "D로이 복층유리 28mm",
+   "뉴프라임 VBF 250",
+   "복층유리 28mm"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 확장",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-dobong-yangwoo-naeane-01",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-dobong-yangwoo-naeane-02",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 분합",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-dobong-yangwoo-naeane-03",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-dobong-yangwoo-naeane-04",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구방 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-dobong-yangwoo-naeane-05",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "주방방 확장",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-dobong-yangwoo-naeane-06",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "주방 확장",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-dobong-yangwoo-naeane-07",
+    "w": 900,
+    "h": 1200
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/seoul-dobong-yangwoo-naeane-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "seoul-dunchon-sinsung-misojium-2",
+  "region": "서울",
+  "loc": "서울 강동구 둔촌동",
+  "addr": null,
+  "name": "신성미소지움2차",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "뉴프라임 VBF 250",
+   "복층유리 28mm",
+   "터닝도어 TD 140",
+   "복층유리 26mm"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "안방 분합",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-dunchon-sinsung-misojium-2-01",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "작은방 확장",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-dunchon-sinsung-misojium-2-02",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "입구 우방 분합",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-dunchon-sinsung-misojium-2-03",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "씽크창",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-dunchon-sinsung-misojium-2-04",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "터닝도어",
+    "product": "터닝도어 TD 140 · 복층유리 26mm",
+    "before": null,
+    "after": "img/cases/p/seoul-dunchon-sinsung-misojium-2-05",
+    "w": 900,
+    "h": 1200
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/seoul-dunchon-sinsung-misojium-2-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "seoul-mapo-ssangyong-hwanggeum",
+  "region": "서울",
+  "loc": "서울 마포구",
+  "addr": null,
+  "name": "마포 쌍용황금아파트",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "뉴프라임 VBF 250",
+   "D로이 복층유리 28mm",
+   "뉴프라임 VBF 145",
+   "복층유리 28mm"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 확장",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-mapo-ssangyong-hwanggeum-01",
+    "w": 900,
+    "h": 900
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-mapo-ssangyong-hwanggeum-02",
+    "w": 900,
+    "h": 900
+   },
+   {
+    "title": "안방 분합",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-mapo-ssangyong-hwanggeum-03",
+    "w": 900,
+    "h": 900
+   },
+   {
+    "title": "입구 우방",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-mapo-ssangyong-hwanggeum-04",
+    "w": 900,
+    "h": 900
+   },
+   {
+    "title": "입구 좌방",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-mapo-ssangyong-hwanggeum-05",
+    "w": 900,
+    "h": 900
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/seoul-mapo-ssangyong-hwanggeum-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "goyang-juyeop-munchon-6",
+  "region": "고양",
+  "loc": "고양 일산서구 주엽동",
+  "addr": null,
+  "name": "문촌마을 6단지 기산쌍용",
+  "size": null,
+  "brand": "LX Z:IN",
+  "tags": [],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 확장",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/goyang-juyeop-munchon-6-01",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "안방 베란다",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/goyang-juyeop-munchon-6-02",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 분합",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/goyang-juyeop-munchon-6-03",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "건너방",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/goyang-juyeop-munchon-6-04",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "건너방 베란다",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/goyang-juyeop-munchon-6-05",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "입구 좌방 확장",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/goyang-juyeop-munchon-6-06",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "씽크창",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/goyang-juyeop-munchon-6-07",
+    "w": 900,
+    "h": 675
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/goyang-juyeop-munchon-6-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "goyang-jeongbalsan-bamgasi-7",
+  "region": "고양",
+  "loc": "고양 일산동구 정발산동",
+  "addr": null,
+  "name": "밤가시마을 7단지 건영",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "뉴프라임 VBF 145",
+   "D로이 복층유리 28mm",
+   "뉴프라임 VBF 250",
+   "복층유리 28mm"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 확장",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-jeongbalsan-bamgasi-7-01",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-jeongbalsan-bamgasi-7-02",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 분합",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-jeongbalsan-bamgasi-7-03",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "입구방 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-jeongbalsan-bamgasi-7-04",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "주방방 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-jeongbalsan-bamgasi-7-05",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "주방방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-jeongbalsan-bamgasi-7-06",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "주방 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-jeongbalsan-bamgasi-7-07",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "씽크창",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-jeongbalsan-bamgasi-7-08",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "다용도 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-jeongbalsan-bamgasi-7-09",
+    "w": 900,
+    "h": 1200
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/goyang-jeongbalsan-bamgasi-7-03",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "goyang-hwajeong-byeolbit-9-2",
+  "region": "고양",
+  "loc": "고양 덕양구 화정동",
+  "addr": null,
+  "name": "별빛마을 9단지",
+  "size": null,
+  "brand": "LX Z:IN",
+  "tags": [
+   "뷰프레임 140",
+   "복층유리 28mm",
+   "뷰프레임 250",
+   "250NI",
+   "D로이 복층유리 28mm"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 분합",
+    "product": "뷰프레임 140 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-hwajeong-byeolbit-9-2-01",
+    "w": 900,
+    "h": 1115
+   },
+   {
+    "title": "안방 분합",
+    "product": "뷰프레임 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-hwajeong-byeolbit-9-2-02",
+    "w": 900,
+    "h": 1115
+   },
+   {
+    "title": "입구 우방 분합",
+    "product": "뷰프레임 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-hwajeong-byeolbit-9-2-03",
+    "w": 900,
+    "h": 1115
+   },
+   {
+    "title": "주방방 분합",
+    "product": "뷰프레임 140 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-hwajeong-byeolbit-9-2-04",
+    "w": 900,
+    "h": 1115
+   },
+   {
+    "title": "씽크창",
+    "product": "250NI · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-hwajeong-byeolbit-9-2-05",
+    "w": 900,
+    "h": 1115
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/goyang-hwajeong-byeolbit-9-2-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "incheon-samsan-seohae-grandbleu",
+  "region": "인천",
+  "loc": "인천 부평구 삼산동",
+  "addr": null,
+  "name": "행복한마을 서해그랑블",
+  "size": null,
+  "brand": "LX Z:IN",
+  "tags": [
+   "뷰프레임 250",
+   "D로이 복층유리 28mm",
+   "뷰프레임 140",
+   "복층유리 28mm"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 확장",
+    "product": "뷰프레임 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-samsan-seohae-grandbleu-01",
+    "w": 900,
+    "h": 1115
+   },
+   {
+    "title": "안방·작은방 발코니",
+    "product": "뷰프레임 140 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-samsan-seohae-grandbleu-02",
+    "w": 900,
+    "h": 1115
+   },
+   {
+    "title": "안방 분합",
+    "product": "뷰프레임 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-samsan-seohae-grandbleu-03",
+    "w": 900,
+    "h": 1115
+   },
+   {
+    "title": "작은방 분합",
+    "product": "뷰프레임 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-samsan-seohae-grandbleu-04",
+    "w": 900,
+    "h": 1115
+   },
+   {
+    "title": "입구방 확장",
+    "product": "뷰프레임 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-samsan-seohae-grandbleu-05",
+    "w": 900,
+    "h": 1115
+   },
+   {
+    "title": "주방방 확장",
+    "product": "뷰프레임 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-samsan-seohae-grandbleu-06",
+    "w": 900,
+    "h": 1115
+   },
+   {
+    "title": "세탁실·다용도실",
+    "product": "뷰프레임 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-samsan-seohae-grandbleu-07",
+    "w": 900,
+    "h": 1115
+   },
+   {
+    "title": "세탁실·다용도실",
+    "product": "뷰프레임 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-samsan-seohae-grandbleu-08",
+    "w": 900,
+    "h": 1115
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/incheon-samsan-seohae-grandbleu-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "seoul-bulgwang-misung",
+  "region": "서울",
+  "loc": "서울 은평구 불광동",
+  "addr": null,
+  "name": "불광동 미성아파트",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "뉴프라임 VBF 145",
+   "D로이 복층유리 28mm",
+   "뉴프라임 VBF 250",
+   "복층유리 28mm"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 확장",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-bulgwang-misung-01",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-bulgwang-misung-02",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 분합",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-bulgwang-misung-03",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 분합",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-bulgwang-misung-04",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 우방",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-bulgwang-misung-05",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 우방",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-bulgwang-misung-06",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "세탁실·다용도실",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-bulgwang-misung-07",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "세탁실·다용도실",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-bulgwang-misung-08",
+    "w": 900,
+    "h": 1200
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/seoul-bulgwang-misung-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "incheon-bullo-world-1",
+  "region": "인천",
+  "loc": "인천 서구 불로동",
+  "addr": null,
+  "name": "불로동 월드아파트",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "뉴프라임 VBF 145",
+   "D로이 복층유리 28mm",
+   "복층유리 28mm",
+   "터닝도어 TD 140",
+   "복층유리 24mm"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-bullo-world-1-01",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "거실 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-bullo-world-1-02",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-bullo-world-1-03",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-bullo-world-1-04",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 좌방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-bullo-world-1-05",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 좌방 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-bullo-world-1-06",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "주방 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-bullo-world-1-07",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "다용도 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-bullo-world-1-08",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "다용도 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-bullo-world-1-09",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "터닝도어",
+    "product": "터닝도어 TD 140 · 복층유리 24mm",
+    "before": null,
+    "after": "img/cases/p/incheon-bullo-world-1-10",
+    "w": 900,
+    "h": 1200
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/incheon-bullo-world-1-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "incheon-bullo-world-2",
+  "region": "인천",
+  "loc": "인천 서구 불로동",
+  "addr": null,
+  "name": "불로동 월드아파트",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "뉴프라임 VBF 145",
+   "D로이 복층유리 28mm",
+   "복층유리 28mm",
+   "뉴프라임 VBF 250"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-bullo-world-2-01",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "거실 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-bullo-world-2-02",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-bullo-world-2-03",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "안방 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-bullo-world-2-04",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 좌방 확장",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-bullo-world-2-05",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "주방방 분합",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-bullo-world-2-06",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "주방 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-bullo-world-2-07",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "다용도 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-bullo-world-2-08",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "다용도 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-bullo-world-2-09",
+    "w": 900,
+    "h": 1200
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/incheon-bullo-world-2-02",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "goyang-haengsin-saemteo-2-1",
+  "region": "고양",
+  "loc": "고양 덕양구 행신동",
+  "addr": null,
+  "name": "샘터마을 2단지",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "뉴프라임 VBF 145",
+   "D로이 복층유리 28mm",
+   "뉴프라임 VBF 250"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-saemteo-2-1-01",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-saemteo-2-1-02",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "안방 분합",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-saemteo-2-1-03",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "건너방",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-saemteo-2-1-04",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "입구 좌방",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-saemteo-2-1-05",
+    "w": 900,
+    "h": 675
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/goyang-haengsin-saemteo-2-1-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "goyang-haengsin-saemteo-2-2",
+  "region": "고양",
+  "loc": "고양 덕양구 행신동",
+  "addr": null,
+  "name": "샘터마을 2단지",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "뉴프라임 VBF 145",
+   "D로이 복층유리 28mm",
+   "복층유리 28mm",
+   "뉴프라임 VBF 250"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-saemteo-2-2-01",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "거실 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-saemteo-2-2-02",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-saemteo-2-2-03",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "안방 분합",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-saemteo-2-2-04",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 우방",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-saemteo-2-2-05",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "입구 우방",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-saemteo-2-2-06",
+    "w": 900,
+    "h": 675
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/goyang-haengsin-saemteo-2-2-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "goyang-haengsin-soman-3",
+  "region": "고양",
+  "loc": "고양 덕양구 행신동",
+  "addr": null,
+  "name": "소만마을 3단지 늘푸른",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "뉴프라임 VBF 145",
+   "D로이 복층유리 28mm",
+   "뉴프라임 VBF 250",
+   "와이드빌 VBF 230"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-soman-3-01",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-soman-3-02",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 우방",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-soman-3-03",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "다용도실",
+    "product": "와이드빌 VBF 230 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-soman-3-04",
+    "w": 900,
+    "h": 1200
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/goyang-haengsin-soman-3-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "goyang-haengsin-soman-6",
+  "region": "고양",
+  "loc": "고양 덕양구 행신동",
+  "addr": null,
+  "name": "소만마을 6단지 성원아파트",
+  "size": null,
+  "brand": "KCC",
+  "tags": [],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 베란다",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-soman-6-01",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "거실 분합",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-soman-6-02",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 베란다",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-soman-6-03",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 분합",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-soman-6-04",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 우방",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-soman-6-05",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 좌방",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-soman-6-06",
+    "w": 900,
+    "h": 1200
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/goyang-haengsin-soman-6-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "goyang-haengsin-soman-7-1",
+  "region": "고양",
+  "loc": "고양 덕양구 행신동",
+  "addr": null,
+  "name": "소만마을 7단지 대명아파트",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "VBF 140",
+   "D로이 복층유리 26mm",
+   "VBF 242",
+   "복층유리 26mm"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 발코니",
+    "product": "VBF 140 · D로이 복층유리 26mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-soman-7-1-01",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "거실 분합",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-soman-7-1-02",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "안방 발코니",
+    "product": "VBF 140 · D로이 복층유리 26mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-soman-7-1-03",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "안방 분합",
+    "product": "VBF 242 · 복층유리 26mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-soman-7-1-04",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "입구 우방",
+    "product": "VBF 242 · D로이 복층유리 26mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-soman-7-1-05",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "입구 좌방",
+    "product": "VBF 242 · D로이 복층유리 26mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-soman-7-1-06",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "방범창",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-soman-7-1-07",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "방범창",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-soman-7-1-08",
+    "w": 900,
+    "h": 675
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/goyang-haengsin-soman-7-1-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "goyang-haengsin-soman-7-2",
+  "region": "고양",
+  "loc": "고양 덕양구 행신동",
+  "addr": null,
+  "name": "소만마을 7단지 대명아파트",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "뉴프라임 VBF 145",
+   "D로이 복층유리 28mm"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-soman-7-2-01",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-soman-7-2-02",
+    "w": 900,
+    "h": 1200
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/goyang-haengsin-soman-7-2-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "uijeongbu-singok-punglim-hanguk",
+  "region": "의정부",
+  "loc": "의정부 신곡동",
+  "addr": null,
+  "name": "신곡동 풍림한국아파트",
+  "size": null,
+  "brand": "LX Z:IN",
+  "tags": [
+   "뷰프레임 140",
+   "D로이 복층유리 28mm",
+   "공틀일체형 230W",
+   "복층유리 28mm",
+   "250NI"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 발코니",
+    "product": "뷰프레임 140 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/uijeongbu-singok-punglim-hanguk-01",
+    "w": 900,
+    "h": 605
+   },
+   {
+    "title": "거실 분합",
+    "product": "공틀일체형 230W · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/uijeongbu-singok-punglim-hanguk-02",
+    "w": 900,
+    "h": 605
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뷰프레임 140 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/uijeongbu-singok-punglim-hanguk-03",
+    "w": 900,
+    "h": 1114
+   },
+   {
+    "title": "안방 분합",
+    "product": "250NI · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/uijeongbu-singok-punglim-hanguk-04",
+    "w": 900,
+    "h": 605
+   },
+   {
+    "title": "건너방 분합",
+    "product": "250NI · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/uijeongbu-singok-punglim-hanguk-05",
+    "w": 900,
+    "h": 605
+   },
+   {
+    "title": "주방 분합",
+    "product": "공틀일체형 230W · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/uijeongbu-singok-punglim-hanguk-06",
+    "w": 900,
+    "h": 605
+   },
+   {
+    "title": "다용도 발코니",
+    "product": "뷰프레임 140 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/uijeongbu-singok-punglim-hanguk-07",
+    "w": 900,
+    "h": 605
+   },
+   {
+    "title": "다용도 발코니",
+    "product": "뷰프레임 140 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/uijeongbu-singok-punglim-hanguk-08",
+    "w": 900,
+    "h": 605
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/uijeongbu-singok-punglim-hanguk-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "goyang-seongsa-sinwondang-2",
+  "region": "고양",
+  "loc": "고양 덕양구 성사동",
+  "addr": null,
+  "name": "신원당마을 2단지 태영",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "뉴프라임 VBF 145",
+   "복층유리 28mm",
+   "뉴프라임 VBF 250"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-seongsa-sinwondang-2-01",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 분합",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-seongsa-sinwondang-2-02",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "다용도실 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-seongsa-sinwondang-2-03",
+    "w": 900,
+    "h": 1200
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/goyang-seongsa-sinwondang-2-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "goyang-hwajeong-okbit-13",
+  "region": "고양",
+  "loc": "고양 덕양구 화정동",
+  "addr": null,
+  "name": "옥빛마을 13단지 일신건영",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "뉴프라임 VBF 140",
+   "D로이 복층유리 26mm",
+   "뉴프라임 VBF 242",
+   "복층유리 26mm"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 발코니",
+    "product": "뉴프라임 VBF 140 · D로이 복층유리 26mm",
+    "before": null,
+    "after": "img/cases/p/goyang-hwajeong-okbit-13-01",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "거실 분합",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/goyang-hwajeong-okbit-13-02",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뉴프라임 VBF 140 · D로이 복층유리 26mm",
+    "before": null,
+    "after": "img/cases/p/goyang-hwajeong-okbit-13-03",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 분합",
+    "product": "뉴프라임 VBF 242 · 복층유리 26mm",
+    "before": null,
+    "after": "img/cases/p/goyang-hwajeong-okbit-13-04",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "건너방 분합",
+    "product": "뉴프라임 VBF 242 · 복층유리 26mm",
+    "before": null,
+    "after": "img/cases/p/goyang-hwajeong-okbit-13-05",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 좌방 발코니",
+    "product": "뉴프라임 VBF 140 · D로이 복층유리 26mm",
+    "before": null,
+    "after": "img/cases/p/goyang-hwajeong-okbit-13-06",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 좌방 분합",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/goyang-hwajeong-okbit-13-07",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "주방 분합",
+    "product": null,
+    "before": null,
+    "after": "img/cases/p/goyang-hwajeong-okbit-13-08",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "다용도실 발코니",
+    "product": "뉴프라임 VBF 140 · D로이 복층유리 26mm",
+    "before": null,
+    "after": "img/cases/p/goyang-hwajeong-okbit-13-09",
+    "w": 900,
+    "h": 1200
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/goyang-hwajeong-okbit-13-02",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "uijeongbu-jangam-hyundai-1",
+  "region": "의정부",
+  "loc": "의정부 장암동",
+  "addr": null,
+  "name": "장암 현대1차아파트",
+  "size": null,
+  "brand": "LX Z:IN",
+  "tags": [
+   "뷰프레임 140",
+   "D로이 복층유리 28mm",
+   "복층유리 28mm",
+   "250NI",
+   "뷰프레임 250"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 발코니",
+    "product": "뷰프레임 140 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/uijeongbu-jangam-hyundai-1-01",
+    "w": 900,
+    "h": 1114
+   },
+   {
+    "title": "거실 분합",
+    "product": "뷰프레임 140 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/uijeongbu-jangam-hyundai-1-02",
+    "w": 900,
+    "h": 1114
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뷰프레임 140 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/uijeongbu-jangam-hyundai-1-03",
+    "w": 900,
+    "h": 1114
+   },
+   {
+    "title": "안방 분합",
+    "product": "250NI · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/uijeongbu-jangam-hyundai-1-04",
+    "w": 900,
+    "h": 1114
+   },
+   {
+    "title": "입구 좌방 분합",
+    "product": "250NI · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/uijeongbu-jangam-hyundai-1-05",
+    "w": 900,
+    "h": 1114
+   },
+   {
+    "title": "주방방 확장",
+    "product": "뷰프레임 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/uijeongbu-jangam-hyundai-1-06",
+    "w": 900,
+    "h": 1114
+   },
+   {
+    "title": "씽크창",
+    "product": "250NI · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/uijeongbu-jangam-hyundai-1-07",
+    "w": 900,
+    "h": 1114
+   },
+   {
+    "title": "세탁실 발코니",
+    "product": "뷰프레임 140 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/uijeongbu-jangam-hyundai-1-08",
+    "w": 900,
+    "h": 1114
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/uijeongbu-jangam-hyundai-1-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "seoul-imun-ssangyong",
+  "region": "서울",
+  "loc": "서울 동대문구 이문동",
+  "addr": null,
+  "name": "이문동 쌍용아파트",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "뉴프라임 VBF 145",
+   "D로이 복층유리 28mm",
+   "복층유리 28mm",
+   "뉴프라임 VBF 250"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-imun-ssangyong-01",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "거실 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-imun-ssangyong-02",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-imun-ssangyong-03",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 분합",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-imun-ssangyong-04",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구방 분합·발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-imun-ssangyong-05",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "주방방 분합",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-imun-ssangyong-06",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "주방 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-imun-ssangyong-07",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "다용도 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-imun-ssangyong-08",
+    "w": 900,
+    "h": 1200
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/seoul-imun-ssangyong-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "incheon-jakjeon-newseoul-2",
+  "region": "인천",
+  "loc": "인천 계양구 작전동",
+  "addr": null,
+  "name": "작전동 뉴서울아파트 2차",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "뉴프라임 VBF 145",
+   "D로이 복층유리 28mm",
+   "복층유리 28mm",
+   "뉴프라임 VBF 250"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-jakjeon-newseoul-2-01",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "거실 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-jakjeon-newseoul-2-02",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-jakjeon-newseoul-2-03",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "안방 분합",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-jakjeon-newseoul-2-04",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "입구 좌방 분합",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-jakjeon-newseoul-2-05",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "주방방",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-jakjeon-newseoul-2-06",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "씽크창",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-jakjeon-newseoul-2-07",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "다용도 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/incheon-jakjeon-newseoul-2-08",
+    "w": 900,
+    "h": 1200
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/incheon-jakjeon-newseoul-2-03",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "uijeongbu-jangam-hyundai-2",
+  "region": "의정부",
+  "loc": "의정부 장암동",
+  "addr": null,
+  "name": "장암 현대2차아파트",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "뉴프라임 VBF 145",
+   "D로이 복층유리 28mm",
+   "복층유리 28mm",
+   "뉴프라임 VBF 250",
+   "와이드빌 VBF 230"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/uijeongbu-jangam-hyundai-2-01",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "거실 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/uijeongbu-jangam-hyundai-2-02",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/uijeongbu-jangam-hyundai-2-03",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 분합",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/uijeongbu-jangam-hyundai-2-04",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "입구방 분합·발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/uijeongbu-jangam-hyundai-2-05",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "주방방 분합·발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/uijeongbu-jangam-hyundai-2-06",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "씽크창",
+    "product": "와이드빌 VBF 230 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/uijeongbu-jangam-hyundai-2-07",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "다용도 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/uijeongbu-jangam-hyundai-2-08",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "다용도 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/uijeongbu-jangam-hyundai-2-09",
+    "w": 900,
+    "h": 675
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/uijeongbu-jangam-hyundai-2-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "gimpo-janggi-cheongsong-hyundai-2",
+  "region": "김포",
+  "loc": "김포 장기동",
+  "addr": null,
+  "name": "청송마을 현대홈타운 2단지",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "뉴프라임 VBF 250",
+   "D로이 복층유리 28mm",
+   "뉴프라임 VBF 145",
+   "복층유리 28mm",
+   "터닝도어 TD 140",
+   "복층유리 24mm"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 확장",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/gimpo-janggi-cheongsong-hyundai-2-01",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/gimpo-janggi-cheongsong-hyundai-2-02",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 분합",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/gimpo-janggi-cheongsong-hyundai-2-03",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "건너방 확장",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/gimpo-janggi-cheongsong-hyundai-2-04",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 좌방 분합",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/gimpo-janggi-cheongsong-hyundai-2-05",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "씽크창",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/gimpo-janggi-cheongsong-hyundai-2-06",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "세탁실·다용도실",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/gimpo-janggi-cheongsong-hyundai-2-07",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "터닝도어",
+    "product": "터닝도어 TD 140 · 복층유리 24mm",
+    "before": null,
+    "after": "img/cases/p/gimpo-janggi-cheongsong-hyundai-2-08",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "터닝도어",
+    "product": "터닝도어 TD 140 · 복층유리 24mm",
+    "before": null,
+    "after": "img/cases/p/gimpo-janggi-cheongsong-hyundai-2-09",
+    "w": 900,
+    "h": 1200
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/gimpo-janggi-cheongsong-hyundai-2-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "goyang-tanhyeon-6-1",
+  "region": "고양",
+  "loc": "고양 일산서구 탄현동",
+  "addr": null,
+  "name": "탄현마을 6단지 현대·한신",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "뉴프라임 VBF 145",
+   "D로이 복층유리 28mm",
+   "복층유리 28mm",
+   "뉴프라임 VBF 250"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-tanhyeon-6-1-01",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "거실 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-tanhyeon-6-1-02",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "거실 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-tanhyeon-6-1-03",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-tanhyeon-6-1-04",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 분합",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-tanhyeon-6-1-05",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "건너방 분합",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-tanhyeon-6-1-06",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 좌방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-tanhyeon-6-1-07",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 좌방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-tanhyeon-6-1-08",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "입구 좌방 분합",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-tanhyeon-6-1-09",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "주방 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-tanhyeon-6-1-10",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "다용도 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-tanhyeon-6-1-11",
+    "w": 900,
+    "h": 675
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/goyang-tanhyeon-6-1-03",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "goyang-tanhyeon-6-2",
+  "region": "고양",
+  "loc": "고양 일산서구 탄현동",
+  "addr": null,
+  "name": "탄현마을 6단지 현대·한신",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "뉴프라임 VBF 145",
+   "D로이 복층유리 28mm"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-tanhyeon-6-2-01",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-tanhyeon-6-2-02",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "다용도 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-tanhyeon-6-2-03",
+    "w": 900,
+    "h": 1200
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/goyang-tanhyeon-6-2-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "goyang-haengsin-haetbit-18-1",
+  "region": "고양",
+  "loc": "고양 덕양구 행신동",
+  "addr": null,
+  "name": "햇빛마을 18단지 뜨란채",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "뉴프라임 VBF 145",
+   "D로이 복층유리 28mm",
+   "복층유리 28mm",
+   "뉴프라임 VBF 250"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-18-1-01",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "거실 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-18-1-02",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-18-1-03",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "안방 분합",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-18-1-04",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "입구 좌방 발코니·분합",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-18-1-05",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "주방방 분합",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-18-1-06",
+    "w": 900,
+    "h": 675
+   },
+   {
+    "title": "주방 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-18-1-07",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "다용도 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-18-1-08",
+    "w": 900,
+    "h": 675
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/goyang-haengsin-haetbit-18-1-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "goyang-haengsin-haetbit-18-2",
+  "region": "고양",
+  "loc": "고양 덕양구 행신동",
+  "addr": null,
+  "name": "햇빛마을 18단지 뜨란채",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "뉴프라임 VBF 145",
+   "D로이 복층유리 28mm",
+   "복층유리 28mm",
+   "터닝도어 TD 140",
+   "복층유리 24mm"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-18-2-01",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "거실 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-18-2-02",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-18-2-03",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "건너방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-18-2-04",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "건너방 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-18-2-05",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "다용도 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-18-2-06",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "터닝도어",
+    "product": "터닝도어 TD 140 · 복층유리 24mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-18-2-07",
+    "w": 900,
+    "h": 1200
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/goyang-haengsin-haetbit-18-2-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "goyang-haengsin-haetbit-18-3",
+  "region": "고양",
+  "loc": "고양 덕양구 행신동",
+  "addr": null,
+  "name": "햇빛마을 18단지 주공",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "뉴프라임 VBF 250",
+   "D로이 복층유리 28mm",
+   "뉴프라임 VBF 145",
+   "복층유리 28mm",
+   "터닝도어 TD 140",
+   "복층유리 24mm"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 확장",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-18-3-01",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-18-3-02",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 분합",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-18-3-03",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "건너방 확장",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-18-3-04",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 좌방 분합",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-18-3-05",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "씽크창",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-18-3-06",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "세탁실·다용도실",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-18-3-07",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "세탁실·다용도실",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-18-3-08",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "터닝도어",
+    "product": "터닝도어 TD 140 · 복층유리 24mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-18-3-09",
+    "w": 900,
+    "h": 1200
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/goyang-haengsin-haetbit-18-3-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "goyang-haengsin-haetbit-20-1",
+  "region": "고양",
+  "loc": "고양 덕양구 행신동",
+  "addr": null,
+  "name": "햇빛마을 20단지 주공",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "뉴프라임 VBF 145",
+   "D로이 복층유리 28mm",
+   "복층유리 28mm",
+   "뉴프라임 VBF 250"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-20-1-01",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "거실 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-20-1-02",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-20-1-03",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 분합",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-20-1-04",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 우방",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-20-1-05",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 우방",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-20-1-06",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 좌방",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-20-1-07",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 좌방",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-20-1-08",
+    "w": 900,
+    "h": 1200
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/goyang-haengsin-haetbit-20-1-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "goyang-haengsin-haetbit-20-2",
+  "region": "고양",
+  "loc": "고양 덕양구 행신동",
+  "addr": null,
+  "name": "햇빛마을 20단지 주공",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "뉴프라임 VBF 145",
+   "D로이 복층유리 28mm",
+   "복층유리 28mm",
+   "뉴프라임 VBF 250"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-20-2-01",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "거실 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-20-2-02",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-20-2-03",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 분합",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-20-2-04",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 우방",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-20-2-05",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 우방",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-20-2-06",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 좌방",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-20-2-07",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 좌방",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-20-2-08",
+    "w": 900,
+    "h": 1200
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/goyang-haengsin-haetbit-20-2-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "goyang-haengsin-haetbit-20-3",
+  "region": "고양",
+  "loc": "고양 덕양구 행신동",
+  "addr": null,
+  "name": "햇빛마을 20단지 주공",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "뉴프라임 VBF 145",
+   "D로이 복층유리 28mm",
+   "복층유리 28mm",
+   "뉴프라임 VBF 250"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-20-3-01",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "거실 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-20-3-02",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 우방",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-20-3-03",
+    "w": 900,
+    "h": 1200
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/goyang-haengsin-haetbit-20-3-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "goyang-haengsin-haetbit-20-4",
+  "region": "고양",
+  "loc": "고양 덕양구 행신동",
+  "addr": null,
+  "name": "햇빛마을 20단지 주공",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "뉴프라임 VBF 145",
+   "D로이 복층유리 28mm",
+   "복층유리 28mm",
+   "뉴프라임 VBF 250"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-20-4-01",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "거실 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-20-4-02",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 우방",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-20-4-03",
+    "w": 900,
+    "h": 1200
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/goyang-haengsin-haetbit-20-4-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "goyang-haengsin-haetbit-21",
+  "region": "고양",
+  "loc": "고양 덕양구 행신동",
+  "addr": null,
+  "name": "햇빛마을 21단지 대우코오롱",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "뉴프라임 VBF 145",
+   "D로이 복층유리 28mm",
+   "복층유리 28mm",
+   "뉴프라임 VBF 250",
+   "터닝도어 TD 140",
+   "복층유리 24mm"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-21-01",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "거실 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-21-02",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-21-03",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 분합",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-21-04",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 우방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-21-05",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 우방 분합",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-21-06",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 좌방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-21-07",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 좌방 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-21-08",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "주방방 분합",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-21-09",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "주방창",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-21-10",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "주방 터닝도어",
+    "product": "터닝도어 TD 140 · 복층유리 24mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-21-11",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "씽크창",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-21-12",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "세탁실·다용도실",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-21-13",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "화장실",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-21-14",
+    "w": 900,
+    "h": 1200
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/goyang-haengsin-haetbit-21-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "goyang-haengsin-haetbit-23-2",
+  "region": "고양",
+  "loc": "고양 덕양구 행신동",
+  "addr": null,
+  "name": "햇빛마을 23단지 주공",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "뉴프라임 VBF 145",
+   "D로이 복층유리 28mm",
+   "복층유리 28mm",
+   "뉴프라임 VBF 250"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-23-2-01",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "거실 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-23-2-02",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-23-2-03",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 분합",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-23-2-04",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 우방",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-23-2-05",
+    "w": 900,
+    "h": 1200
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/goyang-haengsin-haetbit-23-2-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "goyang-haengsin-haetbit-23-3",
+  "region": "고양",
+  "loc": "고양 덕양구 행신동",
+  "addr": null,
+  "name": "햇빛마을 23단지 주공",
+  "size": null,
+  "brand": "KCC",
+  "tags": [
+   "뉴프라임 VBF 145",
+   "D로이 복층유리 28mm",
+   "복층유리 28mm",
+   "뉴프라임 VBF 250"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-23-3-01",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "거실 분합",
+    "product": "뉴프라임 VBF 145 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-23-3-02",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뉴프라임 VBF 145 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-23-3-03",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "안방 분합",
+    "product": "뉴프라임 VBF 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-23-3-04",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 우방",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-23-3-05",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "title": "입구 우방",
+    "product": "뉴프라임 VBF 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-haengsin-haetbit-23-3-06",
+    "w": 900,
+    "h": 1200
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/goyang-haengsin-haetbit-23-3-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "seoul-hongje-hillstate",
+  "region": "서울",
+  "loc": "서울 서대문구",
+  "addr": null,
+  "name": "홍제원 힐스테이트",
+  "size": null,
+  "brand": "LX Z:IN",
+  "tags": [
+   "뷰프레임 250",
+   "D로이 복층유리 28mm",
+   "뷰프레임 140",
+   "복층유리 28mm",
+   "공틀일체형 230W"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 확장",
+    "product": "뷰프레임 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-hongje-hillstate-01",
+    "w": 900,
+    "h": 1115
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뷰프레임 140 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-hongje-hillstate-02",
+    "w": 900,
+    "h": 1115
+   },
+   {
+    "title": "안방 분합",
+    "product": "뷰프레임 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-hongje-hillstate-03",
+    "w": 900,
+    "h": 1115
+   },
+   {
+    "title": "입구 좌방 분합",
+    "product": "뷰프레임 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-hongje-hillstate-04",
+    "w": 900,
+    "h": 1115
+   },
+   {
+    "title": "주방방 분합",
+    "product": "공틀일체형 230W · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-hongje-hillstate-05",
+    "w": 900,
+    "h": 1115
+   },
+   {
+    "title": "주방방 발코니",
+    "product": "뷰프레임 140 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-hongje-hillstate-06",
+    "w": 900,
+    "h": 1115
+   },
+   {
+    "title": "다용도 발코니",
+    "product": "뷰프레임 140 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/seoul-hongje-hillstate-07",
+    "w": 900,
+    "h": 1115
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/seoul-hongje-hillstate-01",
+   "after_w": 600,
+   "after_h": 360
+  }
+ },
+ {
+  "slug": "goyang-ilsan-hugok-9",
+  "region": "고양",
+  "loc": "고양 일산서구 일산동",
+  "addr": null,
+  "name": "후곡마을 9단지 롯데",
+  "size": null,
+  "brand": "LX Z:IN",
+  "tags": [
+   "뷰프레임 250",
+   "D로이 복층유리 28mm",
+   "뷰프레임 140",
+   "복층유리 28mm",
+   "터닝도어 TD 140",
+   "복층유리 24mm"
+  ],
+  "featured": false,
+  "spaces": [
+   {
+    "title": "거실 확장",
+    "product": "뷰프레임 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-ilsan-hugok-9-01",
+    "w": 900,
+    "h": 1115
+   },
+   {
+    "title": "안방 발코니",
+    "product": "뷰프레임 140 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-ilsan-hugok-9-02",
+    "w": 900,
+    "h": 1115
+   },
+   {
+    "title": "안방 분합",
+    "product": "뷰프레임 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-ilsan-hugok-9-03",
+    "w": 900,
+    "h": 1115
+   },
+   {
+    "title": "건너방 확장",
+    "product": "뷰프레임 250 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-ilsan-hugok-9-04",
+    "w": 900,
+    "h": 1115
+   },
+   {
+    "title": "입구 우방 분합",
+    "product": "뷰프레임 250 · 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-ilsan-hugok-9-05",
+    "w": 900,
+    "h": 1115
+   },
+   {
+    "title": "다용도 발코니",
+    "product": "뷰프레임 140 · D로이 복층유리 28mm",
+    "before": null,
+    "after": "img/cases/p/goyang-ilsan-hugok-9-06",
+    "w": 900,
+    "h": 1115
+   },
+   {
+    "title": "터닝도어",
+    "product": "터닝도어 TD 140 · 복층유리 24mm",
+    "before": null,
+    "after": "img/cases/p/goyang-ilsan-hugok-9-07",
+    "w": 900,
+    "h": 1115
+   }
+  ],
+  "thumb": {
+   "after": "img/cases/t/goyang-ilsan-hugok-9-01",
+   "after_w": 600,
+   "after_h": 360
+  }
  }
 ]
